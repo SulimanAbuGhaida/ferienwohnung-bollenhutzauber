@@ -38,16 +38,18 @@ jobs:
             git commit -q -m "Website-Dateien entpackt"
             git push
           fi
-      - name: Belegungskalender von Booking.com holen
+      - name: Website bauen und Belegungskalender holen
         env:
           BOOKING_ICAL_URL: ${{ secrets.BOOKING_ICAL_URL }}
         run: |
+          pip install -q --break-system-packages jinja2
+          (cd build && python3 build.py)
           python3 build/availability.py
-          git add -A docs/assets
+          git add -A docs
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -q -m "Belegungskalender aktualisiert"
+            git commit -q -m "Website und Belegungskalender aktualisiert"
             git push
           fi
       - name: Prüfen, ob die Website da ist
