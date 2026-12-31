@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ferienwohnung-gutach-schwarzwald.de/sitemap.xml
+Sitemap: https://www.ferienwohnung-gutach-schwarzwald.de/sitemap.xml
