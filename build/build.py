@@ -142,7 +142,7 @@ def jsonld(t):
                           "occupancy": {"@type": "QuantitativeValue", "maxValue": 7},
                           "floorSize": {"@type": "QuantitativeValue", "value": 50, "unitCode": "MTK"},
                           "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": n, "value": True} for n in
-                                             ("WLAN", "Küche", "Geschirrspüler", "Waschmaschine", "Kostenloser Parkplatz", "Smart-TV", "Babybett", "Eigener Eingang")]},
+                                             ("WLAN", "Küche", "Geschirrspüler", "Waschmaschine", "Kostenlose öffentliche Parkplätze an der Straße", "Smart-TV", "Babybett", "Eigener Eingang")]},
         "sameAs": [site["booking_url"]],
     }, {
         "@context": "https://schema.org",

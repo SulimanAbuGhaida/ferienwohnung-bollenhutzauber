@@ -1,424 +1,424 @@
 {
- "code": "nl",
- "lang_attr": "nl",
- "dir": "ltr",
- "native": "Nederlands",
- "hreflang": "nl",
- "og_locale": "nl_NL",
- "dec": ",",
- "meta": {
-  "title": "Vakantieappartement in Gutach, Zwarte Woud | Bollenhutzauber",
-  "description": "Pas gerenoveerd vakantieappartement in Gutach in het Zwarte Woud: 50 m², 2 slaapkamers, tot 7 gasten, complete keuken, wifi en gratis parkeren voor de deur."
- },
- "nav": {
-  "skip": "Naar de inhoud",
-  "menu": "Menu",
-  "apartment": "Appartement",
-  "amenities": "Voorzieningen",
-  "gutach": "Gutach",
-  "location": "Ligging",
-  "reviews": "Beoordelingen",
-  "faq": "Vragen",
-  "language": "Taal kiezen",
-  "request": "Aanvragen",
-  "close": "Sluiten",
-  "gallery": "Galerij",
-  "contact": "Contact"
- },
- "hero": {
-  "kind": "Vakantieappartement",
-  "sub": "Modern wonen waar de Bollenhut vandaan komt: 50 m² midden in Gutach in het Zwarte Woud, met eigen ingang en parkeerplaats voor de deur.",
-  "cta": "Beschikbaarheid aanvragen",
-  "cta2": "Appartement bekijken",
-  "alt": "Woonkamer van vakantieappartement Bollenhutzauber met blauwe fluwelen bank en Bollenhut-schilderij",
-  "facts": [
-   [
-    "50 m²",
-    "woonoppervlak"
-   ],
-   [
-    "2",
-    "slaapkamers"
-   ],
-   [
-    "7",
-    "gasten maximaal"
-   ],
-   [
-    "8,4",
-    "van de 10 op Booking.com"
-   ]
-  ],
-  "eyebrow": "50 m² · 2 slaapkamers · tot 7 gasten · parkeren voor de deur",
-  "h1a": "Vakantiewoning in Gutach.",
-  "h1b": "Midden in het Zwarte Woud.",
-  "photos": "Foto's bekijken",
-  "see_loc": "Ligging bekijken"
- },
- "apt": {
-  "title": "Aankomen, deur open, vakantie",
-  "p": [
-   "Het appartement ligt op de begane grond van een huis met een verhaal: vroeger zat hier de kapsalon van het dorp, en de opschriften ‘Herrensalon’ en ‘Damensalon’ staan nog altijd op de gevel. Binnen is alles pas gerenoveerd, licht en modern.",
-   "Twee slaapkamers, een woonkamer met keuken en eettafel en een moderne badkamer met douche bieden ruimte aan gezinnen, twee stellen of een kleine groep. Bakker, slager en restaurant liggen op loopafstand en de auto staat gratis voor het huis."
-  ],
-  "facts": [
-   [
-    "Woonoppervlak",
-    "50 m²"
-   ],
-   [
-    "Ligging",
-    "Begane grond, eigen ingang"
-   ],
-   [
-    "Slaapkamers",
-    "2"
-   ],
-   [
-    "Bedden",
-    "3 tweepersoonsbedden, 1 slaapbank"
-   ],
-   [
-    "Badkamer",
-    "Douche met regendouche"
-   ],
-   [
-    "Gasten",
-    "tot 7 personen"
-   ],
-   [
-    "Inchecken",
-    "15.00 tot 18.00 uur"
-   ],
-   [
-    "Uitchecken",
-    "8.00 tot 10.00 uur"
-   ]
-  ]
- },
- "rooms": {
-  "title": "Een rondje door het appartement",
-  "prev": "Vorige foto",
-  "next": "Volgende foto",
-  "open": "Foto vergroten",
-  "items": [
-   {
-    "name": "Wonen, koken, eten",
-    "text": "Een blauwe fluwelen bank, een grote smart-tv en een keuken waar niets ontbreekt: oven, vaatwasser, magnetron, airfryer en volautomatische koffiemachine. De eettafel klapt uit het wandrek.",
-    "tags": [
-     "Smart-tv",
-     "Slaapbank",
-     "Complete keuken"
+  "code": "nl",
+  "lang_attr": "nl",
+  "dir": "ltr",
+  "native": "Nederlands",
+  "hreflang": "nl",
+  "og_locale": "nl_NL",
+  "dec": ",",
+  "meta": {
+    "title": "Vakantieappartement in Gutach, Zwarte Woud | Bollenhutzauber",
+    "description": "Pas gerenoveerd vakantieappartement in Gutach in het Zwarte Woud: 50 m², 2 slaapkamers, tot 7 gasten, complete keuken, wifi en gratis parkeerplaatsen voor de deur."
+  },
+  "nav": {
+    "skip": "Naar de inhoud",
+    "menu": "Menu",
+    "apartment": "Appartement",
+    "amenities": "Voorzieningen",
+    "gutach": "Gutach",
+    "location": "Ligging",
+    "reviews": "Beoordelingen",
+    "faq": "Vragen",
+    "language": "Taal kiezen",
+    "request": "Aanvragen",
+    "close": "Sluiten",
+    "gallery": "Galerij",
+    "contact": "Contact"
+  },
+  "hero": {
+    "kind": "Vakantieappartement",
+    "sub": "Modern wonen waar de Bollenhut vandaan komt: 50 m² midden in Gutach in het Zwarte Woud, met eigen ingang en gratis parkeerplaatsen voor de deur.",
+    "cta": "Beschikbaarheid aanvragen",
+    "cta2": "Appartement bekijken",
+    "alt": "Woonkamer van vakantieappartement Bollenhutzauber met blauwe fluwelen bank en Bollenhut-schilderij",
+    "facts": [
+      [
+        "50 m²",
+        "woonoppervlak"
+      ],
+      [
+        "2",
+        "slaapkamers"
+      ],
+      [
+        "7",
+        "gasten maximaal"
+      ],
+      [
+        "8,4",
+        "van de 10 op Booking.com"
+      ]
+    ],
+    "eyebrow": "50 m² · 2 slaapkamers · tot 7 gasten · gratis parkeerplaatsen voor de deur",
+    "h1a": "Vakantiewoning in Gutach.",
+    "h1b": "Midden in het Zwarte Woud.",
+    "photos": "Foto's bekijken",
+    "see_loc": "Ligging bekijken"
+  },
+  "apt": {
+    "title": "Aankomen, deur open, vakantie",
+    "p": [
+      "Het appartement ligt op de begane grond van een huis met een verhaal: vroeger zat hier de kapsalon van het dorp, en de opschriften ‘Herrensalon’ en ‘Damensalon’ staan nog altijd op de gevel. Binnen is alles pas gerenoveerd, licht en modern.",
+      "Twee slaapkamers, een woonkamer met keuken en eettafel en een moderne badkamer met douche bieden ruimte aan gezinnen, twee stellen of een kleine groep. Bakker, slager en restaurant liggen op loopafstand en aan de straat voor het huis zijn gratis openbare parkeerplaatsen."
+    ],
+    "facts": [
+      [
+        "Woonoppervlak",
+        "50 m²"
+      ],
+      [
+        "Ligging",
+        "Begane grond, eigen ingang"
+      ],
+      [
+        "Slaapkamers",
+        "2"
+      ],
+      [
+        "Bedden",
+        "3 tweepersoonsbedden, 1 slaapbank"
+      ],
+      [
+        "Badkamer",
+        "Douche met regendouche"
+      ],
+      [
+        "Gasten",
+        "tot 7 personen"
+      ],
+      [
+        "Inchecken",
+        "15.00 tot 18.00 uur"
+      ],
+      [
+        "Uitchecken",
+        "8.00 tot 10.00 uur"
+      ]
     ]
-   },
-   {
-    "name": "Slaapkamer 1",
-    "text": "Een tweepersoonsbed, een kledingkast en een raam met uitzicht op het groen.",
-    "tags": [
-     "Tweepersoonsbed",
-     "Kledingkast",
-     "Uitzicht op het groen"
-    ]
-   },
-   {
-    "name": "Slaapkamer 2",
-    "text": "Twee bedden die elk tot een tweepersoonsbed uitschuiven: fijn voor kinderen, vrienden of opa en oma. Een babybedje zetten we op verzoek gratis neer.",
-    "tags": [
-     "2 uitschuifbare bedden",
-     "Tot 4 slaapplaatsen",
-     "Babybedje op verzoek"
-    ]
-   },
-   {
-    "name": "Badkamer",
-    "text": "Regendouche, handdoekradiator en wasmachine. Schone handdoeken liggen klaar.",
-    "tags": [
-     "Regendouche",
-     "Wasmachine",
-     "Handdoeken inbegrepen"
-    ]
-   },
-   {
-    "name": "Huis en ingang",
-    "text": "Een eigen ingang direct aan de straat en inchecken met een code. Parkeren voor het huis is gratis.",
-    "tags": [
-     "Eigen ingang",
-     "Toegangscode",
-     "Gratis parkeren"
-    ]
-   }
-  ],
-  "all": "Alle",
-  "lead": "Echte foto's van het appartement. Tik op een foto om hem groot te bekijken."
- },
- "amen": {
-  "title": "Alles wat een vakantie nodig heeft",
-  "groups": [
-   {
-    "name": "Keuken",
+  },
+  "rooms": {
+    "title": "Een rondje door het appartement",
+    "prev": "Vorige foto",
+    "next": "Volgende foto",
+    "open": "Foto vergroten",
     "items": [
-     "Oven en kookplaat",
-     "Vaatwasser",
-     "Koelkast",
-     "Magnetron",
-     "Volautomatische koffiemachine en waterkoker",
-     "Airfryer",
-     "Servies, pannen en bestek"
+      {
+        "name": "Wonen, koken, eten",
+        "text": "Een blauwe fluwelen bank, een grote smart-tv en een keuken waar niets ontbreekt: oven, vaatwasser, magnetron, airfryer en volautomatische koffiemachine. De eettafel klapt uit het wandrek.",
+        "tags": [
+          "Smart-tv",
+          "Slaapbank",
+          "Complete keuken"
+        ]
+      },
+      {
+        "name": "Slaapkamer 1",
+        "text": "Een tweepersoonsbed, een kledingkast en een raam met uitzicht op het groen.",
+        "tags": [
+          "Tweepersoonsbed",
+          "Kledingkast",
+          "Uitzicht op het groen"
+        ]
+      },
+      {
+        "name": "Slaapkamer 2",
+        "text": "Twee bedden die elk tot een tweepersoonsbed uitschuiven: fijn voor kinderen, vrienden of opa en oma. Een babybedje zetten we op verzoek gratis neer.",
+        "tags": [
+          "2 uitschuifbare bedden",
+          "Tot 4 slaapplaatsen",
+          "Babybedje op verzoek"
+        ]
+      },
+      {
+        "name": "Badkamer",
+        "text": "Regendouche, handdoekradiator en wasmachine. Schone handdoeken liggen klaar.",
+        "tags": [
+          "Regendouche",
+          "Wasmachine",
+          "Handdoeken inbegrepen"
+        ]
+      },
+      {
+        "name": "Huis en ingang",
+        "text": "Een eigen ingang direct aan de straat en inchecken met een code. Aan de straat voor het huis zijn gratis openbare parkeerplaatsen.",
+        "tags": [
+          "Eigen ingang",
+          "Toegangscode",
+          "Gratis parkeren"
+        ]
+      }
+    ],
+    "all": "Alle",
+    "lead": "Echte foto's van het appartement. Tik op een foto om hem groot te bekijken."
+  },
+  "amen": {
+    "title": "Alles wat een vakantie nodig heeft",
+    "groups": [
+      {
+        "name": "Keuken",
+        "items": [
+          "Oven en kookplaat",
+          "Vaatwasser",
+          "Koelkast",
+          "Magnetron",
+          "Volautomatische koffiemachine en waterkoker",
+          "Airfryer",
+          "Servies, pannen en bestek"
+        ]
+      },
+      {
+        "name": "Wonen en techniek",
+        "items": [
+          "Gratis wifi",
+          "Smart-tv met streaming",
+          "Slaapbank",
+          "Werkplek",
+          "Ventilator",
+          "Geluidsisolatie"
+        ]
+      },
+      {
+        "name": "Slapen",
+        "items": [
+          "Tweepersoonsbed in slaapkamer 1",
+          "Twee uitschuifbare tweepersoonsbedden in slaapkamer 2",
+          "Kledingkasten",
+          "Gordijnen en rolluiken"
+        ]
+      },
+      {
+        "name": "Badkamer",
+        "items": [
+          "Regendouche",
+          "Handdoeken en badjassen",
+          "Douchegel en verzorgingsproducten",
+          "Wasmachine en droogrek",
+          "Handdoekradiator"
+        ]
+      },
+      {
+        "name": "Gezin",
+        "items": [
+          "Kinderen van alle leeftijden welkom",
+          "Babybedje op verzoek, gratis",
+          "Ruimte voor maximaal 7 personen",
+          "Huisdieren op aanvraag"
+        ]
+      },
+      {
+        "name": "Aankomst en huis",
+        "items": [
+          "Gratis openbare parkeerplaatsen aan de straat (niet te reserveren)",
+          "Eigen ingang op de begane grond",
+          "Inchecken met een code",
+          "Rookvrij appartement"
+        ]
+      }
     ]
-   },
-   {
-    "name": "Wonen en techniek",
+  },
+  "gutach": {
+    "illu_alt": "Tekening van het Gutachdal met een Zwarte Woud-boerderij, sparren, een spoorviaduct en rode bollen",
+    "title": "Gutach: hier komt de Bollenhut vandaan",
+    "p": [
+      "Veertien rode wollen bollen op een witte strohoed: de Bollenhut is het bekendste symbool van het Zwarte Woud. En hier hoort hij thuis. Van oudsher wordt hij alleen gedragen in Gutach en de buurdorpen Kirnbach en Reichenbach: rood door ongetrouwde vrouwen, zwart door getrouwde.",
+      "Rond het dorp ligt het Zwarte Woud uit het prentenboek: weiden, beboste hellingen, oude boerderijen en middenin de Schwarzwaldbahn."
+    ],
     "items": [
-     "Gratis wifi",
-     "Smart-tv met streaming",
-     "Slaapbank",
-     "Werkplek",
-     "Ventilator",
-     "Geluidsisolatie"
-    ]
-   },
-   {
-    "name": "Slapen",
+      {
+        "name": "Openluchtmuseum Vogtsbauernhof",
+        "where": "ongeveer 3 km",
+        "text": "Eeuwenoude Zwarte Woud-boerderijen, ambachten in bedrijf en boerentuinen: zo leefde men hier tot 600 jaar geleden."
+      },
+      {
+        "name": "Zomerrodelbaan Gutach",
+        "where": "in het dorp",
+        "text": "Met de Schwarzwaldbob door bos en weiden naar beneden. Kinderen vinden het geweldig, volwassenen ook."
+      },
+      {
+        "name": "Park mit allen Sinnen (blotevoetenpad)",
+        "where": "aan de Hauptstraße",
+        "text": "Meer dan twee kilometer blotevoetenpad met geurpaviljoens en voelstations, plus uitzicht over het Gutachdal."
+      },
+      {
+        "name": "Schwarzwaldbahn en viaduct van Hornberg",
+        "where": "ongeveer 5 km",
+        "text": "De spoorlijn slingert met lussen en tunnels de berg op. In Hornberg voert een viaduct met zeven bogen haar over de stad."
+      },
+      {
+        "name": "Watervallen van Triberg",
+        "where": "het dal omhoog",
+        "text": "De Gutach, de rivier die ook door ons dorp stroomt, stort in Triberg in zeven trappen 163 meter naar beneden: de hoogste watervallen van Duitsland."
+      },
+      {
+        "name": "Wandelen vanuit Gutach",
+        "where": "vanuit het dorpscentrum",
+        "text": "Bijvoorbeeld de ronde over de Farrenkopf met de Hasemann-hut: ruim tien kilometer met weids uitzicht over het dal."
+      }
+    ],
+    "trips": "Voor dagtochten: Freiburg ligt op ongeveer 47 km, het Duitse Klokkenmuseum in Furtwangen op ongeveer 29 km. Ook Straatsburg en Europa-Park in Rust zijn goed te bereiken."
+  },
+  "loc": {
+    "title": "Midden in het dorp, snel overal",
+    "p": "Het appartement ligt midden in het dorp aan de Hauptstraße. Een restaurant en de bakker zijn een paar stappen verderop, en via de B33 rijdt u alle kanten op.",
+    "note": "Let op bij de navigatie: Gutach (Schwarzwaldbahn), postcode 77793 – niet Gutach im Breisgau.",
+    "map": "Openen in Google Maps",
+    "near": [
+      [
+        "Gasthof Krone (restaurant)",
+        "50 m"
+      ],
+      [
+        "Enzo's le Bistro",
+        "50 m"
+      ],
+      [
+        "Bakkerij Dorfbeck",
+        "200 m"
+      ],
+      [
+        "Treinhalte Gutach Freilichtmuseum",
+        "2,9 km"
+      ],
+      [
+        "Station Hornberg",
+        "4,7 km"
+      ],
+      [
+        "Verwarmd openluchtbad Hornberg",
+        "6 km"
+      ],
+      [
+        "Luchthaven Straatsburg",
+        "65 km"
+      ],
+      [
+        "Luchthaven Karlsruhe/Baden-Baden",
+        "87 km"
+      ]
+    ],
+    "route": "Route plannen",
+    "show": "Kaart tonen",
+    "notice": "De kaart wordt pas na uw klik door Google Maps geladen. Daarbij worden gegevens zoals uw IP-adres naar Google verstuurd.",
+    "near_title": "In de buurt",
+    "addr": "Adres"
+  },
+  "rev": {
+    "title": "Wat gasten zeggen",
+    "of": "van de 10",
+    "score_label": "Heel goed",
+    "source": "Op basis van 60 gastbeoordelingen op Booking.com, stand 12/2026.",
+    "cats": [
+      "Gastheer",
+      "Wifi",
+      "Prijs-kwaliteit",
+      "Faciliteiten",
+      "Netheid",
+      "Comfort",
+      "Ligging"
+    ],
+    "praise_title": "Dit noemen gasten het vaakst",
+    "praise": [
+      "Heel schoon en pas gerenoveerd",
+      "Keuken en badkamer tot in de details uitgerust",
+      "Comfortabele bedden",
+      "Gratis parkeren vlak bij het huis",
+      "Centrale ligging: bakker, slager en restaurant om de hoek",
+      "Eenvoudige sleuteloverdracht en een gastheer die snel helpt"
+    ],
+    "praise_note": "Samengevat uit beoordelingen op Booking.com.",
+    "link": "Alle beoordelingen op Booking.com lezen"
+  },
+  "req": {
+    "title": "Beschikbaarheid aanvragen",
+    "p": "Stuur ons uw gewenste data. U krijgt een persoonlijk antwoord, rechtstreeks van de gastheer.",
+    "or": "Liever via het platform boeken?",
+    "booking": "Het appartement op Booking.com",
+    "msg": "Hallo, ik heb interesse in vakantieappartement Bollenhutzauber in Gutach.",
+    "arrival": "Aankomst",
+    "departure": "Vertrek",
+    "adults": "Volwassenen",
+    "children": "Kinderen",
+    "name": "Uw naam",
+    "message": "Bericht (optioneel)",
+    "err_dates": "Kies een aankomst- en vertrekdatum.",
+    "err_order": "De vertrekdatum moet na de aankomstdatum liggen.",
+    "err_name": "Vul uw naam in.",
+    "wa": "Aanvragen via WhatsApp",
+    "mail": "Aanvragen per e-mail",
+    "ready": "Uw aanvraag staat klaar. Verstuur hem nu in WhatsApp.",
+    "open": "WhatsApp openen",
+    "privacy": "Het formulier slaat niets op deze website op. Het zet alleen uw bericht klaar.",
+    "form_title": "Aanvraag sturen",
+    "call": "Bellen",
+    "mail_label": "E-mail",
+    "book": "Online boeken"
+  },
+  "faq": {
+    "title": "Goed om te weten",
     "items": [
-     "Tweepersoonsbed in slaapkamer 1",
-     "Twee uitschuifbare tweepersoonsbedden in slaapkamer 2",
-     "Kledingkasten",
-     "Gordijnen en rolluiken"
+      [
+        "Wanneer kan ik in- en uitchecken?",
+        "Inchecken kan van 15.00 tot 18.00 uur, uitchecken van 8.00 tot 10.00 uur. Laat ons uw aankomsttijd vooraf weten."
+      ],
+      [
+        "Hoeveel personen kunnen er slapen?",
+        "Maximaal 7 personen: een tweepersoonsbed in de eerste slaapkamer, twee tweepersoonsbedden in de tweede en een slaapbank in de woonkamer."
+      ],
+      [
+        "Waar kan ik parkeren?",
+        "Aan de straat, direct voor het huis, zijn meerdere gratis openbare parkeerplaatsen. Ze horen niet bij het appartement en kunnen niet worden gereserveerd."
+      ],
+      [
+        "Zijn huisdieren toegestaan?",
+        "Op aanvraag, eventueel tegen een toeslag. Stuur ons een bericht voordat u boekt."
+      ],
+      [
+        "Is er een babybedje?",
+        "Ja. Voor kinderen tot 3 jaar zetten we op verzoek gratis een babybedje neer, zolang het beschikbaar is."
+      ],
+      [
+        "Is het appartement drempelvrij?",
+        "Het ligt op de begane grond, maar er zijn enkele treden bij de ingang en in het appartement. Drempelvrij is het dus niet."
+      ],
+      [
+        "Mag er gerookt of gefeest worden?",
+        "Nee. Het appartement is rookvrij en feesten zijn niet toegestaan."
+      ]
     ]
-   },
-   {
-    "name": "Badkamer",
+  },
+  "foot": {
+    "legal": "Juridisch",
+    "imprint": "Colofon (Impressum)",
+    "privacy": "Privacy",
+    "contact": "Contact",
+    "times": "Inchecken en uitchecken"
+  },
+  "top": {
+    "hours": "Inchecken 15–18 uur · Uitchecken 8–10 uur"
+  },
+  "trust": [
+    "50 m² woonoppervlak",
+    "2 slaapkamers",
+    "Tot 7 gasten",
+    "Gratis parkeerplaatsen voor de deur",
+    "Gratis wifi"
+  ],
+  "steps": {
+    "eyebrow": "Zo boekt u",
+    "title": "In drie stappen op vakantie",
     "items": [
-     "Regendouche",
-     "Handdoeken en badjassen",
-     "Douchegel en verzorgingsproducten",
-     "Wasmachine en droogrek",
-     "Handdoekradiator"
+      {
+        "name": "Aanvraag sturen",
+        "text": "Stuur ons uw gewenste data en het aantal personen via het formulier op deze pagina."
+      },
+      {
+        "name": "Antwoord van de gastheer",
+        "text": "U hoort persoonlijk of het appartement vrij is en krijgt alle informatie om te boeken."
+      },
+      {
+        "name": "Aankomen en genieten",
+        "text": "Inchecken van 15.00 tot 18.00 uur met een code. Aan de straat zijn gratis openbare parkeerplaatsen."
+      }
     ]
-   },
-   {
-    "name": "Gezin",
-    "items": [
-     "Kinderen van alle leeftijden welkom",
-     "Babybedje op verzoek, gratis",
-     "Ruimte voor maximaal 7 personen",
-     "Huisdieren op aanvraag"
-    ]
-   },
-   {
-    "name": "Aankomst en huis",
-    "items": [
-     "Gratis parkeren voor het huis",
-     "Eigen ingang op de begane grond",
-     "Inchecken met een code",
-     "Rookvrij appartement"
-    ]
-   }
-  ]
- },
- "gutach": {
-  "illu_alt": "Tekening van het Gutachdal met een Zwarte Woud-boerderij, sparren, een spoorviaduct en rode bollen",
-  "title": "Gutach: hier komt de Bollenhut vandaan",
-  "p": [
-   "Veertien rode wollen bollen op een witte strohoed: de Bollenhut is het bekendste symbool van het Zwarte Woud. En hier hoort hij thuis. Van oudsher wordt hij alleen gedragen in Gutach en de buurdorpen Kirnbach en Reichenbach: rood door ongetrouwde vrouwen, zwart door getrouwde.",
-   "Rond het dorp ligt het Zwarte Woud uit het prentenboek: weiden, beboste hellingen, oude boerderijen en middenin de Schwarzwaldbahn."
-  ],
-  "items": [
-   {
-    "name": "Openluchtmuseum Vogtsbauernhof",
-    "where": "ongeveer 3 km",
-    "text": "Eeuwenoude Zwarte Woud-boerderijen, ambachten in bedrijf en boerentuinen: zo leefde men hier tot 600 jaar geleden."
-   },
-   {
-    "name": "Zomerrodelbaan Gutach",
-    "where": "in het dorp",
-    "text": "Met de Schwarzwaldbob door bos en weiden naar beneden. Kinderen vinden het geweldig, volwassenen ook."
-   },
-   {
-    "name": "Park mit allen Sinnen (blotevoetenpad)",
-    "where": "aan de Hauptstraße",
-    "text": "Meer dan twee kilometer blotevoetenpad met geurpaviljoens en voelstations, plus uitzicht over het Gutachdal."
-   },
-   {
-    "name": "Schwarzwaldbahn en viaduct van Hornberg",
-    "where": "ongeveer 5 km",
-    "text": "De spoorlijn slingert met lussen en tunnels de berg op. In Hornberg voert een viaduct met zeven bogen haar over de stad."
-   },
-   {
-    "name": "Watervallen van Triberg",
-    "where": "het dal omhoog",
-    "text": "De Gutach, de rivier die ook door ons dorp stroomt, stort in Triberg in zeven trappen 163 meter naar beneden: de hoogste watervallen van Duitsland."
-   },
-   {
-    "name": "Wandelen vanuit Gutach",
-    "where": "vanuit het dorpscentrum",
-    "text": "Bijvoorbeeld de ronde over de Farrenkopf met de Hasemann-hut: ruim tien kilometer met weids uitzicht over het dal."
-   }
-  ],
-  "trips": "Voor dagtochten: Freiburg ligt op ongeveer 47 km, het Duitse Klokkenmuseum in Furtwangen op ongeveer 29 km. Ook Straatsburg en Europa-Park in Rust zijn goed te bereiken."
- },
- "loc": {
-  "title": "Midden in het dorp, snel overal",
-  "p": "Het appartement ligt midden in het dorp aan de Hauptstraße. Een restaurant en de bakker zijn een paar stappen verderop, en via de B33 rijdt u alle kanten op.",
-  "note": "Let op bij de navigatie: Gutach (Schwarzwaldbahn), postcode 77793 – niet Gutach im Breisgau.",
-  "map": "Openen in Google Maps",
-  "near": [
-   [
-    "Gasthof Krone (restaurant)",
-    "50 m"
-   ],
-   [
-    "Enzo's le Bistro",
-    "50 m"
-   ],
-   [
-    "Bakkerij Dorfbeck",
-    "200 m"
-   ],
-   [
-    "Treinhalte Gutach Freilichtmuseum",
-    "2,9 km"
-   ],
-   [
-    "Station Hornberg",
-    "4,7 km"
-   ],
-   [
-    "Verwarmd openluchtbad Hornberg",
-    "6 km"
-   ],
-   [
-    "Luchthaven Straatsburg",
-    "65 km"
-   ],
-   [
-    "Luchthaven Karlsruhe/Baden-Baden",
-    "87 km"
-   ]
-  ],
-  "route": "Route plannen",
-  "show": "Kaart tonen",
-  "notice": "De kaart wordt pas na uw klik door Google Maps geladen. Daarbij worden gegevens zoals uw IP-adres naar Google verstuurd.",
-  "near_title": "In de buurt",
-  "addr": "Adres"
- },
- "rev": {
-  "title": "Wat gasten zeggen",
-  "of": "van de 10",
-  "score_label": "Heel goed",
-  "source": "Op basis van 60 gastbeoordelingen op Booking.com, stand 12/2026.",
-  "cats": [
-   "Gastheer",
-   "Wifi",
-   "Prijs-kwaliteit",
-   "Faciliteiten",
-   "Netheid",
-   "Comfort",
-   "Ligging"
-  ],
-  "praise_title": "Dit noemen gasten het vaakst",
-  "praise": [
-   "Heel schoon en pas gerenoveerd",
-   "Keuken en badkamer tot in de details uitgerust",
-   "Comfortabele bedden",
-   "Gratis parkeren direct voor de deur",
-   "Centrale ligging: bakker, slager en restaurant om de hoek",
-   "Eenvoudige sleuteloverdracht en een gastheer die snel helpt"
-  ],
-  "praise_note": "Samengevat uit beoordelingen op Booking.com.",
-  "link": "Alle beoordelingen op Booking.com lezen"
- },
- "req": {
-  "title": "Beschikbaarheid aanvragen",
-  "p": "Stuur ons uw gewenste data. U krijgt een persoonlijk antwoord, rechtstreeks van de gastheer.",
-  "or": "Liever via het platform boeken?",
-  "booking": "Het appartement op Booking.com",
-  "msg": "Hallo, ik heb interesse in vakantieappartement Bollenhutzauber in Gutach.",
-  "arrival": "Aankomst",
-  "departure": "Vertrek",
-  "adults": "Volwassenen",
-  "children": "Kinderen",
-  "name": "Uw naam",
-  "message": "Bericht (optioneel)",
-  "err_dates": "Kies een aankomst- en vertrekdatum.",
-  "err_order": "De vertrekdatum moet na de aankomstdatum liggen.",
-  "err_name": "Vul uw naam in.",
-  "wa": "Aanvragen via WhatsApp",
-  "mail": "Aanvragen per e-mail",
-  "ready": "Uw aanvraag staat klaar. Verstuur hem nu in WhatsApp.",
-  "open": "WhatsApp openen",
-  "privacy": "Het formulier slaat niets op deze website op. Het zet alleen uw bericht klaar.",
-  "form_title": "Aanvraag sturen",
-  "call": "Bellen",
-  "mail_label": "E-mail",
-  "book": "Online boeken"
- },
- "faq": {
-  "title": "Goed om te weten",
-  "items": [
-   [
-    "Wanneer kan ik in- en uitchecken?",
-    "Inchecken kan van 15.00 tot 18.00 uur, uitchecken van 8.00 tot 10.00 uur. Laat ons uw aankomsttijd vooraf weten."
-   ],
-   [
-    "Hoeveel personen kunnen er slapen?",
-    "Maximaal 7 personen: een tweepersoonsbed in de eerste slaapkamer, twee tweepersoonsbedden in de tweede en een slaapbank in de woonkamer."
-   ],
-   [
-    "Waar kan ik parkeren?",
-    "Gratis, direct voor het huis."
-   ],
-   [
-    "Zijn huisdieren toegestaan?",
-    "Op aanvraag, eventueel tegen een toeslag. Stuur ons een bericht voordat u boekt."
-   ],
-   [
-    "Is er een babybedje?",
-    "Ja. Voor kinderen tot 3 jaar zetten we op verzoek gratis een babybedje neer, zolang het beschikbaar is."
-   ],
-   [
-    "Is het appartement drempelvrij?",
-    "Het ligt op de begane grond, maar er zijn enkele treden bij de ingang en in het appartement. Drempelvrij is het dus niet."
-   ],
-   [
-    "Mag er gerookt of gefeest worden?",
-    "Nee. Het appartement is rookvrij en feesten zijn niet toegestaan."
-   ]
-  ]
- },
- "foot": {
-  "legal": "Juridisch",
-  "imprint": "Colofon (Impressum)",
-  "privacy": "Privacy",
-  "contact": "Contact",
-  "times": "Inchecken en uitchecken"
- },
- "top": {
-  "hours": "Inchecken 15–18 uur · Uitchecken 8–10 uur"
- },
- "trust": [
-  "50 m² woonoppervlak",
-  "2 slaapkamers",
-  "Tot 7 gasten",
-  "Parkeren voor de deur",
-  "Gratis wifi"
- ],
- "steps": {
-  "eyebrow": "Zo boekt u",
-  "title": "In drie stappen op vakantie",
-  "items": [
-   {
-    "name": "Aanvraag sturen",
-    "text": "Stuur ons uw gewenste data en het aantal personen via het formulier op deze pagina."
-   },
-   {
-    "name": "Antwoord van de gastheer",
-    "text": "U hoort persoonlijk of het appartement vrij is en krijgt alle informatie om te boeken."
-   },
-   {
-    "name": "Aankomen en genieten",
-    "text": "Inchecken van 15.00 tot 18.00 uur met een code. De auto staat gratis voor het huis."
-   }
-  ]
- }
+  }
 }

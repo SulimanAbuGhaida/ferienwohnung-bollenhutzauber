@@ -1,424 +1,424 @@
 {
- "code": "it",
- "lang_attr": "it",
- "dir": "ltr",
- "native": "Italiano",
- "hreflang": "it",
- "og_locale": "it_IT",
- "dec": ",",
- "meta": {
-  "title": "Appartamento vacanze a Gutach, Foresta Nera | Bollenhutzauber",
-  "description": "Appartamento appena ristrutturato a Gutach, nella Foresta Nera: 50 m², 2 camere, fino a 7 ospiti, cucina completa, Wi-Fi e parcheggio gratuito davanti alla porta."
- },
- "nav": {
-  "skip": "Vai al contenuto",
-  "menu": "Menu",
-  "apartment": "Appartamento",
-  "amenities": "Dotazioni",
-  "gutach": "Gutach",
-  "location": "Posizione",
-  "reviews": "Recensioni",
-  "faq": "Domande",
-  "language": "Scegli la lingua",
-  "request": "Richiedi",
-  "close": "Chiudi",
-  "gallery": "Galleria",
-  "contact": "Contatti"
- },
- "hero": {
-  "kind": "Appartamento vacanze",
-  "sub": "Abitare moderno nella patria del Bollenhut: 50 m² nel cuore di Gutach, nella Foresta Nera, con ingresso indipendente e parcheggio davanti alla porta.",
-  "cta": "Richiedi disponibilità",
-  "cta2": "Guarda l'appartamento",
-  "alt": "Soggiorno dell'appartamento Bollenhutzauber con divano in velluto blu e quadro del Bollenhut",
-  "facts": [
-   [
-    "50 m²",
-    "di superficie"
-   ],
-   [
-    "2",
-    "camere da letto"
-   ],
-   [
-    "7",
-    "ospiti al massimo"
-   ],
-   [
-    "8,4",
-    "su 10 su Booking.com"
-   ]
-  ],
-  "eyebrow": "50 m² · 2 camere · fino a 7 ospiti · parcheggio davanti alla porta",
-  "h1a": "Appartamento a Gutach.",
-  "h1b": "Nella Foresta Nera.",
-  "photos": "Guarda le foto",
-  "see_loc": "Vedi la posizione"
- },
- "apt": {
-  "title": "Arrivare, aprire la porta, iniziare la vacanza",
-  "p": [
-   "L'appartamento si trova al piano terra di una casa con una storia: qui c'era il parrucchiere del paese, e le scritte «Herrensalon» e «Damensalon» sono ancora sulla facciata. All'interno è tutto appena ristrutturato, luminoso e moderno.",
-   "Due camere da letto, un soggiorno con cucina e tavolo da pranzo e un bagno moderno con doccia offrono spazio a famiglie, due coppie o un piccolo gruppo. Panetteria, macelleria e ristorante sono a pochi passi, e l'auto si parcheggia gratis davanti a casa."
-  ],
-  "facts": [
-   [
-    "Superficie",
-    "50 m²"
-   ],
-   [
-    "Posizione",
-    "Piano terra, ingresso indipendente"
-   ],
-   [
-    "Camere",
-    "2"
-   ],
-   [
-    "Letti",
-    "3 letti matrimoniali, 1 divano letto"
-   ],
-   [
-    "Bagno",
-    "Bagno con doccia a pioggia"
-   ],
-   [
-    "Ospiti",
-    "fino a 7 persone"
-   ],
-   [
-    "Check-in",
-    "dalle 15 alle 18"
-   ],
-   [
-    "Check-out",
-    "dalle 8 alle 10"
-   ]
-  ]
- },
- "rooms": {
-  "title": "Un giro per l'appartamento",
-  "prev": "Foto precedente",
-  "next": "Foto successiva",
-  "open": "Ingrandisci la foto",
-  "items": [
-   {
-    "name": "Soggiorno, cucina e pranzo",
-    "text": "Divano in velluto blu, grande Smart TV e una cucina in cui non manca nulla: forno, lavastoviglie, microonde, friggitrice ad aria e macchina da caffè automatica. Il tavolo da pranzo si apre dalla libreria a parete.",
-    "tags": [
-     "Smart TV",
-     "Divano letto",
-     "Cucina completa"
+  "code": "it",
+  "lang_attr": "it",
+  "dir": "ltr",
+  "native": "Italiano",
+  "hreflang": "it",
+  "og_locale": "it_IT",
+  "dec": ",",
+  "meta": {
+    "title": "Appartamento vacanze a Gutach, Foresta Nera | Bollenhutzauber",
+    "description": "Appartamento appena ristrutturato a Gutach, nella Foresta Nera: 50 m², 2 camere, fino a 7 ospiti, cucina completa, Wi-Fi e parcheggi gratuiti davanti alla porta."
+  },
+  "nav": {
+    "skip": "Vai al contenuto",
+    "menu": "Menu",
+    "apartment": "Appartamento",
+    "amenities": "Dotazioni",
+    "gutach": "Gutach",
+    "location": "Posizione",
+    "reviews": "Recensioni",
+    "faq": "Domande",
+    "language": "Scegli la lingua",
+    "request": "Richiedi",
+    "close": "Chiudi",
+    "gallery": "Galleria",
+    "contact": "Contatti"
+  },
+  "hero": {
+    "kind": "Appartamento vacanze",
+    "sub": "Abitare moderno nella patria del Bollenhut: 50 m² nel cuore di Gutach, nella Foresta Nera, con ingresso indipendente e parcheggi gratuiti davanti alla porta.",
+    "cta": "Richiedi disponibilità",
+    "cta2": "Guarda l'appartamento",
+    "alt": "Soggiorno dell'appartamento Bollenhutzauber con divano in velluto blu e quadro del Bollenhut",
+    "facts": [
+      [
+        "50 m²",
+        "di superficie"
+      ],
+      [
+        "2",
+        "camere da letto"
+      ],
+      [
+        "7",
+        "ospiti al massimo"
+      ],
+      [
+        "8,4",
+        "su 10 su Booking.com"
+      ]
+    ],
+    "eyebrow": "50 m² · 2 camere · fino a 7 ospiti · parcheggi gratuiti davanti alla porta",
+    "h1a": "Appartamento a Gutach.",
+    "h1b": "Nella Foresta Nera.",
+    "photos": "Guarda le foto",
+    "see_loc": "Vedi la posizione"
+  },
+  "apt": {
+    "title": "Arrivare, aprire la porta, iniziare la vacanza",
+    "p": [
+      "L'appartamento si trova al piano terra di una casa con una storia: qui c'era il parrucchiere del paese, e le scritte «Herrensalon» e «Damensalon» sono ancora sulla facciata. All'interno è tutto appena ristrutturato, luminoso e moderno.",
+      "Due camere da letto, un soggiorno con cucina e tavolo da pranzo e un bagno moderno con doccia offrono spazio a famiglie, due coppie o un piccolo gruppo. Panetteria, macelleria e ristorante sono a pochi passi, e in strada davanti a casa ci sono parcheggi pubblici gratuiti."
+    ],
+    "facts": [
+      [
+        "Superficie",
+        "50 m²"
+      ],
+      [
+        "Posizione",
+        "Piano terra, ingresso indipendente"
+      ],
+      [
+        "Camere",
+        "2"
+      ],
+      [
+        "Letti",
+        "3 letti matrimoniali, 1 divano letto"
+      ],
+      [
+        "Bagno",
+        "Bagno con doccia a pioggia"
+      ],
+      [
+        "Ospiti",
+        "fino a 7 persone"
+      ],
+      [
+        "Check-in",
+        "dalle 15 alle 18"
+      ],
+      [
+        "Check-out",
+        "dalle 8 alle 10"
+      ]
     ]
-   },
-   {
-    "name": "Camera 1",
-    "text": "Letto matrimoniale, armadio e una finestra sul verde.",
-    "tags": [
-     "Letto matrimoniale",
-     "Armadio",
-     "Vista sul verde"
-    ]
-   },
-   {
-    "name": "Camera 2",
-    "text": "Due letti che si allungano ciascuno fino a diventare matrimoniali: ideali per bambini, amici o nonni. Su richiesta aggiungiamo gratis una culla.",
-    "tags": [
-     "2 letti estraibili",
-     "Fino a 4 posti letto",
-     "Culla su richiesta"
-    ]
-   },
-   {
-    "name": "Bagno",
-    "text": "Doccia a pioggia, scaldasalviette e lavatrice. Gli asciugamani puliti vi aspettano.",
-    "tags": [
-     "Doccia a pioggia",
-     "Lavatrice",
-     "Asciugamani inclusi"
-    ]
-   },
-   {
-    "name": "Casa e ingresso",
-    "text": "Ingresso indipendente direttamente dalla strada e check-in con codice. Il parcheggio davanti a casa è gratuito.",
-    "tags": [
-     "Ingresso indipendente",
-     "Codice d'accesso",
-     "Parcheggio gratuito"
-    ]
-   }
-  ],
-  "all": "Tutte",
-  "lead": "Foto reali dell'appartamento. Toccate una foto per vederla in grande."
- },
- "amen": {
-  "title": "Tutto quello che serve in vacanza",
-  "groups": [
-   {
-    "name": "Cucina",
+  },
+  "rooms": {
+    "title": "Un giro per l'appartamento",
+    "prev": "Foto precedente",
+    "next": "Foto successiva",
+    "open": "Ingrandisci la foto",
     "items": [
-     "Forno e piano cottura",
-     "Lavastoviglie",
-     "Frigorifero",
-     "Microonde",
-     "Macchina da caffè automatica e bollitore",
-     "Friggitrice ad aria",
-     "Stoviglie, pentole e posate"
+      {
+        "name": "Soggiorno, cucina e pranzo",
+        "text": "Divano in velluto blu, grande Smart TV e una cucina in cui non manca nulla: forno, lavastoviglie, microonde, friggitrice ad aria e macchina da caffè automatica. Il tavolo da pranzo si apre dalla libreria a parete.",
+        "tags": [
+          "Smart TV",
+          "Divano letto",
+          "Cucina completa"
+        ]
+      },
+      {
+        "name": "Camera 1",
+        "text": "Letto matrimoniale, armadio e una finestra sul verde.",
+        "tags": [
+          "Letto matrimoniale",
+          "Armadio",
+          "Vista sul verde"
+        ]
+      },
+      {
+        "name": "Camera 2",
+        "text": "Due letti che si allungano ciascuno fino a diventare matrimoniali: ideali per bambini, amici o nonni. Su richiesta aggiungiamo gratis una culla.",
+        "tags": [
+          "2 letti estraibili",
+          "Fino a 4 posti letto",
+          "Culla su richiesta"
+        ]
+      },
+      {
+        "name": "Bagno",
+        "text": "Doccia a pioggia, scaldasalviette e lavatrice. Gli asciugamani puliti vi aspettano.",
+        "tags": [
+          "Doccia a pioggia",
+          "Lavatrice",
+          "Asciugamani inclusi"
+        ]
+      },
+      {
+        "name": "Casa e ingresso",
+        "text": "Ingresso indipendente direttamente dalla strada e check-in con codice. In strada davanti a casa ci sono parcheggi pubblici gratuiti.",
+        "tags": [
+          "Ingresso indipendente",
+          "Codice d'accesso",
+          "Parcheggio gratuito"
+        ]
+      }
+    ],
+    "all": "Tutte",
+    "lead": "Foto reali dell'appartamento. Toccate una foto per vederla in grande."
+  },
+  "amen": {
+    "title": "Tutto quello che serve in vacanza",
+    "groups": [
+      {
+        "name": "Cucina",
+        "items": [
+          "Forno e piano cottura",
+          "Lavastoviglie",
+          "Frigorifero",
+          "Microonde",
+          "Macchina da caffè automatica e bollitore",
+          "Friggitrice ad aria",
+          "Stoviglie, pentole e posate"
+        ]
+      },
+      {
+        "name": "Soggiorno e tecnologia",
+        "items": [
+          "Wi-Fi gratuito",
+          "Smart TV con streaming",
+          "Divano letto",
+          "Postazione di lavoro",
+          "Ventilatore",
+          "Insonorizzazione"
+        ]
+      },
+      {
+        "name": "Dormire",
+        "items": [
+          "Letto matrimoniale nella camera 1",
+          "Due letti matrimoniali estraibili nella camera 2",
+          "Armadi",
+          "Tende e tapparelle"
+        ]
+      },
+      {
+        "name": "Bagno",
+        "items": [
+          "Doccia a pioggia",
+          "Asciugamani e accappatoi",
+          "Bagnoschiuma e prodotti da bagno",
+          "Lavatrice e stendino",
+          "Scaldasalviette"
+        ]
+      },
+      {
+        "name": "Famiglia",
+        "items": [
+          "Bambini di tutte le età benvenuti",
+          "Culla gratuita su richiesta",
+          "Spazio per un massimo di 7 persone",
+          "Animali su richiesta"
+        ]
+      },
+      {
+        "name": "Arrivo e casa",
+        "items": [
+          "Parcheggi pubblici gratuiti in strada (non prenotabili)",
+          "Ingresso indipendente al piano terra",
+          "Check-in con codice",
+          "Appartamento per non fumatori"
+        ]
+      }
     ]
-   },
-   {
-    "name": "Soggiorno e tecnologia",
+  },
+  "gutach": {
+    "illu_alt": "Disegno della valle del Gutach con una fattoria della Foresta Nera, abeti, un viadotto ferroviario e pompon rossi",
+    "title": "Gutach: qui è nato il Bollenhut",
+    "p": [
+      "Quattordici pompon rossi di lana su un cappello di paglia bianco: il Bollenhut è il simbolo più famoso della Foresta Nera. E la sua casa è proprio qui. Per tradizione fa parte del costume solo a Gutach e nei paesi vicini di Kirnbach e Reichenbach: rosso per le donne nubili, nero per quelle sposate.",
+      "Intorno al paese, la Foresta Nera da cartolina: prati, pendii boscosi, antiche fattorie e, nel mezzo, la Ferrovia della Foresta Nera."
+    ],
     "items": [
-     "Wi-Fi gratuito",
-     "Smart TV con streaming",
-     "Divano letto",
-     "Postazione di lavoro",
-     "Ventilatore",
-     "Insonorizzazione"
-    ]
-   },
-   {
-    "name": "Dormire",
+      {
+        "name": "Museo all'aperto Vogtsbauernhof",
+        "where": "a circa 3 km",
+        "text": "Fattorie secolari della Foresta Nera, dimostrazioni di antichi mestieri e orti: così si viveva qui fino a 600 anni fa."
+      },
+      {
+        "name": "Pista estiva per slittini di Gutach",
+        "where": "in paese",
+        "text": "Giù con lo Schwarzwaldbob tra bosco e prati. Piace ai bambini, e anche ai grandi."
+      },
+      {
+        "name": "Park mit allen Sinnen (percorso a piedi nudi)",
+        "where": "sulla Hauptstraße",
+        "text": "Oltre due chilometri di sentiero da percorrere a piedi nudi, con padiglioni dei profumi e stazioni tattili, e la vista sulla valle del Gutach."
+      },
+      {
+        "name": "Ferrovia della Foresta Nera e viadotto di Hornberg",
+        "where": "a circa 5 km",
+        "text": "La ferrovia sale la montagna tra tornanti e gallerie. A Hornberg un viadotto a sette archi la porta sopra la città."
+      },
+      {
+        "name": "Cascate di Triberg",
+        "where": "risalendo la valle",
+        "text": "Il Gutach, il fiume che attraversa anche il nostro paese, a Triberg precipita per 163 metri in sette salti: le cascate più alte della Germania."
+      },
+      {
+        "name": "Escursioni da Gutach",
+        "where": "dal centro del paese",
+        "text": "Per esempio l'anello sul Farrenkopf con il rifugio Hasemann: una decina di chilometri con ampia vista sulla valle."
+      }
+    ],
+    "trips": "Per le gite di un giorno: Friburgo dista circa 47 km, il Museo tedesco dell'orologio di Furtwangen circa 29 km. Anche Strasburgo ed Europa-Park a Rust si raggiungono comodamente."
+  },
+  "loc": {
+    "title": "In centro al paese, vicino a tutto",
+    "p": "L'appartamento si trova in pieno centro, sulla Hauptstraße. Ristorante e panetteria sono a pochi passi, e la strada B33 porta in ogni direzione.",
+    "note": "Importante per il navigatore: Gutach (Schwarzwaldbahn), CAP 77793, non Gutach im Breisgau.",
+    "map": "Apri in Google Maps",
+    "near": [
+      [
+        "Gasthof Krone (ristorante)",
+        "50 m"
+      ],
+      [
+        "Enzo's le Bistro",
+        "50 m"
+      ],
+      [
+        "Panetteria Dorfbeck",
+        "200 m"
+      ],
+      [
+        "Fermata Gutach Freilichtmuseum",
+        "2,9 km"
+      ],
+      [
+        "Stazione di Hornberg",
+        "4,7 km"
+      ],
+      [
+        "Piscina all'aperto riscaldata di Hornberg",
+        "6 km"
+      ],
+      [
+        "Aeroporto di Strasburgo",
+        "65 km"
+      ],
+      [
+        "Aeroporto di Karlsruhe/Baden-Baden",
+        "87 km"
+      ]
+    ],
+    "route": "Calcola il percorso",
+    "show": "Mostra la mappa",
+    "notice": "La mappa viene caricata da Google Maps solo dopo il vostro clic. In quel momento dati come il vostro indirizzo IP vengono trasmessi a Google.",
+    "near_title": "Nelle vicinanze",
+    "addr": "Indirizzo"
+  },
+  "rev": {
+    "title": "Cosa dicono gli ospiti",
+    "of": "su 10",
+    "score_label": "Molto buono",
+    "source": "Da 60 recensioni degli ospiti su Booking.com, aggiornato a 12/2026.",
+    "cats": [
+      "Host",
+      "Wi-Fi",
+      "Rapporto qualità-prezzo",
+      "Servizi",
+      "Pulizia",
+      "Comfort",
+      "Posizione"
+    ],
+    "praise_title": "Cosa apprezzano di più gli ospiti",
+    "praise": [
+      "Molto pulito e appena ristrutturato",
+      "Cucina e bagno attrezzati fin nei dettagli",
+      "Letti comodi",
+      "Parcheggio gratuito proprio vicino a casa",
+      "Posizione centrale: panetteria, macelleria e ristorante dietro l'angolo",
+      "Consegna delle chiavi semplice e un host che aiuta subito"
+    ],
+    "praise_note": "Sintesi delle recensioni pubblicate su Booking.com.",
+    "link": "Leggi tutte le recensioni su Booking.com"
+  },
+  "req": {
+    "title": "Richiedi disponibilità",
+    "p": "Scriveteci le date che preferite. Riceverete una risposta personale direttamente dall'host.",
+    "or": "Preferite prenotare tramite il portale?",
+    "booking": "Vedi l'appartamento su Booking.com",
+    "msg": "Buongiorno, sono interessato all'appartamento vacanze Bollenhutzauber a Gutach.",
+    "arrival": "Arrivo",
+    "departure": "Partenza",
+    "adults": "Adulti",
+    "children": "Bambini",
+    "name": "Il vostro nome",
+    "message": "Messaggio (facoltativo)",
+    "err_dates": "Scegliete le date di arrivo e di partenza.",
+    "err_order": "La partenza deve essere successiva all'arrivo.",
+    "err_name": "Inserite il vostro nome.",
+    "wa": "Richiedi via WhatsApp",
+    "mail": "Richiedi via e-mail",
+    "ready": "La richiesta è pronta. Inviatela ora in WhatsApp.",
+    "open": "Apri WhatsApp",
+    "privacy": "Il modulo non salva nulla su questo sito. Prepara soltanto il vostro messaggio.",
+    "form_title": "Invia una richiesta",
+    "call": "Chiama",
+    "mail_label": "E-mail",
+    "book": "Prenota online"
+  },
+  "faq": {
+    "title": "Buono a sapersi",
     "items": [
-     "Letto matrimoniale nella camera 1",
-     "Due letti matrimoniali estraibili nella camera 2",
-     "Armadi",
-     "Tende e tapparelle"
+      [
+        "A che ora sono check-in e check-out?",
+        "Il check-in è dalle 15 alle 18, il check-out dalle 8 alle 10. Vi preghiamo di comunicarci in anticipo l'orario di arrivo."
+      ],
+      [
+        "Quante persone possono alloggiare?",
+        "Fino a 7 persone: un letto matrimoniale nella prima camera, due letti matrimoniali nella seconda e un divano letto in soggiorno."
+      ],
+      [
+        "Dove posso parcheggiare?",
+        "In strada, proprio davanti a casa, ci sono diversi parcheggi pubblici gratuiti. Non appartengono all'appartamento e non si possono prenotare."
+      ],
+      [
+        "Sono ammessi gli animali?",
+        "Su richiesta, eventualmente con un supplemento. Scriveteci prima di prenotare."
+      ],
+      [
+        "C'è una culla?",
+        "Sì. Per i bambini fino a 3 anni mettiamo a disposizione gratis una culla su richiesta, secondo disponibilità."
+      ],
+      [
+        "L'appartamento è accessibile?",
+        "È al piano terra, ma ci sono alcuni gradini all'ingresso e all'interno. Per questo non è privo di barriere."
+      ],
+      [
+        "Si può fumare o fare feste?",
+        "No. L'appartamento è per non fumatori e non sono consentite feste."
+      ]
     ]
-   },
-   {
-    "name": "Bagno",
+  },
+  "foot": {
+    "legal": "Note legali",
+    "imprint": "Note legali (Impressum)",
+    "privacy": "Privacy",
+    "contact": "Contatti",
+    "times": "Check-in e check-out"
+  },
+  "top": {
+    "hours": "Check-in 15–18 · Check-out 8–10"
+  },
+  "trust": [
+    "50 m² di superficie",
+    "2 camere da letto",
+    "Fino a 7 ospiti",
+    "Parcheggi gratuiti davanti alla porta",
+    "Wi-Fi gratuito"
+  ],
+  "steps": {
+    "eyebrow": "Come prenotare",
+    "title": "Tre passi verso la vacanza",
     "items": [
-     "Doccia a pioggia",
-     "Asciugamani e accappatoi",
-     "Bagnoschiuma e prodotti da bagno",
-     "Lavatrice e stendino",
-     "Scaldasalviette"
+      {
+        "name": "Inviate la richiesta",
+        "text": "Scriveteci le date che preferite e il numero di persone con il modulo di questa pagina."
+      },
+      {
+        "name": "Risposta dell'host",
+        "text": "Vi diciamo di persona se l'appartamento è libero e vi diamo tutte le informazioni per prenotare."
+      },
+      {
+        "name": "Arrivate e rilassatevi",
+        "text": "Check-in dalle 15 alle 18 con codice d'accesso. In strada ci sono parcheggi pubblici gratuiti."
+      }
     ]
-   },
-   {
-    "name": "Famiglia",
-    "items": [
-     "Bambini di tutte le età benvenuti",
-     "Culla gratuita su richiesta",
-     "Spazio per un massimo di 7 persone",
-     "Animali su richiesta"
-    ]
-   },
-   {
-    "name": "Arrivo e casa",
-    "items": [
-     "Parcheggio gratuito davanti a casa",
-     "Ingresso indipendente al piano terra",
-     "Check-in con codice",
-     "Appartamento per non fumatori"
-    ]
-   }
-  ]
- },
- "gutach": {
-  "illu_alt": "Disegno della valle del Gutach con una fattoria della Foresta Nera, abeti, un viadotto ferroviario e pompon rossi",
-  "title": "Gutach: qui è nato il Bollenhut",
-  "p": [
-   "Quattordici pompon rossi di lana su un cappello di paglia bianco: il Bollenhut è il simbolo più famoso della Foresta Nera. E la sua casa è proprio qui. Per tradizione fa parte del costume solo a Gutach e nei paesi vicini di Kirnbach e Reichenbach: rosso per le donne nubili, nero per quelle sposate.",
-   "Intorno al paese, la Foresta Nera da cartolina: prati, pendii boscosi, antiche fattorie e, nel mezzo, la Ferrovia della Foresta Nera."
-  ],
-  "items": [
-   {
-    "name": "Museo all'aperto Vogtsbauernhof",
-    "where": "a circa 3 km",
-    "text": "Fattorie secolari della Foresta Nera, dimostrazioni di antichi mestieri e orti: così si viveva qui fino a 600 anni fa."
-   },
-   {
-    "name": "Pista estiva per slittini di Gutach",
-    "where": "in paese",
-    "text": "Giù con lo Schwarzwaldbob tra bosco e prati. Piace ai bambini, e anche ai grandi."
-   },
-   {
-    "name": "Park mit allen Sinnen (percorso a piedi nudi)",
-    "where": "sulla Hauptstraße",
-    "text": "Oltre due chilometri di sentiero da percorrere a piedi nudi, con padiglioni dei profumi e stazioni tattili, e la vista sulla valle del Gutach."
-   },
-   {
-    "name": "Ferrovia della Foresta Nera e viadotto di Hornberg",
-    "where": "a circa 5 km",
-    "text": "La ferrovia sale la montagna tra tornanti e gallerie. A Hornberg un viadotto a sette archi la porta sopra la città."
-   },
-   {
-    "name": "Cascate di Triberg",
-    "where": "risalendo la valle",
-    "text": "Il Gutach, il fiume che attraversa anche il nostro paese, a Triberg precipita per 163 metri in sette salti: le cascate più alte della Germania."
-   },
-   {
-    "name": "Escursioni da Gutach",
-    "where": "dal centro del paese",
-    "text": "Per esempio l'anello sul Farrenkopf con il rifugio Hasemann: una decina di chilometri con ampia vista sulla valle."
-   }
-  ],
-  "trips": "Per le gite di un giorno: Friburgo dista circa 47 km, il Museo tedesco dell'orologio di Furtwangen circa 29 km. Anche Strasburgo ed Europa-Park a Rust si raggiungono comodamente."
- },
- "loc": {
-  "title": "In centro al paese, vicino a tutto",
-  "p": "L'appartamento si trova in pieno centro, sulla Hauptstraße. Ristorante e panetteria sono a pochi passi, e la strada B33 porta in ogni direzione.",
-  "note": "Importante per il navigatore: Gutach (Schwarzwaldbahn), CAP 77793, non Gutach im Breisgau.",
-  "map": "Apri in Google Maps",
-  "near": [
-   [
-    "Gasthof Krone (ristorante)",
-    "50 m"
-   ],
-   [
-    "Enzo's le Bistro",
-    "50 m"
-   ],
-   [
-    "Panetteria Dorfbeck",
-    "200 m"
-   ],
-   [
-    "Fermata Gutach Freilichtmuseum",
-    "2,9 km"
-   ],
-   [
-    "Stazione di Hornberg",
-    "4,7 km"
-   ],
-   [
-    "Piscina all'aperto riscaldata di Hornberg",
-    "6 km"
-   ],
-   [
-    "Aeroporto di Strasburgo",
-    "65 km"
-   ],
-   [
-    "Aeroporto di Karlsruhe/Baden-Baden",
-    "87 km"
-   ]
-  ],
-  "route": "Calcola il percorso",
-  "show": "Mostra la mappa",
-  "notice": "La mappa viene caricata da Google Maps solo dopo il vostro clic. In quel momento dati come il vostro indirizzo IP vengono trasmessi a Google.",
-  "near_title": "Nelle vicinanze",
-  "addr": "Indirizzo"
- },
- "rev": {
-  "title": "Cosa dicono gli ospiti",
-  "of": "su 10",
-  "score_label": "Molto buono",
-  "source": "Da 60 recensioni degli ospiti su Booking.com, aggiornato a 12/2026.",
-  "cats": [
-   "Host",
-   "Wi-Fi",
-   "Rapporto qualità-prezzo",
-   "Servizi",
-   "Pulizia",
-   "Comfort",
-   "Posizione"
-  ],
-  "praise_title": "Cosa apprezzano di più gli ospiti",
-  "praise": [
-   "Molto pulito e appena ristrutturato",
-   "Cucina e bagno attrezzati fin nei dettagli",
-   "Letti comodi",
-   "Parcheggio gratuito proprio davanti alla porta",
-   "Posizione centrale: panetteria, macelleria e ristorante dietro l'angolo",
-   "Consegna delle chiavi semplice e un host che aiuta subito"
-  ],
-  "praise_note": "Sintesi delle recensioni pubblicate su Booking.com.",
-  "link": "Leggi tutte le recensioni su Booking.com"
- },
- "req": {
-  "title": "Richiedi disponibilità",
-  "p": "Scriveteci le date che preferite. Riceverete una risposta personale direttamente dall'host.",
-  "or": "Preferite prenotare tramite il portale?",
-  "booking": "Vedi l'appartamento su Booking.com",
-  "msg": "Buongiorno, sono interessato all'appartamento vacanze Bollenhutzauber a Gutach.",
-  "arrival": "Arrivo",
-  "departure": "Partenza",
-  "adults": "Adulti",
-  "children": "Bambini",
-  "name": "Il vostro nome",
-  "message": "Messaggio (facoltativo)",
-  "err_dates": "Scegliete le date di arrivo e di partenza.",
-  "err_order": "La partenza deve essere successiva all'arrivo.",
-  "err_name": "Inserite il vostro nome.",
-  "wa": "Richiedi via WhatsApp",
-  "mail": "Richiedi via e-mail",
-  "ready": "La richiesta è pronta. Inviatela ora in WhatsApp.",
-  "open": "Apri WhatsApp",
-  "privacy": "Il modulo non salva nulla su questo sito. Prepara soltanto il vostro messaggio.",
-  "form_title": "Invia una richiesta",
-  "call": "Chiama",
-  "mail_label": "E-mail",
-  "book": "Prenota online"
- },
- "faq": {
-  "title": "Buono a sapersi",
-  "items": [
-   [
-    "A che ora sono check-in e check-out?",
-    "Il check-in è dalle 15 alle 18, il check-out dalle 8 alle 10. Vi preghiamo di comunicarci in anticipo l'orario di arrivo."
-   ],
-   [
-    "Quante persone possono alloggiare?",
-    "Fino a 7 persone: un letto matrimoniale nella prima camera, due letti matrimoniali nella seconda e un divano letto in soggiorno."
-   ],
-   [
-    "Dove posso parcheggiare?",
-    "Gratis, proprio davanti a casa."
-   ],
-   [
-    "Sono ammessi gli animali?",
-    "Su richiesta, eventualmente con un supplemento. Scriveteci prima di prenotare."
-   ],
-   [
-    "C'è una culla?",
-    "Sì. Per i bambini fino a 3 anni mettiamo a disposizione gratis una culla su richiesta, secondo disponibilità."
-   ],
-   [
-    "L'appartamento è accessibile?",
-    "È al piano terra, ma ci sono alcuni gradini all'ingresso e all'interno. Per questo non è privo di barriere."
-   ],
-   [
-    "Si può fumare o fare feste?",
-    "No. L'appartamento è per non fumatori e non sono consentite feste."
-   ]
-  ]
- },
- "foot": {
-  "legal": "Note legali",
-  "imprint": "Note legali (Impressum)",
-  "privacy": "Privacy",
-  "contact": "Contatti",
-  "times": "Check-in e check-out"
- },
- "top": {
-  "hours": "Check-in 15–18 · Check-out 8–10"
- },
- "trust": [
-  "50 m² di superficie",
-  "2 camere da letto",
-  "Fino a 7 ospiti",
-  "Parcheggio davanti alla porta",
-  "Wi-Fi gratuito"
- ],
- "steps": {
-  "eyebrow": "Come prenotare",
-  "title": "Tre passi verso la vacanza",
-  "items": [
-   {
-    "name": "Inviate la richiesta",
-    "text": "Scriveteci le date che preferite e il numero di persone con il modulo di questa pagina."
-   },
-   {
-    "name": "Risposta dell'host",
-    "text": "Vi diciamo di persona se l'appartamento è libero e vi diamo tutte le informazioni per prenotare."
-   },
-   {
-    "name": "Arrivate e rilassatevi",
-    "text": "Check-in dalle 15 alle 18 con codice d'accesso. L'auto si parcheggia gratis davanti a casa."
-   }
-  ]
- }
+  }
 }

@@ -1,424 +1,424 @@
 {
- "code": "no",
- "lang_attr": "nb",
- "dir": "ltr",
- "native": "Norsk",
- "hreflang": "no",
- "og_locale": "nb_NO",
- "dec": ",",
- "meta": {
-  "title": "Ferieleilighet i Gutach, Schwarzwald | Bollenhutzauber",
-  "description": "Nyoppusset ferieleilighet i Gutach i Schwarzwald: 50 m², 2 soverom, opptil 7 gjester, fullt utstyrt kjøkken, wifi og gratis parkering rett utenfor døren."
- },
- "nav": {
-  "skip": "Hopp til innholdet",
-  "menu": "Meny",
-  "apartment": "Leiligheten",
-  "amenities": "Utstyr",
-  "gutach": "Gutach",
-  "location": "Beliggenhet",
-  "reviews": "Omtaler",
-  "faq": "Spørsmål",
-  "language": "Velg språk",
-  "request": "Forespørsel",
-  "close": "Lukk",
-  "gallery": "Galleri",
-  "contact": "Kontakt"
- },
- "hero": {
-  "kind": "Ferieleilighet",
-  "sub": "Moderne bolig der Bollenhut-hatten hører hjemme: 50 m² midt i Gutach i Schwarzwald, med egen inngang og parkering rett utenfor døren.",
-  "cta": "Spør om ledige datoer",
-  "cta2": "Se leiligheten",
-  "alt": "Stuen i ferieleiligheten Bollenhutzauber med blå fløyelssofa og Bollenhut-bilde",
-  "facts": [
-   [
-    "50 m²",
-    "boareal"
-   ],
-   [
-    "2",
-    "soverom"
-   ],
-   [
-    "7",
-    "gjester på det meste"
-   ],
-   [
-    "8,4",
-    "av 10 på Booking.com"
-   ]
-  ],
-  "eyebrow": "50 m² · 2 soverom · opptil 7 gjester · parkering utenfor døren",
-  "h1a": "Ferieleilighet i Gutach.",
-  "h1b": "Midt i Schwarzwald.",
-  "photos": "Se bildene",
-  "see_loc": "Se beliggenheten"
- },
- "apt": {
-  "title": "Kom fram, lås opp, start ferien",
-  "p": [
-   "Leiligheten ligger på bakkeplan i et hus med historie: Her lå tidligere bygdas frisørsalong, og skriften «Herrensalon» og «Damensalon» står fortsatt på fasaden. Inne er alt nyoppusset, lyst og moderne.",
-   "To soverom, en stue med kjøkken og spiseplass og et moderne dusjbad gir plass til familier, to par eller en liten gruppe. Bakeri, slakter og restaurant ligger i gangavstand, og bilen står gratis foran huset."
-  ],
-  "facts": [
-   [
-    "Boareal",
-    "50 m²"
-   ],
-   [
-    "Beliggenhet",
-    "Bakkeplan, egen inngang"
-   ],
-   [
-    "Soverom",
-    "2"
-   ],
-   [
-    "Senger",
-    "3 dobbeltsenger, 1 sovesofa"
-   ],
-   [
-    "Bad",
-    "Dusjbad med regndusj"
-   ],
-   [
-    "Gjester",
-    "opptil 7 personer"
-   ],
-   [
-    "Innsjekking",
-    "kl. 15–18"
-   ],
-   [
-    "Utsjekking",
-    "kl. 8–10"
-   ]
-  ]
- },
- "rooms": {
-  "title": "En runde gjennom leiligheten",
-  "prev": "Forrige bilde",
-  "next": "Neste bilde",
-  "open": "Forstørr bildet",
-  "items": [
-   {
-    "name": "Stue, kjøkken og spiseplass",
-    "text": "Blå fløyelssofa, stor smart-TV og et kjøkken der ingenting mangler: stekeovn, oppvaskmaskin, mikrobølgeovn, airfryer og helautomatisk kaffemaskin. Spisebordet slås ut fra vegghyllen.",
-    "tags": [
-     "Smart-TV",
-     "Sovesofa",
-     "Komplett kjøkken"
+  "code": "no",
+  "lang_attr": "nb",
+  "dir": "ltr",
+  "native": "Norsk",
+  "hreflang": "no",
+  "og_locale": "nb_NO",
+  "dec": ",",
+  "meta": {
+    "title": "Ferieleilighet i Gutach, Schwarzwald | Bollenhutzauber",
+    "description": "Nyoppusset ferieleilighet i Gutach i Schwarzwald: 50 m², 2 soverom, opptil 7 gjester, fullt utstyrt kjøkken, wifi og gratis parkeringsplasser utenfor døren."
+  },
+  "nav": {
+    "skip": "Hopp til innholdet",
+    "menu": "Meny",
+    "apartment": "Leiligheten",
+    "amenities": "Utstyr",
+    "gutach": "Gutach",
+    "location": "Beliggenhet",
+    "reviews": "Omtaler",
+    "faq": "Spørsmål",
+    "language": "Velg språk",
+    "request": "Forespørsel",
+    "close": "Lukk",
+    "gallery": "Galleri",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "kind": "Ferieleilighet",
+    "sub": "Moderne bolig der Bollenhut-hatten hører hjemme: 50 m² midt i Gutach i Schwarzwald, med egen inngang og gratis parkeringsplasser utenfor døren.",
+    "cta": "Spør om ledige datoer",
+    "cta2": "Se leiligheten",
+    "alt": "Stuen i ferieleiligheten Bollenhutzauber med blå fløyelssofa og Bollenhut-bilde",
+    "facts": [
+      [
+        "50 m²",
+        "boareal"
+      ],
+      [
+        "2",
+        "soverom"
+      ],
+      [
+        "7",
+        "gjester på det meste"
+      ],
+      [
+        "8,4",
+        "av 10 på Booking.com"
+      ]
+    ],
+    "eyebrow": "50 m² · 2 soverom · opptil 7 gjester · gratis parkeringsplasser utenfor døren",
+    "h1a": "Ferieleilighet i Gutach.",
+    "h1b": "Midt i Schwarzwald.",
+    "photos": "Se bildene",
+    "see_loc": "Se beliggenheten"
+  },
+  "apt": {
+    "title": "Kom fram, lås opp, start ferien",
+    "p": [
+      "Leiligheten ligger på bakkeplan i et hus med historie: Her lå tidligere bygdas frisørsalong, og skriften «Herrensalon» og «Damensalon» står fortsatt på fasaden. Inne er alt nyoppusset, lyst og moderne.",
+      "To soverom, en stue med kjøkken og spiseplass og et moderne dusjbad gir plass til familier, to par eller en liten gruppe. Bakeri, slakter og restaurant ligger i gangavstand, og det er gratis offentlige parkeringsplasser i gaten foran huset."
+    ],
+    "facts": [
+      [
+        "Boareal",
+        "50 m²"
+      ],
+      [
+        "Beliggenhet",
+        "Bakkeplan, egen inngang"
+      ],
+      [
+        "Soverom",
+        "2"
+      ],
+      [
+        "Senger",
+        "3 dobbeltsenger, 1 sovesofa"
+      ],
+      [
+        "Bad",
+        "Dusjbad med regndusj"
+      ],
+      [
+        "Gjester",
+        "opptil 7 personer"
+      ],
+      [
+        "Innsjekking",
+        "kl. 15–18"
+      ],
+      [
+        "Utsjekking",
+        "kl. 8–10"
+      ]
     ]
-   },
-   {
-    "name": "Soverom 1",
-    "text": "Dobbeltseng, klesskap og et vindu mot det grønne.",
-    "tags": [
-     "Dobbeltseng",
-     "Klesskap",
-     "Utsikt mot det grønne"
-    ]
-   },
-   {
-    "name": "Soverom 2",
-    "text": "To senger som hver kan trekkes ut til dobbeltseng: fint for barn, venner eller besteforeldre. Sprinkelseng setter vi inn gratis på forespørsel.",
-    "tags": [
-     "2 uttrekkbare senger",
-     "Opptil 4 soveplasser",
-     "Sprinkelseng på forespørsel"
-    ]
-   },
-   {
-    "name": "Bad",
-    "text": "Regndusj, håndkletørker og vaskemaskin. Rene håndklær ligger klare.",
-    "tags": [
-     "Regndusj",
-     "Vaskemaskin",
-     "Håndklær inkludert"
-    ]
-   },
-   {
-    "name": "Hus og inngang",
-    "text": "Egen inngang rett fra gaten og innsjekking med kode. Parkeringen foran huset er gratis.",
-    "tags": [
-     "Egen inngang",
-     "Innsjekking med kode",
-     "Gratis parkering"
-    ]
-   }
-  ],
-  "all": "Alle",
-  "lead": "Ekte bilder fra leiligheten. Trykk på et bilde for å se det større."
- },
- "amen": {
-  "title": "Alt ferien trenger",
-  "groups": [
-   {
-    "name": "Kjøkken",
+  },
+  "rooms": {
+    "title": "En runde gjennom leiligheten",
+    "prev": "Forrige bilde",
+    "next": "Neste bilde",
+    "open": "Forstørr bildet",
     "items": [
-     "Stekeovn og koketopp",
-     "Oppvaskmaskin",
-     "Kjøleskap",
-     "Mikrobølgeovn",
-     "Helautomatisk kaffemaskin og vannkoker",
-     "Airfryer",
-     "Servise, kjeler og bestikk"
+      {
+        "name": "Stue, kjøkken og spiseplass",
+        "text": "Blå fløyelssofa, stor smart-TV og et kjøkken der ingenting mangler: stekeovn, oppvaskmaskin, mikrobølgeovn, airfryer og helautomatisk kaffemaskin. Spisebordet slås ut fra vegghyllen.",
+        "tags": [
+          "Smart-TV",
+          "Sovesofa",
+          "Komplett kjøkken"
+        ]
+      },
+      {
+        "name": "Soverom 1",
+        "text": "Dobbeltseng, klesskap og et vindu mot det grønne.",
+        "tags": [
+          "Dobbeltseng",
+          "Klesskap",
+          "Utsikt mot det grønne"
+        ]
+      },
+      {
+        "name": "Soverom 2",
+        "text": "To senger som hver kan trekkes ut til dobbeltseng: fint for barn, venner eller besteforeldre. Sprinkelseng setter vi inn gratis på forespørsel.",
+        "tags": [
+          "2 uttrekkbare senger",
+          "Opptil 4 soveplasser",
+          "Sprinkelseng på forespørsel"
+        ]
+      },
+      {
+        "name": "Bad",
+        "text": "Regndusj, håndkletørker og vaskemaskin. Rene håndklær ligger klare.",
+        "tags": [
+          "Regndusj",
+          "Vaskemaskin",
+          "Håndklær inkludert"
+        ]
+      },
+      {
+        "name": "Hus og inngang",
+        "text": "Egen inngang rett fra gaten og innsjekking med kode. Det er gratis offentlige parkeringsplasser i gaten foran huset.",
+        "tags": [
+          "Egen inngang",
+          "Innsjekking med kode",
+          "Gratis parkering"
+        ]
+      }
+    ],
+    "all": "Alle",
+    "lead": "Ekte bilder fra leiligheten. Trykk på et bilde for å se det større."
+  },
+  "amen": {
+    "title": "Alt ferien trenger",
+    "groups": [
+      {
+        "name": "Kjøkken",
+        "items": [
+          "Stekeovn og koketopp",
+          "Oppvaskmaskin",
+          "Kjøleskap",
+          "Mikrobølgeovn",
+          "Helautomatisk kaffemaskin og vannkoker",
+          "Airfryer",
+          "Servise, kjeler og bestikk"
+        ]
+      },
+      {
+        "name": "Stue og teknikk",
+        "items": [
+          "Gratis wifi",
+          "Smart-TV med strømming",
+          "Sovesofa",
+          "Arbeidsplass",
+          "Vifte",
+          "Lydisolering"
+        ]
+      },
+      {
+        "name": "Sove",
+        "items": [
+          "Dobbeltseng på soverom 1",
+          "To uttrekkbare dobbeltsenger på soverom 2",
+          "Klesskap",
+          "Gardiner og rullesjalusier"
+        ]
+      },
+      {
+        "name": "Bad",
+        "items": [
+          "Regndusj",
+          "Håndklær og badekåper",
+          "Dusjsåpe og toalettartikler",
+          "Vaskemaskin og tørkestativ",
+          "Håndkletørker"
+        ]
+      },
+      {
+        "name": "Familie",
+        "items": [
+          "Barn i alle aldre er velkomne",
+          "Sprinkelseng på forespørsel, gratis",
+          "Plass til opptil 7 personer",
+          "Kjæledyr på forespørsel"
+        ]
+      },
+      {
+        "name": "Ankomst og hus",
+        "items": [
+          "Gratis offentlige parkeringsplasser i gaten (kan ikke reserveres)",
+          "Egen inngang på bakkeplan",
+          "Innsjekking med kode",
+          "Røykfri leilighet"
+        ]
+      }
     ]
-   },
-   {
-    "name": "Stue og teknikk",
+  },
+  "gutach": {
+    "illu_alt": "Tegning av Gutachdalen med en Schwarzwald-gård, grantrær, en jernbaneviadukt og røde dusker",
+    "title": "Gutach: her kommer Bollenhut-hatten fra",
+    "p": [
+      "Fjorten røde ulldusker på en hvit stråhatt: Bollenhut er det mest kjente symbolet på Schwarzwald. Og den hører hjemme nettopp her. Etter tradisjonen bæres den bare i Gutach og nabobygdene Kirnbach og Reichenbach – rød for ugifte kvinner, svart for gifte.",
+      "Rundt bygda ligger Schwarzwald som i en billedbok: enger, skogkledde lier, gamle gårder og midt gjennom det hele Schwarzwaldbanen."
+    ],
     "items": [
-     "Gratis wifi",
-     "Smart-TV med strømming",
-     "Sovesofa",
-     "Arbeidsplass",
-     "Vifte",
-     "Lydisolering"
-    ]
-   },
-   {
-    "name": "Sove",
+      {
+        "name": "Friluftsmuseet Vogtsbauernhof",
+        "where": "ca. 3 km",
+        "text": "Flere hundre år gamle Schwarzwald-gårder, håndverk i praksis og bondehager: slik levde man her for opptil 600 år siden."
+      },
+      {
+        "name": "Sommerakebanen i Gutach",
+        "where": "i bygda",
+        "text": "Kjør Schwarzwaldbob ned gjennom skog og enger. Barna elsker det, de voksne også."
+      },
+      {
+        "name": "Park mit allen Sinnen (barfotsti)",
+        "where": "ved Hauptstraße",
+        "text": "Over to kilometer barfotsti med duftpaviljonger og følestasjoner, og utsikt over Gutachdalen."
+      },
+      {
+        "name": "Schwarzwaldbanen og viadukten i Hornberg",
+        "where": "ca. 5 km",
+        "text": "Jernbanen snor seg opp fjellet i svinger og tunneler. I Hornberg bærer en viadukt med sju buer den over byen."
+      },
+      {
+        "name": "Fossene i Triberg",
+        "where": "oppover dalen",
+        "text": "Gutach, elven som også renner gjennom bygda vår, stuper i Triberg 163 meter over sju trinn: Tysklands høyeste fosser."
+      },
+      {
+        "name": "Fotturer fra Gutach",
+        "where": "fra sentrum av bygda",
+        "text": "For eksempel rundturen opp på Farrenkopf med Hasemann-hytta: drøyt ti kilometer med vid utsikt over dalen."
+      }
+    ],
+    "trips": "For dagsturer: Freiburg ligger ca. 47 km unna, og det tyske urmuseet i Furtwangen ca. 29 km. Også Strasbourg og Europa-Park i Rust er lette å nå."
+  },
+  "loc": {
+    "title": "Midt i bygda, kort vei til alt",
+    "p": "Leiligheten ligger midt i sentrum, i Hauptstraße. Restaurant og bakeri er noen få skritt unna, og riksvei B33 tar deg i alle retninger.",
+    "note": "Viktig for GPS-en: Gutach (Schwarzwaldbahn), postnummer 77793 – ikke Gutach im Breisgau.",
+    "map": "Åpne i Google Maps",
+    "near": [
+      [
+        "Gasthof Krone (restaurant)",
+        "50 m"
+      ],
+      [
+        "Enzo's le Bistro",
+        "50 m"
+      ],
+      [
+        "Bakeriet Dorfbeck",
+        "200 m"
+      ],
+      [
+        "Togstoppet Gutach Freilichtmuseum",
+        "2,9 km"
+      ],
+      [
+        "Hornberg stasjon",
+        "4,7 km"
+      ],
+      [
+        "Oppvarmet friluftsbad i Hornberg",
+        "6 km"
+      ],
+      [
+        "Strasbourg lufthavn",
+        "65 km"
+      ],
+      [
+        "Karlsruhe/Baden-Baden lufthavn",
+        "87 km"
+      ]
+    ],
+    "route": "Planlegg rute",
+    "show": "Vis kartet",
+    "notice": "Kartet lastes fra Google Maps først når du klikker. Da sendes opplysninger som IP-adressen din til Google.",
+    "near_title": "I nærheten",
+    "addr": "Adresse"
+  },
+  "rev": {
+    "title": "Hva gjestene sier",
+    "of": "av 10",
+    "score_label": "Veldig bra",
+    "source": "Basert på 60 gjesteomtaler på Booking.com, per 12/2026.",
+    "cats": [
+      "Vert",
+      "Wifi",
+      "Valuta for pengene",
+      "Fasiliteter",
+      "Renhold",
+      "Komfort",
+      "Beliggenhet"
+    ],
+    "praise_title": "Dette trekker gjestene oftest fram",
+    "praise": [
+      "Veldig rent og nyoppusset",
+      "Kjøkken og bad utstyrt ned til minste detalj",
+      "Gode senger",
+      "Gratis parkering like ved huset",
+      "Sentral beliggenhet: bakeri, slakter og restaurant rett rundt hjørnet",
+      "Enkel nøkkeloverlevering og en vert som hjelper raskt"
+    ],
+    "praise_note": "Oppsummert fra omtaler på Booking.com.",
+    "link": "Les alle omtaler på Booking.com"
+  },
+  "req": {
+    "title": "Spør om ledige datoer",
+    "p": "Skriv hvilke datoer du ønsker. Du får et personlig svar direkte fra verten.",
+    "or": "Vil du heller bestille via portalen?",
+    "booking": "Se leiligheten på Booking.com",
+    "msg": "Hei, jeg er interessert i ferieleiligheten Bollenhutzauber i Gutach.",
+    "arrival": "Ankomst",
+    "departure": "Avreise",
+    "adults": "Voksne",
+    "children": "Barn",
+    "name": "Navnet ditt",
+    "message": "Melding (valgfritt)",
+    "err_dates": "Velg ankomst- og avreisedato.",
+    "err_order": "Avreisen må være etter ankomsten.",
+    "err_name": "Skriv inn navnet ditt.",
+    "wa": "Spør via WhatsApp",
+    "mail": "Spør via e-post",
+    "ready": "Forespørselen er klar. Send den nå i WhatsApp.",
+    "open": "Åpne WhatsApp",
+    "privacy": "Skjemaet lagrer ingenting på dette nettstedet. Det gjør bare meldingen din klar.",
+    "form_title": "Send en forespørsel",
+    "call": "Ring",
+    "mail_label": "E-post",
+    "book": "Bestill på nett"
+  },
+  "faq": {
+    "title": "Greit å vite",
     "items": [
-     "Dobbeltseng på soverom 1",
-     "To uttrekkbare dobbeltsenger på soverom 2",
-     "Klesskap",
-     "Gardiner og rullesjalusier"
+      [
+        "Når kan jeg sjekke inn og ut?",
+        "Innsjekking er kl. 15–18, utsjekking kl. 8–10. Gi oss gjerne beskjed om ankomsttiden på forhånd."
+      ],
+      [
+        "Hvor mange er det plass til?",
+        "Opptil 7 personer: én dobbeltseng på det første soverommet, to dobbeltsenger på det andre og en sovesofa i stuen."
+      ],
+      [
+        "Hvor kan jeg parkere?",
+        "I gaten rett foran huset er det flere gratis offentlige parkeringsplasser. De hører ikke til leiligheten og kan ikke reserveres."
+      ],
+      [
+        "Er kjæledyr tillatt?",
+        "På forespørsel, eventuelt mot et tillegg. Skriv til oss før du bestiller."
+      ],
+      [
+        "Finnes det sprinkelseng?",
+        "Ja. For barn opptil 3 år setter vi inn en sprinkelseng gratis på forespørsel, så langt den er ledig."
+      ],
+      [
+        "Er leiligheten tilrettelagt for rullestol?",
+        "Den ligger på bakkeplan, men det er noen trinn ved inngangen og inne i leiligheten. Den er derfor ikke tilrettelagt for rullestol."
+      ],
+      [
+        "Er det lov å røyke eller ha fest?",
+        "Nei. Leiligheten er røykfri, og fester er ikke tillatt."
+      ]
     ]
-   },
-   {
-    "name": "Bad",
+  },
+  "foot": {
+    "legal": "Juridisk informasjon",
+    "imprint": "Utgiver (Impressum)",
+    "privacy": "Personvern",
+    "contact": "Kontakt",
+    "times": "Inn- og utsjekking"
+  },
+  "top": {
+    "hours": "Innsjekking kl. 15–18 · Utsjekking kl. 8–10"
+  },
+  "trust": [
+    "50 m² boareal",
+    "2 soverom",
+    "Opptil 7 gjester",
+    "Gratis parkeringsplasser utenfor døren",
+    "Gratis wifi"
+  ],
+  "steps": {
+    "eyebrow": "Slik bestiller du",
+    "title": "Tre steg til ferien",
     "items": [
-     "Regndusj",
-     "Håndklær og badekåper",
-     "Dusjsåpe og toalettartikler",
-     "Vaskemaskin og tørkestativ",
-     "Håndkletørker"
+      {
+        "name": "Send en forespørsel",
+        "text": "Skriv hvilke datoer du ønsker og hvor mange dere er, i skjemaet på denne siden."
+      },
+      {
+        "name": "Svar fra verten",
+        "text": "Du får personlig beskjed om leiligheten er ledig, og all informasjonen du trenger for å bestille."
+      },
+      {
+        "name": "Kom fram og slapp av",
+        "text": "Innsjekking kl. 15–18 med kode. Det er gratis offentlige parkeringsplasser i gaten."
+      }
     ]
-   },
-   {
-    "name": "Familie",
-    "items": [
-     "Barn i alle aldre er velkomne",
-     "Sprinkelseng på forespørsel, gratis",
-     "Plass til opptil 7 personer",
-     "Kjæledyr på forespørsel"
-    ]
-   },
-   {
-    "name": "Ankomst og hus",
-    "items": [
-     "Gratis parkering foran huset",
-     "Egen inngang på bakkeplan",
-     "Innsjekking med kode",
-     "Røykfri leilighet"
-    ]
-   }
-  ]
- },
- "gutach": {
-  "illu_alt": "Tegning av Gutachdalen med en Schwarzwald-gård, grantrær, en jernbaneviadukt og røde dusker",
-  "title": "Gutach: her kommer Bollenhut-hatten fra",
-  "p": [
-   "Fjorten røde ulldusker på en hvit stråhatt: Bollenhut er det mest kjente symbolet på Schwarzwald. Og den hører hjemme nettopp her. Etter tradisjonen bæres den bare i Gutach og nabobygdene Kirnbach og Reichenbach – rød for ugifte kvinner, svart for gifte.",
-   "Rundt bygda ligger Schwarzwald som i en billedbok: enger, skogkledde lier, gamle gårder og midt gjennom det hele Schwarzwaldbanen."
-  ],
-  "items": [
-   {
-    "name": "Friluftsmuseet Vogtsbauernhof",
-    "where": "ca. 3 km",
-    "text": "Flere hundre år gamle Schwarzwald-gårder, håndverk i praksis og bondehager: slik levde man her for opptil 600 år siden."
-   },
-   {
-    "name": "Sommerakebanen i Gutach",
-    "where": "i bygda",
-    "text": "Kjør Schwarzwaldbob ned gjennom skog og enger. Barna elsker det, de voksne også."
-   },
-   {
-    "name": "Park mit allen Sinnen (barfotsti)",
-    "where": "ved Hauptstraße",
-    "text": "Over to kilometer barfotsti med duftpaviljonger og følestasjoner, og utsikt over Gutachdalen."
-   },
-   {
-    "name": "Schwarzwaldbanen og viadukten i Hornberg",
-    "where": "ca. 5 km",
-    "text": "Jernbanen snor seg opp fjellet i svinger og tunneler. I Hornberg bærer en viadukt med sju buer den over byen."
-   },
-   {
-    "name": "Fossene i Triberg",
-    "where": "oppover dalen",
-    "text": "Gutach, elven som også renner gjennom bygda vår, stuper i Triberg 163 meter over sju trinn: Tysklands høyeste fosser."
-   },
-   {
-    "name": "Fotturer fra Gutach",
-    "where": "fra sentrum av bygda",
-    "text": "For eksempel rundturen opp på Farrenkopf med Hasemann-hytta: drøyt ti kilometer med vid utsikt over dalen."
-   }
-  ],
-  "trips": "For dagsturer: Freiburg ligger ca. 47 km unna, og det tyske urmuseet i Furtwangen ca. 29 km. Også Strasbourg og Europa-Park i Rust er lette å nå."
- },
- "loc": {
-  "title": "Midt i bygda, kort vei til alt",
-  "p": "Leiligheten ligger midt i sentrum, i Hauptstraße. Restaurant og bakeri er noen få skritt unna, og riksvei B33 tar deg i alle retninger.",
-  "note": "Viktig for GPS-en: Gutach (Schwarzwaldbahn), postnummer 77793 – ikke Gutach im Breisgau.",
-  "map": "Åpne i Google Maps",
-  "near": [
-   [
-    "Gasthof Krone (restaurant)",
-    "50 m"
-   ],
-   [
-    "Enzo's le Bistro",
-    "50 m"
-   ],
-   [
-    "Bakeriet Dorfbeck",
-    "200 m"
-   ],
-   [
-    "Togstoppet Gutach Freilichtmuseum",
-    "2,9 km"
-   ],
-   [
-    "Hornberg stasjon",
-    "4,7 km"
-   ],
-   [
-    "Oppvarmet friluftsbad i Hornberg",
-    "6 km"
-   ],
-   [
-    "Strasbourg lufthavn",
-    "65 km"
-   ],
-   [
-    "Karlsruhe/Baden-Baden lufthavn",
-    "87 km"
-   ]
-  ],
-  "route": "Planlegg rute",
-  "show": "Vis kartet",
-  "notice": "Kartet lastes fra Google Maps først når du klikker. Da sendes opplysninger som IP-adressen din til Google.",
-  "near_title": "I nærheten",
-  "addr": "Adresse"
- },
- "rev": {
-  "title": "Hva gjestene sier",
-  "of": "av 10",
-  "score_label": "Veldig bra",
-  "source": "Basert på 60 gjesteomtaler på Booking.com, per 12/2026.",
-  "cats": [
-   "Vert",
-   "Wifi",
-   "Valuta for pengene",
-   "Fasiliteter",
-   "Renhold",
-   "Komfort",
-   "Beliggenhet"
-  ],
-  "praise_title": "Dette trekker gjestene oftest fram",
-  "praise": [
-   "Veldig rent og nyoppusset",
-   "Kjøkken og bad utstyrt ned til minste detalj",
-   "Gode senger",
-   "Gratis parkering rett utenfor døren",
-   "Sentral beliggenhet: bakeri, slakter og restaurant rett rundt hjørnet",
-   "Enkel nøkkeloverlevering og en vert som hjelper raskt"
-  ],
-  "praise_note": "Oppsummert fra omtaler på Booking.com.",
-  "link": "Les alle omtaler på Booking.com"
- },
- "req": {
-  "title": "Spør om ledige datoer",
-  "p": "Skriv hvilke datoer du ønsker. Du får et personlig svar direkte fra verten.",
-  "or": "Vil du heller bestille via portalen?",
-  "booking": "Se leiligheten på Booking.com",
-  "msg": "Hei, jeg er interessert i ferieleiligheten Bollenhutzauber i Gutach.",
-  "arrival": "Ankomst",
-  "departure": "Avreise",
-  "adults": "Voksne",
-  "children": "Barn",
-  "name": "Navnet ditt",
-  "message": "Melding (valgfritt)",
-  "err_dates": "Velg ankomst- og avreisedato.",
-  "err_order": "Avreisen må være etter ankomsten.",
-  "err_name": "Skriv inn navnet ditt.",
-  "wa": "Spør via WhatsApp",
-  "mail": "Spør via e-post",
-  "ready": "Forespørselen er klar. Send den nå i WhatsApp.",
-  "open": "Åpne WhatsApp",
-  "privacy": "Skjemaet lagrer ingenting på dette nettstedet. Det gjør bare meldingen din klar.",
-  "form_title": "Send en forespørsel",
-  "call": "Ring",
-  "mail_label": "E-post",
-  "book": "Bestill på nett"
- },
- "faq": {
-  "title": "Greit å vite",
-  "items": [
-   [
-    "Når kan jeg sjekke inn og ut?",
-    "Innsjekking er kl. 15–18, utsjekking kl. 8–10. Gi oss gjerne beskjed om ankomsttiden på forhånd."
-   ],
-   [
-    "Hvor mange er det plass til?",
-    "Opptil 7 personer: én dobbeltseng på det første soverommet, to dobbeltsenger på det andre og en sovesofa i stuen."
-   ],
-   [
-    "Hvor kan jeg parkere?",
-    "Gratis, rett foran huset."
-   ],
-   [
-    "Er kjæledyr tillatt?",
-    "På forespørsel, eventuelt mot et tillegg. Skriv til oss før du bestiller."
-   ],
-   [
-    "Finnes det sprinkelseng?",
-    "Ja. For barn opptil 3 år setter vi inn en sprinkelseng gratis på forespørsel, så langt den er ledig."
-   ],
-   [
-    "Er leiligheten tilrettelagt for rullestol?",
-    "Den ligger på bakkeplan, men det er noen trinn ved inngangen og inne i leiligheten. Den er derfor ikke tilrettelagt for rullestol."
-   ],
-   [
-    "Er det lov å røyke eller ha fest?",
-    "Nei. Leiligheten er røykfri, og fester er ikke tillatt."
-   ]
-  ]
- },
- "foot": {
-  "legal": "Juridisk informasjon",
-  "imprint": "Utgiver (Impressum)",
-  "privacy": "Personvern",
-  "contact": "Kontakt",
-  "times": "Inn- og utsjekking"
- },
- "top": {
-  "hours": "Innsjekking kl. 15–18 · Utsjekking kl. 8–10"
- },
- "trust": [
-  "50 m² boareal",
-  "2 soverom",
-  "Opptil 7 gjester",
-  "Parkering utenfor døren",
-  "Gratis wifi"
- ],
- "steps": {
-  "eyebrow": "Slik bestiller du",
-  "title": "Tre steg til ferien",
-  "items": [
-   {
-    "name": "Send en forespørsel",
-    "text": "Skriv hvilke datoer du ønsker og hvor mange dere er, i skjemaet på denne siden."
-   },
-   {
-    "name": "Svar fra verten",
-    "text": "Du får personlig beskjed om leiligheten er ledig, og all informasjonen du trenger for å bestille."
-   },
-   {
-    "name": "Kom fram og slapp av",
-    "text": "Innsjekking kl. 15–18 med kode. Bilen står gratis foran huset."
-   }
-  ]
- }
+  }
 }
