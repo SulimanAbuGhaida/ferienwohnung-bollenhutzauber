@@ -1,0 +1,286 @@
+{%- macro hat(cls='') -%}
+<svg class="hat {{ cls }}" viewBox="0 0 120 92" aria-hidden="true" focusable="false"><g fill="#CF1512" stroke="#000" stroke-width="3"><circle cx="35" cy="40" r="15"/><circle cx="85" cy="40" r="15"/><circle cx="60" cy="30" r="21"/><circle cx="36" cy="55" r="17"/><circle cx="84" cy="55" r="17"/><circle cx="60" cy="52" r="21"/></g><ellipse cx="60" cy="77" rx="56" ry="11" fill="#000"/><ellipse cx="60" cy="72" rx="55" ry="8" fill="#CF1512" stroke="#000" stroke-width="3"/></svg>
+{%- endmacro -%}
+{%- macro pic(stem, alt, sizes, lazy=True) -%}
+<img src="{{ root }}assets/img/{{ stem }}.webp" srcset="{{ root }}assets/img/{{ stem }}-720.webp 720w, {{ root }}assets/img/{{ stem }}.webp {{ img[stem].w }}w" sizes="{{ sizes }}" width="{{ img[stem].w }}" height="{{ img[stem].h }}" alt="{{ alt }}"{% if lazy %} loading="lazy" decoding="async"{% else %} fetchpriority="high"{% endif %}>
+{%- endmacro -%}
+<!DOCTYPE html>
+<html lang="{{ t.lang_attr }}" dir="{{ t.dir }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ t.meta.title }}</title>
+{% if site.noindex %}<meta name="robots" content="noindex, nofollow">
+{% endif %}{% if preview %}<meta name="claude:search" content="Website einer Ferienwohnung in Gutach im Schwarzwald mit Fotogalerie der Räume, Ausstattungsliste, Ausflugstipps, Gästebewertung und Anfrageformular. Besucher wechseln zwischen neun Sprachen, blättern durch die Zimmerfotos und stellen eine Buchungsanfrage per WhatsApp. Helles Layout in Weiß, Schwarz und Rot mit einem roten Bollenhut als Zeichen. Landingpage für eine Ferienunterkunft, Vacation-Rental-Seite.">
+{% endif %}<meta name="description" content="{{ t.meta.description }}">
+<link rel="canonical" href="{{ abs_url }}">
+{% for l in langs %}<link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ l.abs }}">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ site.domain }}/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ t.meta.title }}">
+<meta property="og:description" content="{{ t.meta.description }}">
+<meta property="og:url" content="{{ abs_url }}">
+<meta property="og:locale" content="{{ t.og_locale }}">
+<meta property="og:image" content="{{ site.domain }}/assets/img/og-bollenhutzauber.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="{{ root }}assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="{{ root }}assets/fonts/vollkorn-latin-wght-normal.woff2" crossorigin>
+<link rel="preload" as="image" href="{{ root }}assets/img/hero.webp" imagesrcset="{{ root }}assets/img/hero-720.webp 720w, {{ root }}assets/img/hero.webp 990w" imagesizes="(min-width: 56rem) 55vw, 100vw">
+<link rel="stylesheet" href="{{ root }}assets/css/site.css">
+{% if t.code == 'ar' %}<link rel="stylesheet" href="{{ root }}assets/css/arabic.css">
+{% endif %}<script type="application/ld+json">{{ jsonld|safe }}</script>
+</head>
+<body>
+<a class="skip" href="#inhalt">{{ t.nav.skip }}</a>
+
+<header class="top" id="top">
+  <a class="brand" href="{{ home }}" aria-label="{{ site.name }}">{{ hat('brand-hat') }}<span lang="de" dir="ltr">Bollenhutzauber</span></a>
+  <nav class="nav" id="nav" aria-label="{{ t.nav.menu }}">
+    <a href="#wohnung">{{ t.nav.apartment }}</a>
+    <a href="#ausstattung">{{ t.nav.amenities }}</a>
+    <a href="#gutach">{{ t.nav.gutach }}</a>
+    <a href="#lage">{{ t.nav.location }}</a>
+    <a href="#bewertungen">{{ t.nav.reviews }}</a>
+    <a href="#faq">{{ t.nav.faq }}</a>
+  </nav>
+  <div class="tools">
+    <details class="lang">
+      <summary aria-label="{{ t.nav.language }}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span>{{ t.code|upper }}</span></summary>
+      <ul>
+        {% for l in langs %}<li><a href="{{ l.href }}" lang="{{ l.lang_attr }}" hreflang="{{ l.hreflang }}"{% if l.code == t.code %} aria-current="page"{% endif %}>{{ l.native }}</a></li>
+        {% endfor %}
+      </ul>
+    </details>
+    <a class="btn btn-red btn-small" href="#anfrage">{{ t.nav.request }}</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="{{ t.nav.menu }}"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="inhalt">
+
+<section class="hero">
+  <div class="wrap">
+    <h1><span class="kind">{{ t.hero.kind }}</span> <span class="word" lang="de" dir="ltr">Bollenhutzauber</span></h1>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="lead">{{ t.hero.sub }}</p>
+        <div class="actions">
+          <a class="btn btn-red" href="#anfrage">{{ t.hero.cta }}</a>
+          <a class="btn btn-line" href="#raeume">{{ t.hero.cta2 }}</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        {{ hat('hero-hat') }}
+        <img src="{{ root }}assets/img/hero.webp" srcset="{{ root }}assets/img/hero-720.webp 720w, {{ root }}assets/img/hero.webp 990w" sizes="(min-width: 56rem) 55vw, 100vw" width="{{ img.hero.w }}" height="{{ img.hero.h }}" alt="{{ t.hero.alt }}" fetchpriority="high">
+      </figure>
+    </div>
+    <dl class="facts">
+      {% for value, label in t.hero.facts %}<div><dt>{{ label }}</dt><dd>{{ value }}</dd></div>
+      {% endfor %}
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="wohnung">
+  <div class="wrap two two-wide">
+    <div>
+      <h2>{{ t.apt.title }}</h2>
+      {% for p in t.apt.p %}<p>{{ p }}</p>
+      {% endfor %}
+    </div>
+    <dl class="spec">
+      {% for k, v in t.apt.facts %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>
+      {% endfor %}
+    </dl>
+  </div>
+</section>
+
+<section class="sec sec-mist" id="raeume">
+  <div class="wrap"><h2>{{ t.rooms.title }}</h2></div>
+  {% for room in rooms %}{% set r = t.rooms['items'][loop.index0] %}
+  <article class="room">
+    <div class="wrap room-head">
+      <div>
+        <h3>{{ r.name }}</h3>
+        <p>{{ r.text }}</p>
+      </div>
+      <div class="car-nav">
+        <button class="car-btn" type="button" data-dir="-1" aria-label="{{ t.rooms.prev }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5l-7 7 7 7"/></svg></button>
+        <button class="car-btn" type="button" data-dir="1" aria-label="{{ t.rooms.next }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="car" tabindex="0" role="group" aria-label="{{ r.name }}">
+      {% for stem in room %}<button class="shot" type="button" data-full="{{ root }}assets/img/{{ stem }}.webp" aria-label="{{ t.rooms.open }}">{{ pic(stem, alts.get(stem, r.name ~ ' – Bollenhutzauber (' ~ loop.index ~ '/' ~ loop.length ~ ')'), '(min-width: 56rem) 46rem, 85vw') }}</button>
+      {% endfor %}
+    </div>
+  </article>
+  {% endfor %}
+</section>
+
+<section class="sec" id="ausstattung">
+  <div class="wrap">
+    <h2>{{ t.amen.title }}</h2>
+    <div class="amen">
+      {% for g in t.amen.groups %}<div class="amen-g">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ icons[loop.index0] }}"/></svg>
+        <h3>{{ g.name }}</h3>
+        <ul class="bollen">
+          {% for i in g['items'] %}<li>{{ i }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-night" id="gutach">
+  <div class="illu" role="img" aria-label="{{ t.gutach.illu_alt }}">{{ illu|safe }}</div>
+  <div class="wrap">
+    <div class="two">
+      <h2>{{ t.gutach.title }}</h2>
+      <div>
+        {% for p in t.gutach.p %}<p>{{ p }}</p>
+        {% endfor %}
+      </div>
+    </div>
+    <ul class="lights">
+      {% for it in t.gutach['items'] %}<li>
+        <h3>{{ it.name }}</h3>
+        <p class="where">{{ it.where }}</p>
+        <p>{{ it.text }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="trips">{{ t.gutach.trips }}</p>
+  </div>
+</section>
+
+<section class="sec" id="lage">
+  <div class="wrap two">
+    <div>
+      <h2>{{ t.loc.title }}</h2>
+      <p>{{ t.loc.p }}</p>
+      <address>{{ site.street }}<br>{{ site.zip }} {{ site.city }}</address>
+      <p class="note">{{ t.loc.note }}</p>
+      <p><a class="btn btn-line" href="{{ site.maps_url }}" rel="noopener">{{ t.loc.map }}</a></p>
+    </div>
+    <div>
+      <a class="map" href="{{ site.maps_url }}" rel="noopener" aria-label="{{ t.loc.map }}">{{ mapsvg|safe }}<span class="map-cta">{{ t.loc.map }}</span></a>
+      <dl class="near">
+        {% for name, dist in t.loc.near %}<div><dt>{{ name }}</dt><dd>{{ dist }}</dd></div>
+        {% endfor %}
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-mist" id="bewertungen">
+  <div class="wrap">
+    <h2>{{ t.rev.title }}</h2>
+    <div class="rev">
+      <div class="score">
+        <p class="num">{{ score }}</p>
+        <p class="of">{{ t.rev.of }}</p>
+        <p class="label">{{ t.rev.score_label }}</p>
+        <p class="note">{{ t.rev.source }}</p>
+      </div>
+      <dl class="bars">
+        {% for name in t.rev.cats %}{% set v = site.rating.sub[loop.index0] %}<div><dt>{{ name }}</dt><dd><span class="bar" style="--v:{{ (v * 10)|round|int }}%"></span><span class="val">{{ fmt(v) }}</span></dd></div>
+        {% endfor %}
+      </dl>
+    </div>
+    <h3>{{ t.rev.praise_title }}</h3>
+    <ul class="bollen cols">
+      {% for p in t.rev.praise %}<li>{{ p }}</li>
+      {% endfor %}
+    </ul>
+    <p class="note">{{ t.rev.praise_note }}</p>
+    <p><a class="btn btn-line" href="{{ site.booking_url }}#tab-reviews" rel="noopener">{{ t.rev.link }}</a></p>
+    {% if site.google_reviews %}<div class="greviews">
+      {% for g in site.google_reviews %}<blockquote><p>{{ g.text }}</p><footer>{{ g.name }}, Google</footer></blockquote>
+      {% endfor %}
+    </div>{% endif %}
+  </div>
+</section>
+
+<section class="sec" id="anfrage">
+  <div class="wrap two">
+    <div>
+      <h2>{{ t.req.title }}</h2>
+      <p>{{ t.req.p }}</p>
+      {% if site.phone_display or site.email %}<p class="contact">
+        {% if site.phone_display %}<a href="tel:{{ site.phone_link }}">{{ site.phone_display }}</a><br>{% endif %}
+        {% if site.email %}<a href="mailto:{{ site.email }}">{{ site.email }}</a>{% endif %}
+      </p>{% endif %}
+      <p class="note">{{ t.req.or }} <a href="{{ site.booking_url }}" rel="noopener">{{ t.req.booking }}</a></p>
+    </div>
+    <form class="form" id="anfrage-form" novalidate
+          data-wa="{{ site.whatsapp }}" data-mail="{{ site.email }}" data-msg="{{ t.req.msg }}" data-subject="{{ t.req.title }} – Bollenhutzauber"
+          data-l-arrival="{{ t.req.arrival }}" data-l-departure="{{ t.req.departure }}" data-l-adults="{{ t.req.adults }}" data-l-children="{{ t.req.children }}" data-l-name="{{ t.req.name }}"
+          data-err-dates="{{ t.req.err_dates }}" data-err-order="{{ t.req.err_order }}" data-err-name="{{ t.req.err_name }}">
+      <div class="field"><label for="f-anreise">{{ t.req.arrival }}</label><input id="f-anreise" name="anreise" type="date" required></div>
+      <div class="field"><label for="f-abreise">{{ t.req.departure }}</label><input id="f-abreise" name="abreise" type="date" required></div>
+      <div class="field"><label for="f-erwachsene">{{ t.req.adults }}</label><input id="f-erwachsene" name="erwachsene" type="number" min="1" max="7" value="2" inputmode="numeric"></div>
+      <div class="field"><label for="f-kinder">{{ t.req.children }}</label><input id="f-kinder" name="kinder" type="number" min="0" max="6" value="0" inputmode="numeric"></div>
+      <div class="field full"><label for="f-name">{{ t.req.name }}</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+      <div class="field full"><label for="f-nachricht">{{ t.req.message }}</label><textarea id="f-nachricht" name="nachricht" rows="4"></textarea></div>
+      <p class="form-err" role="alert" hidden></p>
+      <div class="actions full">
+        <button class="btn btn-red" type="submit" data-via="wa">{{ t.req.wa }}</button>
+        {% if site.email %}<button class="btn btn-line" type="submit" data-via="mail">{{ t.req.mail }}</button>{% endif %}
+      </div>
+      <p class="form-ok full" hidden>{{ t.req.ready }} <a href="#" rel="noopener">{{ t.req.open }}</a></p>
+      <p class="note full">{{ t.req.privacy }}</p>
+    </form>
+  </div>
+</section>
+
+<section class="sec sec-mist" id="faq">
+  <div class="wrap narrow">
+    <h2>{{ t.faq.title }}</h2>
+    {% for q, a in t.faq['items'] %}<details class="qa"><summary>{{ q }}</summary><p>{{ a }}</p></details>
+    {% endfor %}
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      {{ hat('foot-hat') }}
+      <p class="foot-name">{{ t.hero.kind }} <span lang="de" dir="ltr">Bollenhutzauber</span></p>
+      <address>{{ site.street }}<br>{{ site.zip }} {{ site.city }}</address>
+    </div>
+    <nav aria-label="{{ t.foot.legal }}">
+      <a href="{{ root }}impressum.html">{{ t.foot.imprint }}</a>
+      <a href="{{ root }}datenschutz.html">{{ t.foot.privacy }}</a>
+      <a href="{{ site.booking_url }}" rel="noopener">Booking.com</a>
+    </nav>
+    <ul class="foot-langs" aria-label="{{ t.nav.language }}">
+      {% for l in langs %}<li><a href="{{ l.href }}" lang="{{ l.lang_attr }}"{% if l.code == t.code %} aria-current="page"{% endif %}>{{ l.native }}</a></li>
+      {% endfor %}
+    </ul>
+    <p class="copy">© 2027 {{ site.name }}</p>
+  </div>
+</footer>
+
+<a class="btn btn-red sticky-cta" href="#anfrage">{{ t.hero.cta }}</a>
+
+<dialog class="lb" id="lb" aria-label="{{ t.rooms.title }}">
+  <button class="lb-btn lb-x" type="button" data-lb="close" aria-label="{{ t.nav.close }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lb-btn lb-prev" type="button" data-lb="-1" aria-label="{{ t.rooms.prev }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5l-7 7 7 7"/></svg></button>
+  <img alt="">
+  <button class="lb-btn lb-next" type="button" data-lb="1" aria-label="{{ t.rooms.next }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5l7 7-7 7"/></svg></button>
+  <p class="lb-count" aria-live="polite"></p>
+</dialog>
+
+<script src="{{ root }}assets/js/site.js" defer></script>
+{% if preview %}{{ hot|safe }}
+{% endif %}</body>
+</html>

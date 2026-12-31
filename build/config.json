@@ -1,0 +1,33 @@
+{
+  "name": "Ferienwohnung Bollenhutzauber",
+  "domain": "https://ferienwohnung-gutach-schwarzwald.de",
+  "street": "Hauptstraße 42",
+  "zip": "77793",
+  "city": "Gutach (Schwarzwaldbahn)",
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Hauptstra%C3%9Fe+42%2C+77793+Gutach+%28Schwarzwaldbahn%29",
+  "booking_url": "https://www.booking.com/hotel/de/bollenhutzauber.html",
+  "whatsapp": "",
+  "phone_display": "",
+  "phone_link": "",
+  "email": "",
+  "owner": "",
+  "owner_street": "",
+  "owner_city": "",
+  "vat_note": "",
+  "hoster": "GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA)",
+  "rating": {
+    "score": 8.4,
+    "count": 60,
+    "sub": [
+      8.9,
+      8.8,
+      8.7,
+      8.6,
+      8.6,
+      8.6,
+      8.5
+    ]
+  },
+  "google_reviews": [],
+  "noindex": true
+}

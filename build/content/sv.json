@@ -1,0 +1,101 @@
+{
+  "code": "sv", "lang_attr": "sv", "dir": "ltr", "native": "Svenska", "hreflang": "sv", "og_locale": "sv_SE", "dec": ",",
+  "meta": {
+    "title": "Semesterlägenhet i Gutach, Schwarzwald | Bollenhutzauber",
+    "description": "Nyrenoverad semesterlägenhet i Gutach i Schwarzwald: 50 m², 2 sovrum, upp till 7 gäster, fullt utrustat kök, wifi och gratis parkering utanför dörren."
+  },
+  "nav": {"skip": "Hoppa till innehållet", "menu": "Meny", "apartment": "Lägenheten", "amenities": "Utrustning", "gutach": "Gutach", "location": "Läge", "reviews": "Omdömen", "faq": "Frågor", "language": "Välj språk", "request": "Förfrågan", "close": "Stäng"},
+  "hero": {
+    "kind": "Semesterlägenhet",
+    "sub": "Modernt boende där Bollenhut-hatten hör hemma: 50 m² mitt i Gutach i Schwarzwald, med egen ingång och parkering utanför dörren.",
+    "cta": "Fråga om lediga datum", "cta2": "Se lägenheten",
+    "alt": "Vardagsrummet i semesterlägenheten Bollenhutzauber med blå sammetssoffa och Bollenhut-tavla",
+    "facts": [["50 m²", "boyta"], ["2", "sovrum"], ["7", "gäster som mest"], ["8,4", "av 10 på Booking.com"]]
+  },
+  "apt": {
+    "title": "Kom fram, öppna dörren, börja semestern",
+    "p": [
+      "Lägenheten ligger på bottenvåningen i ett hus med historia: här låg tidigare byns frisersalong, och texterna ”Herrensalon” och ”Damensalon” sitter kvar på fasaden. Inuti är allt nyrenoverat, ljust och modernt.",
+      "Två sovrum, ett vardagsrum med kök och matplats och ett modernt duschrum ger plats åt familjer, två par eller ett litet sällskap. Bageri, slaktare och restaurang ligger på gångavstånd, och bilen står gratis framför huset."
+    ],
+    "facts": [["Boyta", "50 m²"], ["Läge", "Bottenvåning, egen ingång"], ["Sovrum", "2"], ["Sängar", "3 dubbelsängar, 1 bäddsoffa"], ["Badrum", "Duschrum med regndusch"], ["Gäster", "upp till 7 personer"], ["Incheckning", "kl. 15–18"], ["Utcheckning", "kl. 8–10"]]
+  },
+  "rooms": {
+    "title": "En rundtur i lägenheten", "prev": "Föregående bild", "next": "Nästa bild", "open": "Förstora bilden",
+    "items": [
+      {"name": "Vardagsrum, kök och matplats", "text": "Blå sammetssoffa, stor smart-tv och ett kök där inget saknas: ugn, diskmaskin, mikrovågsugn, airfryer och helautomatisk kaffemaskin. Matbordet fälls ut från vägghyllan."},
+      {"name": "Sovrum 1", "text": "Dubbelsäng, garderob och ett fönster mot grönskan."},
+      {"name": "Sovrum 2", "text": "Två sängar som var och en kan dras ut till dubbelsäng: bra för barn, vänner eller mor- och farföräldrar. En spjälsäng ställer vi fram gratis på begäran."},
+      {"name": "Badrum", "text": "Regndusch, handdukstork och tvättmaskin. Rena handdukar ligger framme."},
+      {"name": "Hus och ingång", "text": "Egen ingång direkt från gatan och incheckning med kod. Parkeringen framför huset är gratis."}
+    ]
+  },
+  "amen": {
+    "title": "Allt som semestern behöver",
+    "groups": [
+      {"name": "Kök", "items": ["Ugn och spishäll", "Diskmaskin", "Kylskåp", "Mikrovågsugn", "Helautomatisk kaffemaskin och vattenkokare", "Airfryer", "Porslin, kastruller och bestick"]},
+      {"name": "Vardagsrum och teknik", "items": ["Gratis wifi", "Smart-tv med streaming", "Bäddsoffa", "Arbetsplats", "Fläkt", "Ljudisolering"]},
+      {"name": "Sova", "items": ["Dubbelsäng i sovrum 1", "Två utdragbara dubbelsängar i sovrum 2", "Garderober", "Gardiner och jalusier"]},
+      {"name": "Badrum", "items": ["Regndusch", "Handdukar och badrockar", "Duschtvål och hygienartiklar", "Tvättmaskin och torkställning", "Handdukstork"]},
+      {"name": "Familj", "items": ["Barn i alla åldrar är välkomna", "Spjälsäng på begäran, gratis", "Plats för upp till 7 personer", "Husdjur på förfrågan"]},
+      {"name": "Ankomst och hus", "items": ["Gratis parkering framför huset", "Egen ingång på bottenvåningen", "Incheckning med kod", "Rökfri lägenhet"]}
+    ]
+  },
+  "gutach": {
+    "illu_alt": "Teckning av Gutachdalen med en Schwarzwaldgård, granar, en järnvägsviadukt och röda bollar",
+    "title": "Gutach: här kommer Bollenhut-hatten ifrån",
+    "p": [
+      "Fjorton röda ullbollar på en vit halmhatt: Bollenhut är Schwarzwalds mest kända symbol. Och den hör hemma just här. Enligt traditionen bärs den bara i Gutach och grannbyarna Kirnbach och Reichenbach – röd av ogifta kvinnor, svart av gifta.",
+      "Runt byn ligger Schwarzwald som i en bilderbok: ängar, skogsklädda sluttningar, gamla gårdar och mitt igenom alltihop Schwarzwaldbanan."
+    ],
+    "items": [
+      {"name": "Friluftsmuseet Vogtsbauernhof", "where": "cirka 3 km", "text": "Flera hundra år gamla Schwarzwaldgårdar, hantverk som visas upp och bondträdgårdar: så levde man här för upp till 600 år sedan."},
+      {"name": "Sommarrodelbanan i Gutach", "where": "i byn", "text": "Åk Schwarzwaldbob ner genom skog och ängar. Barnen älskar det, de vuxna också."},
+      {"name": "Park mit allen Sinnen (barfotastig)", "where": "vid Hauptstraße", "text": "Över två kilometer barfotastig med doftpaviljonger och känselstationer, plus utsikt över Gutachdalen."},
+      {"name": "Schwarzwaldbanan och viadukten i Hornberg", "where": "cirka 5 km", "text": "Järnvägen slingrar sig uppför berget i kurvor och tunnlar. I Hornberg bär en viadukt med sju valv den över staden."},
+      {"name": "Vattenfallen i Triberg", "where": "uppåt i dalen", "text": "Gutach, floden som också rinner genom vår by, störtar i Triberg 163 meter i sju steg: Tysklands högsta vattenfall."},
+      {"name": "Vandring från Gutach", "where": "från byns centrum", "text": "Till exempel rundan upp på Farrenkopf med Hasemann-stugan: drygt tio kilometer med vid utsikt över dalen."}
+    ],
+    "trips": "För dagsutflykter: Freiburg ligger cirka 47 km bort och det tyska urmuseet i Furtwangen cirka 29 km. Även Strasbourg och Europa-Park i Rust ligger inom bekvämt räckhåll."
+  },
+  "loc": {
+    "title": "Mitt i byn, nära till allt",
+    "p": "Lägenheten ligger mitt i byn vid Hauptstraße. Restaurang och bageri finns några steg bort, och väg B33 tar dig åt alla håll.",
+    "note": "Viktigt för GPS:en: Gutach (Schwarzwaldbahn), postnummer 77793 – inte Gutach im Breisgau.",
+    "map": "Öppna i Google Maps",
+    "near": [["Gasthof Krone (restaurang)", "50 m"], ["Enzo's le Bistro", "50 m"], ["Bageriet Dorfbeck", "200 m"], ["Tåghållplats Gutach Freilichtmuseum", "2,9 km"], ["Hornbergs station", "4,7 km"], ["Uppvärmt utomhusbad i Hornberg", "6 km"], ["Strasbourgs flygplats", "65 km"], ["Karlsruhe/Baden-Badens flygplats", "87 km"]]
+  },
+  "rev": {
+    "title": "Vad gästerna säger", "of": "av 10", "score_label": "Mycket bra",
+    "source": "Baserat på 60 gästomdömen på Booking.com, per 12/2026.",
+    "cats": ["Värd", "Wifi", "Valuta för pengarna", "Bekvämligheter", "Renlighet", "Komfort", "Läge"],
+    "praise_title": "Det här lyfter gästerna fram mest",
+    "praise": ["Mycket rent och nyrenoverat", "Kök och badrum utrustade in i minsta detalj", "Bekväma sängar", "Gratis parkering precis utanför dörren", "Centralt läge: bageri, slaktare och restaurang runt hörnet", "Enkel nyckelöverlämning och en värd som hjälper till snabbt"],
+    "praise_note": "Sammanfattat från omdömen på Booking.com.",
+    "link": "Läs alla omdömen på Booking.com"
+  },
+  "req": {
+    "title": "Fråga om lediga datum",
+    "p": "Skriv vilka datum du önskar. Du får ett personligt svar direkt från värden.",
+    "or": "Bokar du hellre via portalen?", "booking": "Se lägenheten på Booking.com",
+    "msg": "Hej, jag är intresserad av semesterlägenheten Bollenhutzauber i Gutach.",
+    "arrival": "Ankomst", "departure": "Avresa", "adults": "Vuxna", "children": "Barn", "name": "Ditt namn", "message": "Meddelande (valfritt)",
+    "err_dates": "Välj ankomst- och avresedag.", "err_order": "Avresan måste vara efter ankomsten.", "err_name": "Ange ditt namn.",
+    "wa": "Fråga via WhatsApp", "mail": "Fråga via e-post",
+    "ready": "Din förfrågan är klar. Skicka den nu i WhatsApp.", "open": "Öppna WhatsApp",
+    "privacy": "Formuläret sparar ingenting på den här webbplatsen. Det förbereder bara ditt meddelande."
+  },
+  "faq": {
+    "title": "Bra att veta",
+    "items": [
+      ["När kan jag checka in och ut?", "Incheckning sker kl. 15–18 och utcheckning kl. 8–10. Meddela oss gärna din ankomsttid i förväg."],
+      ["Hur många får plats?", "Upp till 7 personer: en dubbelsäng i första sovrummet, två dubbelsängar i det andra och en bäddsoffa i vardagsrummet."],
+      ["Var kan jag parkera?", "Gratis, precis framför huset."],
+      ["Är husdjur tillåtna?", "På förfrågan, eventuellt mot en avgift. Skriv till oss innan du bokar."],
+      ["Finns det spjälsäng?", "Ja. För barn upp till 3 år ställer vi fram en spjälsäng gratis på begäran, i mån av tillgång."],
+      ["Är lägenheten tillgänglighetsanpassad?", "Den ligger på bottenvåningen, men det finns några trappsteg vid ingången och i lägenheten. Den är därför inte anpassad för rullstol."],
+      ["Får man röka eller ha fest?", "Nej. Lägenheten är rökfri, och fester är inte tillåtna."]
+    ]
+  },
+  "foot": {"legal": "Juridisk information", "imprint": "Utgivare (Impressum)", "privacy": "Integritet"}
+}

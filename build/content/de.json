@@ -1,0 +1,101 @@
+{
+  "code": "de", "lang_attr": "de", "dir": "ltr", "native": "Deutsch", "hreflang": "de", "og_locale": "de_DE", "dec": ",",
+  "meta": {
+    "title": "Ferienwohnung Gutach (Schwarzwaldbahn) | Bollenhutzauber",
+    "description": "Frisch renovierte Ferienwohnung in Gutach im Schwarzwald: 50 m², 2 Schlafzimmer, bis 7 Gäste, Küche, WLAN und Parkplatz vor der Tür. Jetzt direkt anfragen."
+  },
+  "nav": {"skip": "Zum Inhalt springen", "menu": "Menü", "apartment": "Wohnung", "amenities": "Ausstattung", "gutach": "Gutach", "location": "Lage", "reviews": "Bewertungen", "faq": "Fragen", "language": "Sprache wählen", "request": "Anfragen", "close": "Schließen"},
+  "hero": {
+    "kind": "Ferienwohnung",
+    "sub": "Modern wohnen, wo der Bollenhut zu Hause ist: 50 m² mitten in Gutach im Schwarzwald, mit eigenem Eingang und Parkplatz vor der Tür.",
+    "cta": "Verfügbarkeit anfragen", "cta2": "Wohnung ansehen",
+    "alt": "Wohnzimmer der Ferienwohnung Bollenhutzauber mit blauem Samtsofa und Bollenhut-Bild",
+    "facts": [["50 m²", "Wohnfläche"], ["2", "Schlafzimmer"], ["7", "Gäste maximal"], ["8,4", "von 10 auf Booking.com"]]
+  },
+  "apt": {
+    "title": "Ankommen, Tür auf, Urlaub",
+    "p": [
+      "Die Wohnung liegt im Erdgeschoss eines Hauses mit Geschichte: Früher war hier der Friseursalon des Ortes, die Schriftzüge „Herrensalon“ und „Damensalon“ stehen bis heute an der Fassade. Innen ist alles frisch renoviert, hell und modern.",
+      "Zwei Schlafzimmer, ein Wohnraum mit Küche und Essplatz und ein modernes Duschbad bieten Platz für Familien, zwei Paare oder eine kleine Gruppe. Bäcker, Metzger und Gasthaus sind zu Fuß erreichbar, das Auto parkt kostenlos vor dem Haus."
+    ],
+    "facts": [["Wohnfläche", "50 m²"], ["Lage", "Erdgeschoss, eigener Eingang"], ["Schlafzimmer", "2"], ["Betten", "3 Doppelbetten, 1 Schlafsofa"], ["Bad", "Duschbad mit Regendusche"], ["Gäste", "bis 7 Personen"], ["Check-in", "15 bis 18 Uhr"], ["Check-out", "8 bis 10 Uhr"]]
+  },
+  "rooms": {
+    "title": "Ein Rundgang durch die Wohnung", "prev": "Vorheriges Bild", "next": "Nächstes Bild", "open": "Bild vergrößern",
+    "items": [
+      {"name": "Wohnen, Kochen, Essen", "text": "Blaues Samtsofa, großer Smart-TV und eine Küchenzeile, in der nichts fehlt: Backofen, Geschirrspüler, Mikrowelle, Heißluftfritteuse und Kaffeevollautomat. Der Esstisch klappt aus dem Wandregal."},
+      {"name": "Schlafzimmer 1", "text": "Doppelbett, Kleiderschrank und ein Fenster ins Grüne."},
+      {"name": "Schlafzimmer 2", "text": "Zwei Betten, die sich jeweils zum Doppelbett ausziehen lassen: gut für Kinder, Freunde oder die Großeltern. Ein Babybett stellen wir auf Wunsch kostenlos dazu."},
+      {"name": "Bad", "text": "Regendusche, Handtuchheizkörper und Waschmaschine. Frische Handtücher liegen bereit."},
+      {"name": "Haus und Eingang", "text": "Eigener Eingang direkt von der Straße, Check-in per Schlüsselcode. Geparkt wird kostenlos vor dem Haus."}
+    ]
+  },
+  "amen": {
+    "title": "Alles da, was der Urlaub braucht",
+    "groups": [
+      {"name": "Küche", "items": ["Backofen und Kochfeld", "Geschirrspüler", "Kühlschrank", "Mikrowelle", "Kaffeevollautomat und Wasserkocher", "Heißluftfritteuse", "Geschirr, Töpfe und Besteck"]},
+      {"name": "Wohnen und Technik", "items": ["Kostenloses WLAN", "Smart-TV mit Streaming", "Schlafsofa", "Arbeitsplatz", "Ventilator", "Schallisolierung"]},
+      {"name": "Schlafen", "items": ["Doppelbett im Schlafzimmer 1", "Zwei ausziehbare Doppelbetten im Schlafzimmer 2", "Kleiderschränke", "Vorhänge und Rollläden"]},
+      {"name": "Bad", "items": ["Regendusche", "Handtücher und Bademäntel", "Duschgel und Pflegeprodukte", "Waschmaschine und Wäscheständer", "Handtuchheizkörper"]},
+      {"name": "Familie", "items": ["Kinder jeden Alters willkommen", "Babybett auf Anfrage, kostenlos", "Platz für bis zu 7 Personen", "Haustiere auf Anfrage"]},
+      {"name": "Anreise und Haus", "items": ["Kostenlose Parkplätze vor dem Haus", "Eigener Eingang im Erdgeschoss", "Check-in per Schlüsselcode", "Nichtraucherwohnung"]}
+    ]
+  },
+  "gutach": {
+    "illu_alt": "Zeichnung des Gutachtals mit Schwarzwaldhof, Tannen, Eisenbahnviadukt und roten Bollen",
+    "title": "Gutach: Hier kommt der Bollenhut her",
+    "p": [
+      "Vierzehn rote Wollkugeln auf einem weißen Strohhut: Der Bollenhut ist das bekannteste Zeichen des Schwarzwalds. Zu Hause ist er genau hier. Zur Tracht gehört er traditionell nur in Gutach und den Nachbardörfern Kirnbach und Reichenbach – rot für unverheiratete Frauen, schwarz für verheiratete.",
+      "Rund um das Dorf liegt Schwarzwald wie aus dem Bilderbuch: Wiesen, bewaldete Hänge, alte Höfe und mittendurch die Schwarzwaldbahn."
+    ],
+    "items": [
+      {"name": "Freilichtmuseum Vogtsbauernhof", "where": "rund 3 km", "text": "Jahrhundertealte Schwarzwaldhöfe, Handwerk zum Zuschauen und Bauerngärten: So lebte man hier vor bis zu 600 Jahren."},
+      {"name": "Sommerrodelbahn Gutach", "where": "im Ort", "text": "Mit dem Schwarzwaldbob durch Wald und Wiesen ins Tal. Kinder lieben es, Erwachsene auch."},
+      {"name": "Park mit allen Sinnen", "where": "an der Hauptstraße", "text": "Über zwei Kilometer Barfußpfad mit Duftpavillons und Fühlstationen, dazu der Blick über das Gutachtal."},
+      {"name": "Schwarzwaldbahn und Hornberger Viadukt", "where": "rund 5 km", "text": "Die Bahn windet sich mit Kehren und Tunneln den Berg hinauf. In Hornberg trägt sie ein Viadukt mit sieben Bögen über die Stadt."},
+      {"name": "Triberger Wasserfälle", "where": "talaufwärts", "text": "Die Gutach, die auch durch unser Dorf fließt, stürzt in Triberg über sieben Stufen 163 Meter in die Tiefe: Deutschlands höchste Wasserfälle."},
+      {"name": "Wandern ab Gutach", "where": "ab dem Ortskern", "text": "Zum Beispiel die Runde auf den Farrenkopf mit der Hasemann-Hütte: gut zehn Kilometer mit weitem Blick über das Tal."}
+    ],
+    "trips": "Für Tagesausflüge: Freiburg ist rund 47 km entfernt, das Deutsche Uhrenmuseum in Furtwangen rund 29 km. Auch Straßburg und der Europa-Park in Rust sind gut erreichbar."
+  },
+  "loc": {
+    "title": "Mitten im Ort, schnell überall",
+    "p": "Die Wohnung liegt direkt im Ortskern an der Hauptstraße. Restaurant und Bäcker sind in wenigen Schritten erreichbar, die B33 bringt Sie in alle Richtungen.",
+    "note": "Wichtig fürs Navi: Gutach (Schwarzwaldbahn), Postleitzahl 77793 – nicht Gutach im Breisgau.",
+    "map": "In Google Maps öffnen",
+    "near": [["Gasthof Krone", "50 m"], ["Enzo's le Bistro", "50 m"], ["Bäckerei Dorfbeck", "200 m"], ["Bahnhalt Gutach Freilichtmuseum", "2,9 km"], ["Bahnhof Hornberg", "4,7 km"], ["Beheiztes Freibad Hornberg", "6 km"], ["Flughafen Straßburg", "65 km"], ["Flughafen Karlsruhe/Baden-Baden", "87 km"]]
+  },
+  "rev": {
+    "title": "Was Gäste sagen", "of": "von 10 Punkten", "score_label": "Sehr gut",
+    "source": "Aus 60 Gästebewertungen auf Booking.com, Stand 12/2026.",
+    "cats": ["Gastgeber", "WLAN", "Preis-Leistung", "Ausstattung", "Sauberkeit", "Komfort", "Lage"],
+    "praise_title": "Das heben Gäste besonders hervor",
+    "praise": ["Sehr sauber und frisch renoviert", "Küche und Bad bis ins Detail ausgestattet", "Bequeme Betten", "Kostenloser Parkplatz direkt vor der Tür", "Zentrale Lage: Bäcker, Metzger und Gasthaus um die Ecke", "Einfache Schlüsselübergabe und ein Gastgeber, der schnell hilft"],
+    "praise_note": "Zusammengefasst aus Bewertungen auf Booking.com.",
+    "link": "Alle Bewertungen auf Booking.com lesen"
+  },
+  "req": {
+    "title": "Verfügbarkeit anfragen",
+    "p": "Schreiben Sie uns Ihre Wunschdaten. Sie bekommen eine persönliche Antwort direkt vom Gastgeber.",
+    "or": "Lieber über das Portal buchen?", "booking": "Zur Wohnung auf Booking.com",
+    "msg": "Hallo, ich interessiere mich für die Ferienwohnung Bollenhutzauber in Gutach.",
+    "arrival": "Anreise", "departure": "Abreise", "adults": "Erwachsene", "children": "Kinder", "name": "Ihr Name", "message": "Nachricht (optional)",
+    "err_dates": "Bitte wählen Sie An- und Abreisetag.", "err_order": "Die Abreise muss nach der Anreise liegen.", "err_name": "Bitte geben Sie Ihren Namen an.",
+    "wa": "Per WhatsApp anfragen", "mail": "Per E-Mail anfragen",
+    "ready": "Ihre Anfrage ist vorbereitet. Bitte senden Sie sie jetzt in WhatsApp ab.", "open": "WhatsApp öffnen",
+    "privacy": "Das Formular speichert nichts auf dieser Website. Es bereitet nur Ihre Nachricht vor."
+  },
+  "faq": {
+    "title": "Gut zu wissen",
+    "items": [
+      ["Wann kann ich ein- und auschecken?", "Check-in ist von 15 bis 18 Uhr, Check-out von 8 bis 10 Uhr. Bitte teilen Sie uns Ihre Ankunftszeit vorab mit."],
+      ["Wie viele Personen finden Platz?", "Bis zu 7 Personen: ein Doppelbett im ersten Schlafzimmer, zwei Doppelbetten im zweiten und ein Schlafsofa im Wohnzimmer."],
+      ["Wo kann ich parken?", "Kostenlos direkt vor dem Haus."],
+      ["Sind Haustiere erlaubt?", "Auf Anfrage, eventuell gegen eine Gebühr. Schreiben Sie uns einfach vor der Buchung."],
+      ["Gibt es ein Babybett?", "Ja. Für Kinder bis 3 Jahre stellen wir auf Anfrage kostenlos ein Babybett bereit, solange es verfügbar ist."],
+      ["Ist die Wohnung barrierefrei?", "Die Wohnung liegt im Erdgeschoss, es gibt aber einige Stufen am Eingang und in der Wohnung. Barrierefrei ist sie daher nicht."],
+      ["Darf in der Wohnung geraucht oder gefeiert werden?", "Nein. Die Wohnung ist eine Nichtraucherwohnung, Partys und Feiern sind nicht gestattet."]
+    ]
+  },
+  "foot": {"legal": "Rechtliches", "imprint": "Impressum", "privacy": "Datenschutz"}
+}
