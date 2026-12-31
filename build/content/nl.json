@@ -88,11 +88,19 @@
       ],
       [
         "Inchecken",
-        "15.00 tot 18.00 uur"
+        "flexibel, met sleutelkluisje"
       ],
       [
         "Uitchecken",
-        "8.00 tot 10.00 uur"
+        "tot 9.00 uur"
+      ],
+      [
+        "Prijs",
+        "vanaf € 90 per nacht"
+      ],
+      [
+        "Minimaal verblijf",
+        "2 nachten"
       ]
     ]
   },
@@ -210,7 +218,7 @@
         "items": [
           "Gratis openbare parkeerplaatsen aan de straat (niet te reserveren)",
           "Eigen ingang op de begane grond",
-          "Inchecken met een code",
+          "Flexibel inchecken met sleutelkluisje",
           "Rookvrij appartement"
         ]
       }
@@ -351,14 +359,19 @@
     "form_title": "Aanvraag sturen",
     "call": "Bellen",
     "mail_label": "E-mail",
-    "book": "Online boeken"
+    "book": "Online boeken",
+    "err_min": "Het minimale verblijf is 2 nachten."
   },
   "faq": {
     "title": "Goed om te weten",
     "items": [
       [
         "Wanneer kan ik in- en uitchecken?",
-        "Inchecken kan van 15.00 tot 18.00 uur, uitchecken van 8.00 tot 10.00 uur. Laat ons uw aankomsttijd vooraf weten."
+        "Op de dag van aankomst komt u wanneer het u uitkomt: de sleutel ligt in het sleutelkluisje voor het huis. Uitchecken kan tot 9.00 uur. Laat ons uw aankomsttijd vooraf weten."
+      ],
+      [
+        "Wat kost een overnachting?",
+        "Vanaf € 90 per nacht. De prijs hangt af van het aantal personen en het minimale verblijf is 2 nachten. De exacte totaalprijs krijgt u in ons antwoord op uw aanvraag."
       ],
       [
         "Hoeveel personen kunnen er slapen?",
@@ -394,7 +407,7 @@
     "times": "Inchecken en uitchecken"
   },
   "top": {
-    "hours": "Inchecken 15–18 uur · Uitchecken 8–10 uur"
+    "hours": "Flexibel inchecken · Uitchecken tot 9 uur"
   },
   "trust": [
     "50 m² woonoppervlak",
@@ -417,7 +430,7 @@
       },
       {
         "name": "Aankomen en genieten",
-        "text": "Inchecken van 15.00 tot 18.00 uur met een code. Aan de straat zijn gratis openbare parkeerplaatsen."
+        "text": "Kom aan wanneer het u uitkomt en pak de sleutel met uw code uit het sleutelkluisje. Aan de straat zijn gratis openbare parkeerplaatsen."
       }
     ]
   },

@@ -88,11 +88,19 @@
       ],
       [
         "Entrada",
-        "de 15:00 a 18:00"
+        "flexible, con caja de llaves"
       ],
       [
         "Salida",
-        "de 8:00 a 10:00"
+        "hasta las 9:00"
+      ],
+      [
+        "Precio",
+        "desde 90 € por noche"
+      ],
+      [
+        "Estancia mínima",
+        "2 noches"
       ]
     ]
   },
@@ -210,7 +218,7 @@
         "items": [
           "Plazas de aparcamiento públicas y gratuitas en la calle (sin reserva)",
           "Entrada propia en planta baja",
-          "Llegada con código de acceso",
+          "Entrada flexible con caja de llaves",
           "Apartamento para no fumadores"
         ]
       }
@@ -351,14 +359,19 @@
     "form_title": "Enviar consulta",
     "call": "Llamar",
     "mail_label": "Correo",
-    "book": "Reservar en línea"
+    "book": "Reservar en línea",
+    "err_min": "La estancia mínima es de 2 noches."
   },
   "faq": {
     "title": "Información útil",
     "items": [
       [
         "¿A qué hora son la entrada y la salida?",
-        "La entrada es de 15:00 a 18:00 y la salida de 8:00 a 10:00. Por favor, avísenos antes de su hora de llegada."
+        "El día de llegada puede venir a la hora que prefiera: la llave está en la caja de seguridad delante de la casa. La salida es hasta las 9:00. Por favor, avísenos antes de su hora de llegada."
+      ],
+      [
+        "¿Cuánto cuesta una noche?",
+        "Desde 90 € por noche. El precio depende del número de personas y la estancia mínima es de 2 noches. Le indicaremos el precio total exacto al responder a su consulta."
       ],
       [
         "¿Cuántas personas caben?",
@@ -394,7 +407,7 @@
     "times": "Entrada y salida"
   },
   "top": {
-    "hours": "Entrada 15:00–18:00 · Salida 8:00–10:00"
+    "hours": "Entrada flexible · Salida hasta las 9:00"
   },
   "trust": [
     "50 m² de superficie",
@@ -417,7 +430,7 @@
       },
       {
         "name": "Llegue y disfrute",
-        "text": "Entrada de 15:00 a 18:00 con código de acceso. Hay plazas de aparcamiento públicas y gratuitas en la calle."
+        "text": "Llegue a la hora que prefiera y recoja la llave de la caja de seguridad con su código. Hay plazas de aparcamiento públicas y gratuitas en la calle."
       }
     ]
   },

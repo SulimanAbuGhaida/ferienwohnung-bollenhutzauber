@@ -88,11 +88,19 @@
       ],
       [
         "Arrivée",
-        "de 15 h à 18 h"
+        "flexible, avec boîte à clés"
       ],
       [
         "Départ",
-        "de 8 h à 10 h"
+        "jusqu'à 9 h"
+      ],
+      [
+        "Prix",
+        "à partir de 90 € par nuit"
+      ],
+      [
+        "Séjour minimum",
+        "2 nuits"
       ]
     ]
   },
@@ -210,7 +218,7 @@
         "items": [
           "Places de stationnement publiques gratuites dans la rue (sans réservation)",
           "Entrée indépendante au rez-de-chaussée",
-          "Arrivée avec un code",
+          "Arrivée flexible avec boîte à clés",
           "Appartement non-fumeurs"
         ]
       }
@@ -351,14 +359,19 @@
     "form_title": "Envoyer une demande",
     "call": "Appeler",
     "mail_label": "E-mail",
-    "book": "Réserver en ligne"
+    "book": "Réserver en ligne",
+    "err_min": "Le séjour minimum est de 2 nuits."
   },
   "faq": {
     "title": "Bon à savoir",
     "items": [
       [
         "Quelles sont les heures d'arrivée et de départ ?",
-        "L'arrivée se fait de 15 h à 18 h, le départ de 8 h à 10 h. Merci de nous indiquer votre heure d'arrivée à l'avance."
+        "Le jour de votre arrivée, venez à l'heure qui vous convient : la clé se trouve dans la boîte à clés devant la maison. Le départ se fait jusqu'à 9 h. Merci de nous indiquer votre heure d'arrivée à l'avance."
+      ],
+      [
+        "Combien coûte une nuit ?",
+        "À partir de 90 € par nuit. Le prix dépend du nombre de personnes et le séjour minimum est de 2 nuits. Nous vous indiquons le prix total exact en réponse à votre demande."
       ],
       [
         "Combien de personnes peuvent loger ?",
@@ -394,7 +407,7 @@
     "times": "Arrivée et départ"
   },
   "top": {
-    "hours": "Arrivée 15 h–18 h · Départ 8 h–10 h"
+    "hours": "Arrivée flexible · Départ jusqu'à 9 h"
   },
   "trust": [
     "50 m² de surface",
@@ -417,7 +430,7 @@
       },
       {
         "name": "Arrivez et installez-vous",
-        "text": "Arrivée de 15 h à 18 h avec un code d'accès. Des places publiques gratuites se trouvent dans la rue."
+        "text": "Arrivez à l'heure qui vous convient et prenez la clé dans la boîte à clés avec votre code. Des places publiques gratuites se trouvent dans la rue."
       }
     ]
   },

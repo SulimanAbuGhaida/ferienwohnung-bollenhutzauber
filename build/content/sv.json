@@ -88,11 +88,19 @@
       ],
       [
         "Incheckning",
-        "kl. 15–18"
+        "flexibel, med nyckelskåp"
       ],
       [
         "Utcheckning",
-        "kl. 8–10"
+        "senast kl. 9"
+      ],
+      [
+        "Pris",
+        "från 90 € per natt"
+      ],
+      [
+        "Minsta vistelse",
+        "2 nätter"
       ]
     ]
   },
@@ -210,7 +218,7 @@
         "items": [
           "Gratis allmänna parkeringsplatser på gatan (kan inte reserveras)",
           "Egen ingång på bottenvåningen",
-          "Incheckning med kod",
+          "Flexibel incheckning med nyckelskåp",
           "Rökfri lägenhet"
         ]
       }
@@ -351,14 +359,19 @@
     "form_title": "Skicka en förfrågan",
     "call": "Ring",
     "mail_label": "E-post",
-    "book": "Boka online"
+    "book": "Boka online",
+    "err_min": "Minsta vistelse är 2 nätter."
   },
   "faq": {
     "title": "Bra att veta",
     "items": [
       [
         "När kan jag checka in och ut?",
-        "Incheckning sker kl. 15–18 och utcheckning kl. 8–10. Meddela oss gärna din ankomsttid i förväg."
+        "På ankomstdagen kommer du när det passar dig: nyckeln finns i nyckelskåpet utanför huset. Utcheckning sker senast kl. 9. Meddela oss gärna din ankomsttid i förväg."
+      ],
+      [
+        "Vad kostar en natt?",
+        "Från 90 € per natt. Priset beror på antalet personer och minsta vistelse är 2 nätter. Det exakta totalpriset får du i svaret på din förfrågan."
       ],
       [
         "Hur många får plats?",
@@ -394,7 +407,7 @@
     "times": "In- och utcheckning"
   },
   "top": {
-    "hours": "Incheckning kl. 15–18 · Utcheckning kl. 8–10"
+    "hours": "Flexibel incheckning · Utcheckning senast kl. 9"
   },
   "trust": [
     "50 m² boyta",
@@ -417,7 +430,7 @@
       },
       {
         "name": "Kom fram och koppla av",
-        "text": "Incheckning kl. 15–18 med kod. Det finns gratis allmänna parkeringsplatser på gatan."
+        "text": "Kom när det passar dig och hämta nyckeln i nyckelskåpet med din kod. Det finns gratis allmänna parkeringsplatser på gatan."
       }
     ]
   },

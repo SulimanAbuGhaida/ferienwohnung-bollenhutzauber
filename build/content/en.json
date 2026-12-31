@@ -88,11 +88,19 @@
       ],
       [
         "Check-in",
-        "3 pm to 6 pm"
+        "flexible, with key safe"
       ],
       [
         "Check-out",
-        "8 am to 10 am"
+        "by 9 am"
+      ],
+      [
+        "Price",
+        "from €90 per night"
+      ],
+      [
+        "Minimum stay",
+        "2 nights"
       ]
     ]
   },
@@ -210,7 +218,7 @@
         "items": [
           "Free public parking spaces on the street (cannot be reserved)",
           "Own entrance on the ground floor",
-          "Check-in with a key code",
+          "Flexible check-in with key safe",
           "Non-smoking apartment"
         ]
       }
@@ -351,14 +359,19 @@
     "form_title": "Send an enquiry",
     "call": "Call",
     "mail_label": "Email",
-    "book": "Book online"
+    "book": "Book online",
+    "err_min": "The minimum stay is 2 nights."
   },
   "faq": {
     "title": "Good to know",
     "items": [
       [
         "When can I check in and out?",
-        "Check-in is from 3 pm to 6 pm, check-out from 8 am to 10 am. Please let us know your arrival time in advance."
+        "On your arrival day you can come whenever it suits you: the key is in the key safe outside the house. Check-out is by 9 am. Please let us know your arrival time in advance."
+      ],
+      [
+        "How much does a night cost?",
+        "From €90 per night. The price depends on the number of guests, and the minimum stay is 2 nights. We will give you the exact total when you enquire."
       ],
       [
         "How many people can stay?",
@@ -394,7 +407,7 @@
     "times": "Check-in and check-out"
   },
   "top": {
-    "hours": "Check-in 3–6 pm · Check-out 8–10 am"
+    "hours": "Flexible check-in · Check-out by 9 am"
   },
   "trust": [
     "50 m² living space",
@@ -417,7 +430,7 @@
       },
       {
         "name": "Arrive and settle in",
-        "text": "Check-in from 3 pm to 6 pm with a key code. There are free public parking spaces on the street."
+        "text": "Arrive whenever it suits you and take the key from the key safe with your code. There are free public parking spaces on the street."
       }
     ]
   },

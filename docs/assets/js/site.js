@@ -396,6 +396,7 @@
     var now = new Date();
     var todayKey = key(now.getFullYear(), now.getMonth(), now.getDate());
     var offset = 0;
+    var minNights = Number(doc.querySelector('[data-enquiry-form]').dataset.minNights || 1);
     var LAST = 17;
     var lang = calendar.dataset.lang;
     var months = calendar.querySelector('[data-cal-months]');
@@ -439,12 +440,13 @@
           cell.textContent = d;
           if (d === 1) cell.style.gridColumnStart = (first.getDay() + 6) % 7 + 1;
           var taken = nightBusy(day);
-          var canLeave = picking && day > from && !rangeBusy(from, day);
+          var tooShort = picking && day > from && (Date.parse(day) - Date.parse(from)) / 864e5 < minNights;
+          var canLeave = picking && day > from && !tooShort && !rangeBusy(from, day);
           if (taken) cell.classList.add('is-busy');
           if (day < todayKey) cell.classList.add('is-past');
           if (day === from || day === to) cell.classList.add('is-sel');
           else if (from && to && day > from && day < to) cell.classList.add('is-range');
-          cell.disabled = day < todayKey || (taken && !canLeave);
+          cell.disabled = day < todayKey || (taken && !canLeave) || tooShort;
           cell.setAttribute('data-day', day);
           cell.setAttribute('aria-label', full.format(new Date(y, m, d)) + ', ' + (taken ? calendar.dataset.busy : calendar.dataset.free));
           cell.setAttribute('aria-pressed', String(day === from || day === to));
@@ -513,6 +515,7 @@
       var culprit = null;
       if (!arrival || !departure) { problem = data.errDates; culprit = field(arrival ? 'departure' : 'arrival'); }
       else if (departure <= arrival) { problem = data.errOrder; culprit = field('departure'); }
+      else if ((Date.parse(departure) - Date.parse(arrival)) / 864e5 < Number(data.minNights || 1)) { problem = data.errMin; culprit = field('departure'); }
       else if (rangeBusy(arrival, departure)) { problem = calendar.dataset.err; culprit = field('arrival'); }
       else if (!name) { problem = data.errName; culprit = field('name'); }
       if (problem) {

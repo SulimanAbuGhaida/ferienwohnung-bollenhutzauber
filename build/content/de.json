@@ -88,11 +88,19 @@
       ],
       [
         "Check-in",
-        "15 bis 18 Uhr"
+        "flexibel per Schlüsselsafe"
       ],
       [
         "Check-out",
-        "8 bis 10 Uhr"
+        "bis 9 Uhr"
+      ],
+      [
+        "Preis",
+        "ab 90 € pro Nacht"
+      ],
+      [
+        "Mindestaufenthalt",
+        "2 Nächte"
       ]
     ]
   },
@@ -210,7 +218,7 @@
         "items": [
           "Kostenlose öffentliche Parkplätze an der Straße (nicht reservierbar)",
           "Eigener Eingang im Erdgeschoss",
-          "Check-in per Schlüsselcode",
+          "Flexibler Check-in per Schlüsselsafe",
           "Nichtraucherwohnung"
         ]
       }
@@ -351,14 +359,19 @@
     "form_title": "Anfrage senden",
     "call": "Anrufen",
     "mail_label": "E-Mail",
-    "book": "Online buchen"
+    "book": "Online buchen",
+    "err_min": "Der Mindestaufenthalt beträgt 2 Nächte."
   },
   "faq": {
     "title": "Gut zu wissen",
     "items": [
       [
         "Wann kann ich ein- und auschecken?",
-        "Check-in ist von 15 bis 18 Uhr, Check-out von 8 bis 10 Uhr. Bitte teilen Sie uns Ihre Ankunftszeit vorab mit."
+        "Am Anreisetag kommen Sie an, wann es Ihnen passt: Der Schlüssel liegt im Schlüsselsafe vor dem Haus. Check-out ist bis 9 Uhr. Bitte teilen Sie uns Ihre Ankunftszeit vorab mit."
+      ],
+      [
+        "Was kostet eine Übernachtung?",
+        "Ab 90 € pro Nacht. Der Preis richtet sich nach der Zahl der Personen, der Mindestaufenthalt beträgt 2 Nächte. Den genauen Gesamtpreis nennen wir Ihnen auf Ihre Anfrage."
       ],
       [
         "Wie viele Personen finden Platz?",
@@ -394,7 +407,7 @@
     "times": "Check-in und Check-out"
   },
   "top": {
-    "hours": "Check-in 15–18 Uhr · Check-out 8–10 Uhr"
+    "hours": "Check-in flexibel · Check-out bis 9 Uhr"
   },
   "trust": [
     "50 m² Wohnfläche",
@@ -417,7 +430,7 @@
       },
       {
         "name": "Anreisen und ankommen",
-        "text": "Check-in von 15 bis 18 Uhr mit Schlüsselcode. Kostenlose öffentliche Parkplätze gibt es an der Straße."
+        "text": "Sie kommen an, wann es Ihnen passt, und holen den Schlüssel mit Ihrem Code aus dem Schlüsselsafe. Kostenlose öffentliche Parkplätze gibt es an der Straße."
       }
     ]
   },

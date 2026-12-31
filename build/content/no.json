@@ -88,11 +88,19 @@
       ],
       [
         "Innsjekking",
-        "kl. 15–18"
+        "fleksibel, med nøkkelboks"
       ],
       [
         "Utsjekking",
-        "kl. 8–10"
+        "innen kl. 9"
+      ],
+      [
+        "Pris",
+        "fra 90 € per natt"
+      ],
+      [
+        "Minimumsopphold",
+        "2 netter"
       ]
     ]
   },
@@ -210,7 +218,7 @@
         "items": [
           "Gratis offentlige parkeringsplasser i gaten (kan ikke reserveres)",
           "Egen inngang på bakkeplan",
-          "Innsjekking med kode",
+          "Fleksibel innsjekking med nøkkelboks",
           "Røykfri leilighet"
         ]
       }
@@ -351,14 +359,19 @@
     "form_title": "Send en forespørsel",
     "call": "Ring",
     "mail_label": "E-post",
-    "book": "Bestill på nett"
+    "book": "Bestill på nett",
+    "err_min": "Minimumsoppholdet er 2 netter."
   },
   "faq": {
     "title": "Greit å vite",
     "items": [
       [
         "Når kan jeg sjekke inn og ut?",
-        "Innsjekking er kl. 15–18, utsjekking kl. 8–10. Gi oss gjerne beskjed om ankomsttiden på forhånd."
+        "På ankomstdagen kommer du når det passer deg: nøkkelen ligger i nøkkelboksen utenfor huset. Utsjekking er innen kl. 9. Gi oss gjerne beskjed om ankomsttiden på forhånd."
+      ],
+      [
+        "Hva koster en natt?",
+        "Fra 90 € per natt. Prisen avhenger av antall personer, og minimumsoppholdet er 2 netter. Den nøyaktige totalprisen får du i svaret på forespørselen."
       ],
       [
         "Hvor mange er det plass til?",
@@ -394,7 +407,7 @@
     "times": "Inn- og utsjekking"
   },
   "top": {
-    "hours": "Innsjekking kl. 15–18 · Utsjekking kl. 8–10"
+    "hours": "Fleksibel innsjekking · Utsjekking innen kl. 9"
   },
   "trust": [
     "50 m² boareal",
@@ -417,7 +430,7 @@
       },
       {
         "name": "Kom fram og slapp av",
-        "text": "Innsjekking kl. 15–18 med kode. Det er gratis offentlige parkeringsplasser i gaten."
+        "text": "Kom når det passer deg, og hent nøkkelen i nøkkelboksen med koden din. Det er gratis offentlige parkeringsplasser i gaten."
       }
     ]
   },

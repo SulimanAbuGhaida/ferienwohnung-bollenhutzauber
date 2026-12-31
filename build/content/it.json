@@ -88,11 +88,19 @@
       ],
       [
         "Check-in",
-        "dalle 15 alle 18"
+        "flessibile, con cassetta delle chiavi"
       ],
       [
         "Check-out",
-        "dalle 8 alle 10"
+        "entro le 9"
+      ],
+      [
+        "Prezzo",
+        "da 90 € a notte"
+      ],
+      [
+        "Soggiorno minimo",
+        "2 notti"
       ]
     ]
   },
@@ -210,7 +218,7 @@
         "items": [
           "Parcheggi pubblici gratuiti in strada (non prenotabili)",
           "Ingresso indipendente al piano terra",
-          "Check-in con codice",
+          "Check-in flessibile con cassetta delle chiavi",
           "Appartamento per non fumatori"
         ]
       }
@@ -351,14 +359,19 @@
     "form_title": "Invia una richiesta",
     "call": "Chiama",
     "mail_label": "E-mail",
-    "book": "Prenota online"
+    "book": "Prenota online",
+    "err_min": "Il soggiorno minimo è di 2 notti."
   },
   "faq": {
     "title": "Buono a sapersi",
     "items": [
       [
         "A che ora sono check-in e check-out?",
-        "Il check-in è dalle 15 alle 18, il check-out dalle 8 alle 10. Vi preghiamo di comunicarci in anticipo l'orario di arrivo."
+        "Il giorno dell'arrivo potete venire quando preferite: la chiave è nella cassetta di sicurezza davanti a casa. Il check-out è entro le 9. Vi preghiamo di comunicarci in anticipo l'orario di arrivo."
+      ],
+      [
+        "Quanto costa una notte?",
+        "Da 90 € a notte. Il prezzo dipende dal numero di persone e il soggiorno minimo è di 2 notti. Vi comunicheremo il prezzo totale esatto in risposta alla richiesta."
       ],
       [
         "Quante persone possono alloggiare?",
@@ -394,7 +407,7 @@
     "times": "Check-in e check-out"
   },
   "top": {
-    "hours": "Check-in 15–18 · Check-out 8–10"
+    "hours": "Check-in flessibile · Check-out entro le 9"
   },
   "trust": [
     "50 m² di superficie",
@@ -417,7 +430,7 @@
       },
       {
         "name": "Arrivate e rilassatevi",
-        "text": "Check-in dalle 15 alle 18 con codice d'accesso. In strada ci sono parcheggi pubblici gratuiti."
+        "text": "Arrivate quando preferite e prendete la chiave dalla cassetta di sicurezza con il vostro codice. In strada ci sono parcheggi pubblici gratuiti."
       }
     ]
   },

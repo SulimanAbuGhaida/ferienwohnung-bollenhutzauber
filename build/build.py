@@ -135,7 +135,7 @@ def jsonld(t):
         "url": site["domain"] + "/" + ("" if t["code"] == "de" else t["code"] + "/"),
         "image": [site["domain"] + "/assets/img/" + s + ".webp" for s in ("wohnzimmer-sofa", "kueche-essplatz", "schlafzimmer-1", "schlafzimmer-2-betten", "bad-dusche", "haus")],
         "address": {"@type": "PostalAddress", "streetAddress": site["street"], "postalCode": site["zip"], "addressLocality": site["city"], "addressRegion": "Baden-Württemberg", "addressCountry": "DE"},
-        "checkinTime": "15:00", "checkoutTime": "10:00",
+        "checkoutTime": "09:00", "priceRange": "ab 90 € pro Nacht",
         "petsAllowed": "Auf Anfrage",
         "numberOfRooms": 2,
         "containsPlace": {"@type": "Accommodation", "additionalType": "Apartment", "numberOfBedrooms": 2, "numberOfBathroomsTotal": 1,
