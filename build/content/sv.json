@@ -219,6 +219,7 @@
           "Gratis allmänna parkeringsplatser på gatan (kan inte reserveras)",
           "Egen ingång på bottenvåningen",
           "Flexibel incheckning med nyckelskåp",
+          "KONUS-gästkort för buss och tåg",
           "Rökfri lägenhet"
         ]
       }
@@ -263,7 +264,7 @@
         "text": "Till exempel rundan upp på Farrenkopf med Hasemann-stugan: drygt tio kilometer med vid utsikt över dalen."
       }
     ],
-    "trips": "För dagsutflykter: Freiburg ligger cirka 47 km bort och det tyska urmuseet i Furtwangen cirka 29 km. Även Strasbourg och Europa-Park i Rust ligger inom bekvämt räckhåll."
+    "trips": "För dagsutflykter: Freiburg ligger cirka 47 km bort och det tyska urmuseet i Furtwangen cirka 29 km. Även Strasbourg och Europa-Park i Rust ligger inom bekvämt räckhåll. Med gästkortet KONUS åker du gratis med buss och tåg i regionen."
   },
   "loc": {
     "title": "Mitt i byn, nära till allt",
@@ -379,7 +380,11 @@
       ],
       [
         "Var kan jag parkera?",
-        "På gatan precis framför huset finns flera gratis allmänna parkeringsplatser. De hör inte till lägenheten och kan inte reserveras."
+        "På gatan precis framför huset finns flera gratis allmänna parkeringsplatser. De hör inte till lägenheten och kan inte reserveras. Är allt upptaget finns en stor gratis allmän parkering vid Hauptstraße 48, ungefär fyra hus bort."
+      ],
+      [
+        "Får jag gästkortet KONUS?",
+        "Ja. Formuläret med ditt kort finns i lägenheten. Med kortet åker du gratis med buss och tåg i regionen och får rabatt på många utflyktsmål."
       ],
       [
         "Är husdjur tillåtna?",

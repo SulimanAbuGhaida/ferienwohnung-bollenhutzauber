@@ -219,6 +219,7 @@
           "Kostenlose öffentliche Parkplätze an der Straße (nicht reservierbar)",
           "Eigener Eingang im Erdgeschoss",
           "Flexibler Check-in per Schlüsselsafe",
+          "KONUS-Gästekarte für Bus und Bahn",
           "Nichtraucherwohnung"
         ]
       }
@@ -263,7 +264,7 @@
         "text": "Zum Beispiel die Runde auf den Farrenkopf mit der Hasemann-Hütte: gut zehn Kilometer mit weitem Blick über das Tal."
       }
     ],
-    "trips": "Für Tagesausflüge: Freiburg ist rund 47 km entfernt, das Deutsche Uhrenmuseum in Furtwangen rund 29 km. Auch Straßburg und der Europa-Park in Rust sind gut erreichbar."
+    "trips": "Für Tagesausflüge: Freiburg ist rund 47 km entfernt, das Deutsche Uhrenmuseum in Furtwangen rund 29 km. Auch Straßburg und der Europa-Park in Rust sind gut erreichbar. Mit der KONUS-Gästekarte fahren Sie dabei in der Region kostenlos mit Bus und Bahn."
   },
   "loc": {
     "title": "Mitten im Ort, schnell überall",
@@ -379,7 +380,11 @@
       ],
       [
         "Wo kann ich parken?",
-        "An der Straße direkt vor dem Haus gibt es mehrere kostenlose öffentliche Parkplätze. Sie gehören nicht zur Wohnung und können nicht reserviert werden."
+        "An der Straße direkt vor dem Haus gibt es mehrere kostenlose öffentliche Parkplätze. Sie gehören nicht zur Wohnung und können nicht reserviert werden. Ist dort nichts frei, finden Sie bei der Hauptstraße 48, etwa vier Häuser weiter, einen großen kostenlosen öffentlichen Parkplatz."
+      ],
+      [
+        "Bekomme ich die KONUS-Gästekarte?",
+        "Ja. Das Formular mit Ihrer Karte liegt in der Wohnung bereit. Damit fahren Sie kostenlos mit Bus und Bahn in der Region und erhalten Ermäßigungen bei vielen Ausflugszielen."
       ],
       [
         "Sind Haustiere erlaubt?",

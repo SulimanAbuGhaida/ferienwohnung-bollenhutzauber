@@ -219,6 +219,7 @@
           "Free public parking spaces on the street (cannot be reserved)",
           "Own entrance on the ground floor",
           "Flexible check-in with key safe",
+          "KONUS guest card for bus and train",
           "Non-smoking apartment"
         ]
       }
@@ -263,7 +264,7 @@
         "text": "For example the loop up the Farrenkopf with the Hasemann hut: a good ten kilometres with wide views over the valley."
       }
     ],
-    "trips": "For day trips: Freiburg is about 47 km away, the German Clock Museum in Furtwangen about 29 km. Strasbourg and Europa-Park in Rust are within easy reach too."
+    "trips": "For day trips: Freiburg is about 47 km away, the German Clock Museum in Furtwangen about 29 km. Strasbourg and Europa-Park in Rust are within easy reach too. With the KONUS guest card you travel free on buses and trains in the region."
   },
   "loc": {
     "title": "In the middle of the village, close to everything",
@@ -379,7 +380,11 @@
       ],
       [
         "Where can I park?",
-        "There are several free public parking spaces on the street right in front of the house. They do not belong to the apartment and cannot be reserved."
+        "There are several free public parking spaces on the street right in front of the house. They do not belong to the apartment and cannot be reserved. If they are all taken, there is a large free public car park at Hauptstraße 48, about four houses along."
+      ],
+      [
+        "Do I get the KONUS guest card?",
+        "Yes. The form with your card is waiting in the apartment. It gives you free bus and train travel in the region and discounts at many attractions."
       ],
       [
         "Are pets allowed?",

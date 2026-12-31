@@ -219,6 +219,7 @@
           "Gratis openbare parkeerplaatsen aan de straat (niet te reserveren)",
           "Eigen ingang op de begane grond",
           "Flexibel inchecken met sleutelkluisje",
+          "KONUS-gastenkaart voor bus en trein",
           "Rookvrij appartement"
         ]
       }
@@ -263,7 +264,7 @@
         "text": "Bijvoorbeeld de ronde over de Farrenkopf met de Hasemann-hut: ruim tien kilometer met weids uitzicht over het dal."
       }
     ],
-    "trips": "Voor dagtochten: Freiburg ligt op ongeveer 47 km, het Duitse Klokkenmuseum in Furtwangen op ongeveer 29 km. Ook Straatsburg en Europa-Park in Rust zijn goed te bereiken."
+    "trips": "Voor dagtochten: Freiburg ligt op ongeveer 47 km, het Duitse Klokkenmuseum in Furtwangen op ongeveer 29 km. Ook Straatsburg en Europa-Park in Rust zijn goed te bereiken. Met de KONUS-gastenkaart reist u gratis met bus en trein in de regio."
   },
   "loc": {
     "title": "Midden in het dorp, snel overal",
@@ -379,7 +380,11 @@
       ],
       [
         "Waar kan ik parkeren?",
-        "Aan de straat, direct voor het huis, zijn meerdere gratis openbare parkeerplaatsen. Ze horen niet bij het appartement en kunnen niet worden gereserveerd."
+        "Aan de straat, direct voor het huis, zijn meerdere gratis openbare parkeerplaatsen. Ze horen niet bij het appartement en kunnen niet worden gereserveerd. Is alles bezet, dan vindt u bij Hauptstraße 48, ongeveer vier huizen verderop, een grote gratis openbare parkeerplaats."
+      ],
+      [
+        "Krijg ik de KONUS-gastenkaart?",
+        "Ja. Het formulier met uw kaart ligt klaar in het appartement. Daarmee reist u gratis met bus en trein in de regio en krijgt u korting bij veel bezienswaardigheden."
       ],
       [
         "Zijn huisdieren toegestaan?",

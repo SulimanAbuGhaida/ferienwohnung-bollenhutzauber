@@ -219,6 +219,7 @@
           "Plazas de aparcamiento públicas y gratuitas en la calle (sin reserva)",
           "Entrada propia en planta baja",
           "Entrada flexible con caja de llaves",
+          "Tarjeta KONUS para autobús y tren",
           "Apartamento para no fumadores"
         ]
       }
@@ -263,7 +264,7 @@
         "text": "Por ejemplo, la ruta circular al Farrenkopf con el refugio Hasemann: unos diez kilómetros con amplias vistas sobre el valle."
       }
     ],
-    "trips": "Para excursiones de un día: Friburgo está a unos 47 km y el Museo Alemán del Reloj de Furtwangen, a unos 29 km. Estrasburgo y Europa-Park, en Rust, también quedan a mano."
+    "trips": "Para excursiones de un día: Friburgo está a unos 47 km y el Museo Alemán del Reloj de Furtwangen, a unos 29 km. Estrasburgo y Europa-Park, en Rust, también quedan a mano. Con la tarjeta de huésped KONUS viaja gratis en autobús y tren por la región."
   },
   "loc": {
     "title": "En el centro del pueblo, cerca de todo",
@@ -379,7 +380,11 @@
       ],
       [
         "¿Dónde puedo aparcar?",
-        "En la calle, justo delante de la casa, hay varias plazas de aparcamiento públicas y gratuitas. No pertenecen al apartamento y no se pueden reservar."
+        "En la calle, justo delante de la casa, hay varias plazas de aparcamiento públicas y gratuitas. No pertenecen al apartamento y no se pueden reservar. Si no queda ninguna libre, junto a Hauptstraße 48, a unas cuatro casas, hay un gran aparcamiento público gratuito."
+      ],
+      [
+        "¿Recibo la tarjeta de huésped KONUS?",
+        "Sí. El formulario con su tarjeta le espera en el apartamento. Con ella viaja gratis en autobús y tren por la región y obtiene descuentos en muchas atracciones."
       ],
       [
         "¿Se admiten mascotas?",
