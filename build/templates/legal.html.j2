@@ -38,9 +38,9 @@
     <h2>Kontakt</h2>
     <p>Telefon: {{ site.phone_display or '[Telefonnummer]' }}<br>
     E-Mail: {{ site.email or '[E-Mail-Adresse]' }}</p>
-    <h2>Umsatzsteuer</h2>
-    <p>{{ site.vat_note or 'Angabe folgt.' }}</p>
-    <h2>Redaktionell verantwortlich</h2>
+    {% if site.vat_note %}<h2>Umsatzsteuer</h2>
+    <p>{{ site.vat_note }}</p>
+    {% endif %}    <h2>Redaktionell verantwortlich</h2>
     <p>{{ site.owner or '[Vor- und Nachname des Vermieters]' }}, Anschrift wie oben</p>
     <h2>Verbraucherstreitbeilegung</h2>
     <p>Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
