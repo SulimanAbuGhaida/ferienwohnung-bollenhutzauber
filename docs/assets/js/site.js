@@ -383,6 +383,108 @@
     });
   });
 
+  /* Availability calendar: booked nights come from assets/availability.json as [first night, departure day].
+     Without that file the calendar stays hidden and the form works as before. */
+  var calendar = doc.querySelector('[data-calendar]');
+  var busy = [];
+  function rangeBusy(from, to) {
+    return busy.some(function (range) { return range[0] < to && range[1] > from; });
+  }
+  if (calendar && window.fetch) {
+    var pad = function (number) { return ('0' + number).slice(-2); };
+    var key = function (y, m, d) { return y + '-' + pad(m + 1) + '-' + pad(d); };
+    var now = new Date();
+    var todayKey = key(now.getFullYear(), now.getMonth(), now.getDate());
+    var offset = 0;
+    var LAST = 17;
+    var lang = calendar.dataset.lang;
+    var months = calendar.querySelector('[data-cal-months]');
+    var prev = calendar.querySelector('[data-cal-prev]');
+    var next = calendar.querySelector('[data-cal-next]');
+    var fArrival = doc.querySelector('[data-enquiry-form] [name="arrival"]');
+    var fDeparture = doc.querySelector('[data-enquiry-form] [name="departure"]');
+    var nightBusy = function (day) {
+      return busy.some(function (range) { return range[0] <= day && day < range[1]; });
+    };
+    var draw = function () {
+      var from = fArrival.value;
+      var to = fDeparture.value;
+      var picking = from && !to;
+      var title = new Intl.DateTimeFormat(lang, { month: 'long', year: 'numeric' });
+      var short = new Intl.DateTimeFormat(lang, { weekday: 'short' });
+      var full = new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'long', year: 'numeric' });
+      months.textContent = '';
+      for (var i = 0; i < 2; i++) {
+        var first = new Date(now.getFullYear(), now.getMonth() + offset + i, 1);
+        var y = first.getFullYear();
+        var m = first.getMonth();
+        var box = doc.createElement('div');
+        box.className = 'cal-month';
+        var head = doc.createElement('h3');
+        head.textContent = title.format(first);
+        box.appendChild(head);
+        var grid = doc.createElement('div');
+        grid.className = 'cal-grid';
+        for (var w = 0; w < 7; w++) {
+          var name = doc.createElement('span');
+          name.className = 'cal-wd';
+          name.textContent = short.format(new Date(2024, 0, 1 + w));
+          grid.appendChild(name);
+        }
+        var count = new Date(y, m + 1, 0).getDate();
+        for (var d = 1; d <= count; d++) {
+          var day = key(y, m, d);
+          var cell = doc.createElement('button');
+          cell.type = 'button';
+          cell.textContent = d;
+          if (d === 1) cell.style.gridColumnStart = (first.getDay() + 6) % 7 + 1;
+          var taken = nightBusy(day);
+          var canLeave = picking && day > from && !rangeBusy(from, day);
+          if (taken) cell.classList.add('is-busy');
+          if (day < todayKey) cell.classList.add('is-past');
+          if (day === from || day === to) cell.classList.add('is-sel');
+          else if (from && to && day > from && day < to) cell.classList.add('is-range');
+          cell.disabled = day < todayKey || (taken && !canLeave);
+          cell.setAttribute('data-day', day);
+          cell.setAttribute('aria-label', full.format(new Date(y, m, d)) + ', ' + (taken ? calendar.dataset.busy : calendar.dataset.free));
+          cell.setAttribute('aria-pressed', String(day === from || day === to));
+          grid.appendChild(cell);
+        }
+        box.appendChild(grid);
+        months.appendChild(box);
+      }
+      prev.disabled = offset === 0;
+      next.disabled = offset >= LAST;
+    };
+    prev.addEventListener('click', function () { offset--; draw(); });
+    next.addEventListener('click', function () { offset++; draw(); });
+    months.addEventListener('click', function (event) {
+      var cell = event.target.closest('[data-day]');
+      if (!cell || cell.disabled) return;
+      var day = cell.getAttribute('data-day');
+      if (fArrival.value && !fDeparture.value && day > fArrival.value && !rangeBusy(fArrival.value, day)) {
+        fDeparture.value = day;
+      } else {
+        fArrival.value = day;
+        fDeparture.value = '';
+        fDeparture.min = day;
+      }
+      draw();
+      var again = months.querySelector('[data-day="' + day + '"]');
+      if (again) again.focus({ preventScroll: true });
+    });
+    [fArrival, fDeparture].forEach(function (input) { input.addEventListener('change', draw); });
+    fetch(calendar.dataset.src, { cache: 'no-cache' }).then(function (answer) {
+      if (!answer.ok) throw new Error('no calendar');
+      return answer.json();
+    }).then(function (data) {
+      busy = data.busy;
+      calendar.querySelector('[data-cal-updated]').textContent = data.updated.split('-').reverse().join('.');
+      draw();
+      calendar.hidden = false;
+    }).catch(function () { busy = []; });
+  }
+
   /* Enquiry form: nothing is stored or sent from this page. It prepares a message
      that the guest sends from WhatsApp or the mail program. */
   var form = doc.querySelector('[data-enquiry-form]');
@@ -411,6 +513,7 @@
       var culprit = null;
       if (!arrival || !departure) { problem = data.errDates; culprit = field(arrival ? 'departure' : 'arrival'); }
       else if (departure <= arrival) { problem = data.errOrder; culprit = field('departure'); }
+      else if (rangeBusy(arrival, departure)) { problem = calendar.dataset.err; culprit = field('arrival'); }
       else if (!name) { problem = data.errName; culprit = field('name'); }
       if (problem) {
         errorBox.textContent = problem;

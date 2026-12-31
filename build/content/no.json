@@ -420,5 +420,17 @@
         "text": "Innsjekking kl. 15–18 med kode. Det er gratis offentlige parkeringsplasser i gaten."
       }
     ]
+  },
+  "cal": {
+    "title": "Ledige datoer",
+    "p": "Velg ankomst og avreise rett i kalenderen. Datoene overføres til forespørselen.",
+    "free": "Ledig",
+    "busy": "Opptatt",
+    "sel": "Ditt valg",
+    "updated": "Oppdatert:",
+    "note": "Kalenderen synkroniseres med Booking.com flere ganger om dagen. Oppholdet er avtalt når verten har bekreftet.",
+    "err": "Leiligheten er allerede opptatt i denne perioden. Velg andre dager.",
+    "prev": "Forrige måned",
+    "next": "Neste måned"
   }
 }

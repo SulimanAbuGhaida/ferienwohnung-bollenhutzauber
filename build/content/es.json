@@ -420,5 +420,17 @@
         "text": "Entrada de 15:00 a 18:00 con código de acceso. Hay plazas de aparcamiento públicas y gratuitas en la calle."
       }
     ]
+  },
+  "cal": {
+    "title": "Fechas disponibles",
+    "p": "Elija la llegada y la salida directamente en el calendario. Las fechas pasan a su consulta.",
+    "free": "Libre",
+    "busy": "Ocupado",
+    "sel": "Su selección",
+    "updated": "Actualizado:",
+    "note": "El calendario se sincroniza con Booking.com varias veces al día. La estancia queda confirmada cuando responde el anfitrión.",
+    "err": "El apartamento ya está ocupado en esas fechas. Elija otros días.",
+    "prev": "Mes anterior",
+    "next": "Mes siguiente"
   }
 }

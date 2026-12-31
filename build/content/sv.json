@@ -420,5 +420,17 @@
         "text": "Incheckning kl. 15–18 med kod. Det finns gratis allmänna parkeringsplatser på gatan."
       }
     ]
+  },
+  "cal": {
+    "title": "Lediga datum",
+    "p": "Välj ankomst och avresa direkt i kalendern. Datumen förs över till din förfrågan.",
+    "free": "Ledigt",
+    "busy": "Bokat",
+    "sel": "Ditt val",
+    "updated": "Uppdaterad:",
+    "note": "Kalendern synkroniseras med Booking.com flera gånger om dagen. Vistelsen är klar när värden har bekräftat.",
+    "err": "Lägenheten är redan bokad under den här perioden. Välj andra dagar.",
+    "prev": "Föregående månad",
+    "next": "Nästa månad"
   }
 }

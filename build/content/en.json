@@ -420,5 +420,17 @@
         "text": "Check-in from 3 pm to 6 pm with a key code. There are free public parking spaces on the street."
       }
     ]
+  },
+  "cal": {
+    "title": "Available dates",
+    "p": "Choose your arrival and departure right in the calendar. The dates go straight into your enquiry.",
+    "free": "Available",
+    "busy": "Booked",
+    "sel": "Your selection",
+    "updated": "Updated:",
+    "note": "The calendar is matched with Booking.com several times a day. Your stay is confirmed once the host replies.",
+    "err": "The apartment is already booked during these dates. Please choose other days.",
+    "prev": "Previous month",
+    "next": "Next month"
   }
 }

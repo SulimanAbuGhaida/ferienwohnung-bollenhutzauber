@@ -34,7 +34,7 @@
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/manrope-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/site.css?v=c27a0e1d">
+<link rel="stylesheet" href="../assets/css/site.css?v=46c73d63">
 <script>document.documentElement.className = 'js';</script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": ["LodgingBusiness", "VacationRental"], "name": "Ferienwohnung Bollenhutzauber", "description": "Appartement entièrement rénové à Gutach, en Forêt-Noire : 50 m², 2 chambres, jusqu'à 7 personnes, cuisine équipée, Wi-Fi et places de parking gratuites devant la porte.", "url": "https://www.ferienwohnung-gutach-schwarzwald.de/fr/", "image": ["https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/wohnzimmer-sofa.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/kueche-essplatz.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/schlafzimmer-1.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/schlafzimmer-2-betten.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/bad-dusche.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/haus.webp"], "address": {"@type": "PostalAddress", "streetAddress": "Hauptstraße 42", "postalCode": "77793", "addressLocality": "Gutach (Schwarzwaldbahn)", "addressRegion": "Baden-Württemberg", "addressCountry": "DE"}, "checkinTime": "15:00", "checkoutTime": "10:00", "petsAllowed": "Auf Anfrage", "numberOfRooms": 2, "containsPlace": {"@type": "Accommodation", "additionalType": "Apartment", "numberOfBedrooms": 2, "numberOfBathroomsTotal": 1, "occupancy": {"@type": "QuantitativeValue", "maxValue": 7}, "floorSize": {"@type": "QuantitativeValue", "value": 50, "unitCode": "MTK"}, "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "WLAN", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Küche", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Geschirrspüler", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Waschmaschine", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Kostenlose öffentliche Parkplätze an der Straße", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Smart-TV", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Babybett", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Eigener Eingang", "value": true}]}, "sameAs": ["https://www.booking.com/hotel/de/bollenhutzauber.html"], "telephone": "+4917634467420"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quelles sont les heures d'arrivée et de départ ?", "acceptedAnswer": {"@type": "Answer", "text": "L'arrivée se fait de 15 h à 18 h, le départ de 8 h à 10 h. Merci de nous indiquer votre heure d'arrivée à l'avance."}}, {"@type": "Question", "name": "Combien de personnes peuvent loger ?", "acceptedAnswer": {"@type": "Answer", "text": "Jusqu'à 7 personnes : un lit double dans la première chambre, deux lits doubles dans la seconde et un canapé-lit dans le séjour."}}, {"@type": "Question", "name": "Où puis-je me garer ?", "acceptedAnswer": {"@type": "Answer", "text": "Plusieurs places de stationnement publiques et gratuites se trouvent dans la rue, juste devant la maison. Elles n'appartiennent pas à l'appartement et ne peuvent pas être réservées."}}, {"@type": "Question", "name": "Les animaux sont-ils acceptés ?", "acceptedAnswer": {"@type": "Answer", "text": "Sur demande, éventuellement avec un supplément. Écrivez-nous avant de réserver."}}, {"@type": "Question", "name": "Y a-t-il un lit bébé ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Pour les enfants jusqu'à 3 ans, nous installons gratuitement un lit bébé sur demande, selon disponibilité."}}, {"@type": "Question", "name": "L'appartement est-il accessible ?", "acceptedAnswer": {"@type": "Answer", "text": "Il est au rez-de-chaussée, mais il y a quelques marches à l'entrée et à l'intérieur. Il n'est donc pas accessible aux fauteuils roulants."}}, {"@type": "Question", "name": "Peut-on fumer ou faire la fête ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. L'appartement est non-fumeurs, et les fêtes n'y sont pas autorisées."}}]}]</script>
 </head>
@@ -646,6 +646,22 @@
   </section>
 
   <section class="section section-light" id="kontakt" aria-labelledby="kontakt-title">
+    <div class="container cal-wrap" data-calendar hidden data-src="../assets/availability.json" data-lang="fr" data-err="L&#39;appartement est déjà occupé à ces dates. Veuillez choisir d&#39;autres jours." data-busy="Occupé" data-free="Libre">
+      <div class="cal-card">
+        <div class="cal-head">
+          <div><h2 id="termine">Dates disponibles</h2><p>Choisissez l&#39;arrivée et le départ directement dans le calendrier. Les dates sont reprises dans votre demande.</p></div>
+          <div class="cal-nav">
+            <button type="button" data-cal-prev aria-label="Mois précédent"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19.5 12h-15M10.5 6l-6 6 6 6"/></svg></button>
+            <button type="button" data-cal-next aria-label="Mois suivant"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div class="cal-months" data-cal-months></div>
+        <div class="cal-foot">
+          <ul class="cal-legend"><li><i class="is-free"></i>Libre</li><li><i class="is-busy"></i>Occupé</li><li><i class="is-sel"></i>Votre sélection</li></ul>
+          <p>Le calendrier est synchronisé avec Booking.com plusieurs fois par jour. Le séjour est confirmé par la réponse de l&#39;hôte. <span>Mis à jour : <bdi data-cal-updated></bdi></span></p>
+        </div>
+      </div>
+    </div>
     <div class="container contact-grid">
       <div class="contact-info" data-reveal>
         <p class="eyebrow">Contact</p>
@@ -786,6 +802,6 @@
   <button class="lightbox-btn lightbox-next" type="button" data-lightbox-next aria-label="Photo suivante"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
 </div>
 
-<script src="../assets/js/site.js?v=c27a0e1d" defer></script>
+<script src="../assets/js/site.js?v=46c73d63" defer></script>
 </body>
 </html>

@@ -34,7 +34,7 @@
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/manrope-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/site.css?v=c27a0e1d">
+<link rel="stylesheet" href="../assets/css/site.css?v=46c73d63">
 <script>document.documentElement.className = 'js';</script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": ["LodgingBusiness", "VacationRental"], "name": "Ferienwohnung Bollenhutzauber", "description": "Apartamento recién reformado en Gutach, en la Selva Negra: 50 m², 2 dormitorios, hasta 7 huéspedes, cocina completa, wifi y plazas de aparcamiento gratuitas en la puerta.", "url": "https://www.ferienwohnung-gutach-schwarzwald.de/es/", "image": ["https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/wohnzimmer-sofa.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/kueche-essplatz.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/schlafzimmer-1.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/schlafzimmer-2-betten.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/bad-dusche.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/haus.webp"], "address": {"@type": "PostalAddress", "streetAddress": "Hauptstraße 42", "postalCode": "77793", "addressLocality": "Gutach (Schwarzwaldbahn)", "addressRegion": "Baden-Württemberg", "addressCountry": "DE"}, "checkinTime": "15:00", "checkoutTime": "10:00", "petsAllowed": "Auf Anfrage", "numberOfRooms": 2, "containsPlace": {"@type": "Accommodation", "additionalType": "Apartment", "numberOfBedrooms": 2, "numberOfBathroomsTotal": 1, "occupancy": {"@type": "QuantitativeValue", "maxValue": 7}, "floorSize": {"@type": "QuantitativeValue", "value": 50, "unitCode": "MTK"}, "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "WLAN", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Küche", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Geschirrspüler", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Waschmaschine", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Kostenlose öffentliche Parkplätze an der Straße", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Smart-TV", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Babybett", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Eigener Eingang", "value": true}]}, "sameAs": ["https://www.booking.com/hotel/de/bollenhutzauber.html"], "telephone": "+4917634467420"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿A qué hora son la entrada y la salida?", "acceptedAnswer": {"@type": "Answer", "text": "La entrada es de 15:00 a 18:00 y la salida de 8:00 a 10:00. Por favor, avísenos antes de su hora de llegada."}}, {"@type": "Question", "name": "¿Cuántas personas caben?", "acceptedAnswer": {"@type": "Answer", "text": "Hasta 7 personas: una cama doble en el primer dormitorio, dos camas dobles en el segundo y un sofá cama en el salón."}}, {"@type": "Question", "name": "¿Dónde puedo aparcar?", "acceptedAnswer": {"@type": "Answer", "text": "En la calle, justo delante de la casa, hay varias plazas de aparcamiento públicas y gratuitas. No pertenecen al apartamento y no se pueden reservar."}}, {"@type": "Question", "name": "¿Se admiten mascotas?", "acceptedAnswer": {"@type": "Answer", "text": "Bajo petición y, en su caso, con un suplemento. Escríbanos antes de reservar."}}, {"@type": "Question", "name": "¿Hay cuna?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Para niños de hasta 3 años ponemos una cuna gratis bajo petición, según disponibilidad."}}, {"@type": "Question", "name": "¿Es accesible el apartamento?", "acceptedAnswer": {"@type": "Answer", "text": "Está en la planta baja, pero hay algunos escalones en la entrada y dentro del apartamento. Por eso no es accesible para sillas de ruedas."}}, {"@type": "Question", "name": "¿Se puede fumar o hacer fiestas?", "acceptedAnswer": {"@type": "Answer", "text": "No. Es un apartamento para no fumadores y no se permiten fiestas ni celebraciones."}}]}]</script>
 </head>
@@ -646,6 +646,22 @@
   </section>
 
   <section class="section section-light" id="kontakt" aria-labelledby="kontakt-title">
+    <div class="container cal-wrap" data-calendar hidden data-src="../assets/availability.json" data-lang="es" data-err="El apartamento ya está ocupado en esas fechas. Elija otros días." data-busy="Ocupado" data-free="Libre">
+      <div class="cal-card">
+        <div class="cal-head">
+          <div><h2 id="termine">Fechas disponibles</h2><p>Elija la llegada y la salida directamente en el calendario. Las fechas pasan a su consulta.</p></div>
+          <div class="cal-nav">
+            <button type="button" data-cal-prev aria-label="Mes anterior"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19.5 12h-15M10.5 6l-6 6 6 6"/></svg></button>
+            <button type="button" data-cal-next aria-label="Mes siguiente"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div class="cal-months" data-cal-months></div>
+        <div class="cal-foot">
+          <ul class="cal-legend"><li><i class="is-free"></i>Libre</li><li><i class="is-busy"></i>Ocupado</li><li><i class="is-sel"></i>Su selección</li></ul>
+          <p>El calendario se sincroniza con Booking.com varias veces al día. La estancia queda confirmada cuando responde el anfitrión. <span>Actualizado: <bdi data-cal-updated></bdi></span></p>
+        </div>
+      </div>
+    </div>
     <div class="container contact-grid">
       <div class="contact-info" data-reveal>
         <p class="eyebrow">Contacto</p>
@@ -786,6 +802,6 @@
   <button class="lightbox-btn lightbox-next" type="button" data-lightbox-next aria-label="Foto siguiente"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
 </div>
 
-<script src="../assets/js/site.js?v=c27a0e1d" defer></script>
+<script src="../assets/js/site.js?v=46c73d63" defer></script>
 </body>
 </html>

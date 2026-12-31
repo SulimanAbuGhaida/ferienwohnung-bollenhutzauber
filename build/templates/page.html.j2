@@ -317,6 +317,22 @@
   </section>
 
   <section class="section section-light" id="kontakt" aria-labelledby="kontakt-title">
+    <div class="container cal-wrap" data-calendar hidden data-src="{{ root }}assets/availability.json" data-lang="{{ 'ar-u-nu-latn' if t.code == 'ar' else t.lang_attr }}" data-err="{{ t.cal.err }}" data-busy="{{ t.cal.busy }}" data-free="{{ t.cal.free }}">
+      <div class="cal-card">
+        <div class="cal-head">
+          <div><h2 id="termine">{{ t.cal.title }}</h2><p>{{ t.cal.p }}</p></div>
+          <div class="cal-nav">
+            <button type="button" data-cal-prev aria-label="{{ t.cal.prev }}">{{ ic('arrow-left') }}</button>
+            <button type="button" data-cal-next aria-label="{{ t.cal.next }}">{{ ic('arrow-right') }}</button>
+          </div>
+        </div>
+        <div class="cal-months" data-cal-months></div>
+        <div class="cal-foot">
+          <ul class="cal-legend"><li><i class="is-free"></i>{{ t.cal.free }}</li><li><i class="is-busy"></i>{{ t.cal.busy }}</li><li><i class="is-sel"></i>{{ t.cal.sel }}</li></ul>
+          <p>{{ t.cal.note }} <span>{{ t.cal.updated }} <bdi data-cal-updated></bdi></span></p>
+        </div>
+      </div>
+    </div>
     <div class="container contact-grid">
       <div class="contact-info" data-reveal>
         <p class="eyebrow">{{ t.nav.contact }}</p>

@@ -420,5 +420,17 @@
         "text": "Check-in dalle 15 alle 18 con codice d'accesso. In strada ci sono parcheggi pubblici gratuiti."
       }
     ]
+  },
+  "cal": {
+    "title": "Date disponibili",
+    "p": "Scegliete arrivo e partenza direttamente nel calendario. Le date vengono riportate nella richiesta.",
+    "free": "Libero",
+    "busy": "Occupato",
+    "sel": "La vostra selezione",
+    "updated": "Aggiornato:",
+    "note": "Il calendario viene sincronizzato con Booking.com più volte al giorno. Il soggiorno è confermato con la risposta dell'host.",
+    "err": "L'appartamento è già occupato in queste date. Scegliete altri giorni.",
+    "prev": "Mese precedente",
+    "next": "Mese successivo"
   }
 }

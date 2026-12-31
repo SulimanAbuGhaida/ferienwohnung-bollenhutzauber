@@ -420,5 +420,17 @@
         "text": "Arrivée de 15 h à 18 h avec un code d'accès. Des places publiques gratuites se trouvent dans la rue."
       }
     ]
+  },
+  "cal": {
+    "title": "Dates disponibles",
+    "p": "Choisissez l'arrivée et le départ directement dans le calendrier. Les dates sont reprises dans votre demande.",
+    "free": "Libre",
+    "busy": "Occupé",
+    "sel": "Votre sélection",
+    "updated": "Mis à jour :",
+    "note": "Le calendrier est synchronisé avec Booking.com plusieurs fois par jour. Le séjour est confirmé par la réponse de l'hôte.",
+    "err": "L'appartement est déjà occupé à ces dates. Veuillez choisir d'autres jours.",
+    "prev": "Mois précédent",
+    "next": "Mois suivant"
   }
 }

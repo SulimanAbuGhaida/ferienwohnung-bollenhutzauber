@@ -34,8 +34,8 @@
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/manrope-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/site.css?v=c27a0e1d">
-<link rel="stylesheet" href="../assets/css/rtl.css?v=c27a0e1d">
+<link rel="stylesheet" href="../assets/css/site.css?v=46c73d63">
+<link rel="stylesheet" href="../assets/css/rtl.css?v=46c73d63">
 <script>document.documentElement.className = 'js';</script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": ["LodgingBusiness", "VacationRental"], "name": "Ferienwohnung Bollenhutzauber", "description": "شقة مجدَّدة حديثاً في غوتاخ بالغابة السوداء: 50 م²، غرفتا نوم، حتى 7 ضيوف، مطبخ كامل، واي فاي ومواقف مجانية أمام الباب. اسألوا المضيف مباشرة.", "url": "https://www.ferienwohnung-gutach-schwarzwald.de/ar/", "image": ["https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/wohnzimmer-sofa.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/kueche-essplatz.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/schlafzimmer-1.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/schlafzimmer-2-betten.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/bad-dusche.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/haus.webp"], "address": {"@type": "PostalAddress", "streetAddress": "Hauptstraße 42", "postalCode": "77793", "addressLocality": "Gutach (Schwarzwaldbahn)", "addressRegion": "Baden-Württemberg", "addressCountry": "DE"}, "checkinTime": "15:00", "checkoutTime": "10:00", "petsAllowed": "Auf Anfrage", "numberOfRooms": 2, "containsPlace": {"@type": "Accommodation", "additionalType": "Apartment", "numberOfBedrooms": 2, "numberOfBathroomsTotal": 1, "occupancy": {"@type": "QuantitativeValue", "maxValue": 7}, "floorSize": {"@type": "QuantitativeValue", "value": 50, "unitCode": "MTK"}, "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "WLAN", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Küche", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Geschirrspüler", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Waschmaschine", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Kostenlose öffentliche Parkplätze an der Straße", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Smart-TV", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Babybett", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Eigener Eingang", "value": true}]}, "sameAs": ["https://www.booking.com/hotel/de/bollenhutzauber.html"], "telephone": "+4917634467420"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "متى يكون تسجيل الوصول والمغادرة؟", "acceptedAnswer": {"@type": "Answer", "text": "تسجيل الوصول من الساعة 15:00 إلى 18:00، والمغادرة من 8:00 إلى 10:00. نرجو إبلاغنا بوقت وصولكم مسبقاً."}}, {"@type": "Question", "name": "كم شخصاً تتّسع الشقة؟", "acceptedAnswer": {"@type": "Answer", "text": "حتى 7 أشخاص: سرير مزدوج في غرفة النوم الأولى، وسريران مزدوجان في الثانية، وكنبة سرير في غرفة المعيشة."}}, {"@type": "Question", "name": "أين أوقف السيارة؟", "acceptedAnswer": {"@type": "Answer", "text": "على الشارع أمام البيت مباشرة توجد عدة مواقف عامة مجانية. وهي لا تتبع الشقة ولا يمكن حجزها."}}, {"@type": "Question", "name": "هل يُسمح بالحيوانات الأليفة؟", "acceptedAnswer": {"@type": "Answer", "text": "عند الطلب، وقد يُضاف رسم. اكتبوا لنا قبل الحجز."}}, {"@type": "Question", "name": "هل يوجد سرير أطفال؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. للأطفال حتى 3 سنوات نضع سرير أطفال مجاناً عند الطلب، بحسب التوفّر."}}, {"@type": "Question", "name": "هل الشقة مناسبة للكراسي المتحركة؟", "acceptedAnswer": {"@type": "Answer", "text": "الشقة في الطابق الأرضي، لكن هناك بضع درجات عند المدخل وداخل الشقة، لذلك فهي غير مهيّأة للكراسي المتحركة."}}, {"@type": "Question", "name": "هل يُسمح بالتدخين أو إقامة الحفلات؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. الشقة لغير المدخنين، والحفلات غير مسموحة."}}]}]</script>
 </head>
@@ -647,6 +647,22 @@
   </section>
 
   <section class="section section-light" id="kontakt" aria-labelledby="kontakt-title">
+    <div class="container cal-wrap" data-calendar hidden data-src="../assets/availability.json" data-lang="ar-u-nu-latn" data-err="الشقة محجوزة في هذه الفترة. يُرجى اختيار أيام أخرى." data-busy="محجوز" data-free="متاح">
+      <div class="cal-card">
+        <div class="cal-head">
+          <div><h2 id="termine">التواريخ المتاحة</h2><p>اختاروا يوم الوصول ويوم المغادرة من التقويم مباشرة، وتنتقل التواريخ إلى الطلب.</p></div>
+          <div class="cal-nav">
+            <button type="button" data-cal-prev aria-label="الشهر السابق"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19.5 12h-15M10.5 6l-6 6 6 6"/></svg></button>
+            <button type="button" data-cal-next aria-label="الشهر التالي"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div class="cal-months" data-cal-months></div>
+        <div class="cal-foot">
+          <ul class="cal-legend"><li><i class="is-free"></i>متاح</li><li><i class="is-busy"></i>محجوز</li><li><i class="is-sel"></i>اختياركم</li></ul>
+          <p>تتم مزامنة التقويم مع Booking.com عدة مرات يومياً، ويصبح الحجز مؤكداً بعد رد المضيف. <span>آخر تحديث: <bdi data-cal-updated></bdi></span></p>
+        </div>
+      </div>
+    </div>
     <div class="container contact-grid">
       <div class="contact-info" data-reveal>
         <p class="eyebrow">التواصل</p>
@@ -787,6 +803,6 @@
   <button class="lightbox-btn lightbox-next" type="button" data-lightbox-next aria-label="الصورة التالية"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
 </div>
 
-<script src="../assets/js/site.js?v=c27a0e1d" defer></script>
+<script src="../assets/js/site.js?v=46c73d63" defer></script>
 </body>
 </html>

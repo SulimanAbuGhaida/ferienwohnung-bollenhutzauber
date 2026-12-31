@@ -34,7 +34,7 @@
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/manrope-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/site.css?v=c27a0e1d">
+<link rel="stylesheet" href="../assets/css/site.css?v=46c73d63">
 <script>document.documentElement.className = 'js';</script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": ["LodgingBusiness", "VacationRental"], "name": "Ferienwohnung Bollenhutzauber", "description": "Nyoppusset ferieleilighet i Gutach i Schwarzwald: 50 m², 2 soverom, opptil 7 gjester, fullt utstyrt kjøkken, wifi og gratis parkeringsplasser utenfor døren.", "url": "https://www.ferienwohnung-gutach-schwarzwald.de/no/", "image": ["https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/wohnzimmer-sofa.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/kueche-essplatz.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/schlafzimmer-1.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/schlafzimmer-2-betten.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/bad-dusche.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/haus.webp"], "address": {"@type": "PostalAddress", "streetAddress": "Hauptstraße 42", "postalCode": "77793", "addressLocality": "Gutach (Schwarzwaldbahn)", "addressRegion": "Baden-Württemberg", "addressCountry": "DE"}, "checkinTime": "15:00", "checkoutTime": "10:00", "petsAllowed": "Auf Anfrage", "numberOfRooms": 2, "containsPlace": {"@type": "Accommodation", "additionalType": "Apartment", "numberOfBedrooms": 2, "numberOfBathroomsTotal": 1, "occupancy": {"@type": "QuantitativeValue", "maxValue": 7}, "floorSize": {"@type": "QuantitativeValue", "value": 50, "unitCode": "MTK"}, "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "WLAN", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Küche", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Geschirrspüler", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Waschmaschine", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Kostenlose öffentliche Parkplätze an der Straße", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Smart-TV", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Babybett", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Eigener Eingang", "value": true}]}, "sameAs": ["https://www.booking.com/hotel/de/bollenhutzauber.html"], "telephone": "+4917634467420"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Når kan jeg sjekke inn og ut?", "acceptedAnswer": {"@type": "Answer", "text": "Innsjekking er kl. 15–18, utsjekking kl. 8–10. Gi oss gjerne beskjed om ankomsttiden på forhånd."}}, {"@type": "Question", "name": "Hvor mange er det plass til?", "acceptedAnswer": {"@type": "Answer", "text": "Opptil 7 personer: én dobbeltseng på det første soverommet, to dobbeltsenger på det andre og en sovesofa i stuen."}}, {"@type": "Question", "name": "Hvor kan jeg parkere?", "acceptedAnswer": {"@type": "Answer", "text": "I gaten rett foran huset er det flere gratis offentlige parkeringsplasser. De hører ikke til leiligheten og kan ikke reserveres."}}, {"@type": "Question", "name": "Er kjæledyr tillatt?", "acceptedAnswer": {"@type": "Answer", "text": "På forespørsel, eventuelt mot et tillegg. Skriv til oss før du bestiller."}}, {"@type": "Question", "name": "Finnes det sprinkelseng?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. For barn opptil 3 år setter vi inn en sprinkelseng gratis på forespørsel, så langt den er ledig."}}, {"@type": "Question", "name": "Er leiligheten tilrettelagt for rullestol?", "acceptedAnswer": {"@type": "Answer", "text": "Den ligger på bakkeplan, men det er noen trinn ved inngangen og inne i leiligheten. Den er derfor ikke tilrettelagt for rullestol."}}, {"@type": "Question", "name": "Er det lov å røyke eller ha fest?", "acceptedAnswer": {"@type": "Answer", "text": "Nei. Leiligheten er røykfri, og fester er ikke tillatt."}}]}]</script>
 </head>
@@ -646,6 +646,22 @@
   </section>
 
   <section class="section section-light" id="kontakt" aria-labelledby="kontakt-title">
+    <div class="container cal-wrap" data-calendar hidden data-src="../assets/availability.json" data-lang="nb" data-err="Leiligheten er allerede opptatt i denne perioden. Velg andre dager." data-busy="Opptatt" data-free="Ledig">
+      <div class="cal-card">
+        <div class="cal-head">
+          <div><h2 id="termine">Ledige datoer</h2><p>Velg ankomst og avreise rett i kalenderen. Datoene overføres til forespørselen.</p></div>
+          <div class="cal-nav">
+            <button type="button" data-cal-prev aria-label="Forrige måned"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19.5 12h-15M10.5 6l-6 6 6 6"/></svg></button>
+            <button type="button" data-cal-next aria-label="Neste måned"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div class="cal-months" data-cal-months></div>
+        <div class="cal-foot">
+          <ul class="cal-legend"><li><i class="is-free"></i>Ledig</li><li><i class="is-busy"></i>Opptatt</li><li><i class="is-sel"></i>Ditt valg</li></ul>
+          <p>Kalenderen synkroniseres med Booking.com flere ganger om dagen. Oppholdet er avtalt når verten har bekreftet. <span>Oppdatert: <bdi data-cal-updated></bdi></span></p>
+        </div>
+      </div>
+    </div>
     <div class="container contact-grid">
       <div class="contact-info" data-reveal>
         <p class="eyebrow">Kontakt</p>
@@ -786,6 +802,6 @@
   <button class="lightbox-btn lightbox-next" type="button" data-lightbox-next aria-label="Neste bilde"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
 </div>
 
-<script src="../assets/js/site.js?v=c27a0e1d" defer></script>
+<script src="../assets/js/site.js?v=46c73d63" defer></script>
 </body>
 </html>

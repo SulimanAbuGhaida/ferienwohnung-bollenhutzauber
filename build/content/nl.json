@@ -420,5 +420,17 @@
         "text": "Inchecken van 15.00 tot 18.00 uur met een code. Aan de straat zijn gratis openbare parkeerplaatsen."
       }
     ]
+  },
+  "cal": {
+    "title": "Vrije data",
+    "p": "Kies aankomst en vertrek direct in de kalender. De data komen meteen in uw aanvraag.",
+    "free": "Vrij",
+    "busy": "Bezet",
+    "sel": "Uw keuze",
+    "updated": "Bijgewerkt:",
+    "note": "De kalender wordt meerdere keren per dag met Booking.com gesynchroniseerd. Uw verblijf is definitief na bevestiging door de gastheer.",
+    "err": "Het appartement is in deze periode al bezet. Kies andere dagen.",
+    "prev": "Vorige maand",
+    "next": "Volgende maand"
   }
 }

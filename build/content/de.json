@@ -420,5 +420,17 @@
         "text": "Check-in von 15 bis 18 Uhr mit Schlüsselcode. Kostenlose öffentliche Parkplätze gibt es an der Straße."
       }
     ]
+  },
+  "cal": {
+    "title": "Freie Termine",
+    "p": "Wählen Sie Anreise und Abreise direkt im Kalender. Die Daten werden in die Anfrage übernommen.",
+    "free": "Frei",
+    "busy": "Belegt",
+    "sel": "Ihre Auswahl",
+    "updated": "Stand:",
+    "note": "Der Kalender wird mehrmals täglich mit Booking.com abgeglichen. Verbindlich ist die Bestätigung des Gastgebers.",
+    "err": "In diesem Zeitraum ist die Wohnung leider schon belegt. Bitte wählen Sie andere Tage.",
+    "prev": "Vorheriger Monat",
+    "next": "Nächster Monat"
   }
 }

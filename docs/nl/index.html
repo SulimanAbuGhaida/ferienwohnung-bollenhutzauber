@@ -34,7 +34,7 @@
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/manrope-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/site.css?v=c27a0e1d">
+<link rel="stylesheet" href="../assets/css/site.css?v=46c73d63">
 <script>document.documentElement.className = 'js';</script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": ["LodgingBusiness", "VacationRental"], "name": "Ferienwohnung Bollenhutzauber", "description": "Pas gerenoveerd vakantieappartement in Gutach in het Zwarte Woud: 50 m², 2 slaapkamers, tot 7 gasten, complete keuken, wifi en gratis parkeerplaatsen voor de deur.", "url": "https://www.ferienwohnung-gutach-schwarzwald.de/nl/", "image": ["https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/wohnzimmer-sofa.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/kueche-essplatz.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/schlafzimmer-1.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/schlafzimmer-2-betten.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/bad-dusche.webp", "https://www.ferienwohnung-gutach-schwarzwald.de/assets/img/haus.webp"], "address": {"@type": "PostalAddress", "streetAddress": "Hauptstraße 42", "postalCode": "77793", "addressLocality": "Gutach (Schwarzwaldbahn)", "addressRegion": "Baden-Württemberg", "addressCountry": "DE"}, "checkinTime": "15:00", "checkoutTime": "10:00", "petsAllowed": "Auf Anfrage", "numberOfRooms": 2, "containsPlace": {"@type": "Accommodation", "additionalType": "Apartment", "numberOfBedrooms": 2, "numberOfBathroomsTotal": 1, "occupancy": {"@type": "QuantitativeValue", "maxValue": 7}, "floorSize": {"@type": "QuantitativeValue", "value": 50, "unitCode": "MTK"}, "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "WLAN", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Küche", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Geschirrspüler", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Waschmaschine", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Kostenlose öffentliche Parkplätze an der Straße", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Smart-TV", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Babybett", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Eigener Eingang", "value": true}]}, "sameAs": ["https://www.booking.com/hotel/de/bollenhutzauber.html"], "telephone": "+4917634467420"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wanneer kan ik in- en uitchecken?", "acceptedAnswer": {"@type": "Answer", "text": "Inchecken kan van 15.00 tot 18.00 uur, uitchecken van 8.00 tot 10.00 uur. Laat ons uw aankomsttijd vooraf weten."}}, {"@type": "Question", "name": "Hoeveel personen kunnen er slapen?", "acceptedAnswer": {"@type": "Answer", "text": "Maximaal 7 personen: een tweepersoonsbed in de eerste slaapkamer, twee tweepersoonsbedden in de tweede en een slaapbank in de woonkamer."}}, {"@type": "Question", "name": "Waar kan ik parkeren?", "acceptedAnswer": {"@type": "Answer", "text": "Aan de straat, direct voor het huis, zijn meerdere gratis openbare parkeerplaatsen. Ze horen niet bij het appartement en kunnen niet worden gereserveerd."}}, {"@type": "Question", "name": "Zijn huisdieren toegestaan?", "acceptedAnswer": {"@type": "Answer", "text": "Op aanvraag, eventueel tegen een toeslag. Stuur ons een bericht voordat u boekt."}}, {"@type": "Question", "name": "Is er een babybedje?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Voor kinderen tot 3 jaar zetten we op verzoek gratis een babybedje neer, zolang het beschikbaar is."}}, {"@type": "Question", "name": "Is het appartement drempelvrij?", "acceptedAnswer": {"@type": "Answer", "text": "Het ligt op de begane grond, maar er zijn enkele treden bij de ingang en in het appartement. Drempelvrij is het dus niet."}}, {"@type": "Question", "name": "Mag er gerookt of gefeest worden?", "acceptedAnswer": {"@type": "Answer", "text": "Nee. Het appartement is rookvrij en feesten zijn niet toegestaan."}}]}]</script>
 </head>
@@ -646,6 +646,22 @@
   </section>
 
   <section class="section section-light" id="kontakt" aria-labelledby="kontakt-title">
+    <div class="container cal-wrap" data-calendar hidden data-src="../assets/availability.json" data-lang="nl" data-err="Het appartement is in deze periode al bezet. Kies andere dagen." data-busy="Bezet" data-free="Vrij">
+      <div class="cal-card">
+        <div class="cal-head">
+          <div><h2 id="termine">Vrije data</h2><p>Kies aankomst en vertrek direct in de kalender. De data komen meteen in uw aanvraag.</p></div>
+          <div class="cal-nav">
+            <button type="button" data-cal-prev aria-label="Vorige maand"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19.5 12h-15M10.5 6l-6 6 6 6"/></svg></button>
+            <button type="button" data-cal-next aria-label="Volgende maand"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div class="cal-months" data-cal-months></div>
+        <div class="cal-foot">
+          <ul class="cal-legend"><li><i class="is-free"></i>Vrij</li><li><i class="is-busy"></i>Bezet</li><li><i class="is-sel"></i>Uw keuze</li></ul>
+          <p>De kalender wordt meerdere keren per dag met Booking.com gesynchroniseerd. Uw verblijf is definitief na bevestiging door de gastheer. <span>Bijgewerkt: <bdi data-cal-updated></bdi></span></p>
+        </div>
+      </div>
+    </div>
     <div class="container contact-grid">
       <div class="contact-info" data-reveal>
         <p class="eyebrow">Contact</p>
@@ -786,6 +802,6 @@
   <button class="lightbox-btn lightbox-next" type="button" data-lightbox-next aria-label="Volgende foto"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></button>
 </div>
 
-<script src="../assets/js/site.js?v=c27a0e1d" defer></script>
+<script src="../assets/js/site.js?v=46c73d63" defer></script>
 </body>
 </html>
