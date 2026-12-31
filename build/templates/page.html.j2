@@ -1,0 +1,439 @@
+{#- Startseite der Ferienwohnung Bollenhutzauber. Aufbau und Klassen folgen der MT-Website (base.css). -#}
+{%- macro ic(name, cls='icon') -%}
+<svg class="{{ cls }}" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">{{ icons[name]|safe }}</svg>
+{%- endmacro -%}
+{%- macro pic(stem, alt, sizes, lazy=true, pos='50% 50%', defer=false) -%}
+<picture><source type="image/webp" {{ 'data-srcset' if defer else 'srcset' }}="{{ root }}assets/img/{{ stem }}-720.webp 720w, {{ root }}assets/img/{{ stem }}.webp {{ img[stem].w }}w" sizes="{{ sizes }}"><img {{ 'data-src' if defer else 'src' }}="{{ root }}assets/img/{{ stem }}.webp" alt="{{ alt }}" width="{{ img[stem].w }}" height="{{ img[stem].h }}"{% if lazy %} loading="lazy"{% elif not defer %} fetchpriority="high"{% endif %} decoding="async" style="object-position:{{ pos }}"></picture>
+{%- endmacro -%}
+{%- macro hat(cls='brand-mark') -%}
+<svg class="{{ cls }}" viewBox="0 0 120 92" width="120" height="92" aria-hidden="true" focusable="false"><g fill="#CF1512" stroke="#000" stroke-width="3"><circle cx="35" cy="40" r="15"/><circle cx="85" cy="40" r="15"/><circle cx="60" cy="30" r="21"/><circle cx="36" cy="55" r="17"/><circle cx="84" cy="55" r="17"/><circle cx="60" cy="52" r="21"/></g><ellipse cx="60" cy="77" rx="56" ry="11" fill="#000"/><ellipse cx="60" cy="72" rx="55" ry="8" fill="#CF1512" stroke="#000" stroke-width="3"/></svg>
+{%- endmacro -%}
+{%- set wa_url = ('https://wa.me/' ~ site.whatsapp) if site.whatsapp else '' -%}
+{%- set nav = [('wohnung', t.nav.apartment), ('galerie', t.nav.gallery), ('ausstattung', t.nav.amenities), ('gutach', t.nav.gutach), ('bewertungen', t.nav.reviews), ('lage', t.nav.location), ('kontakt', t.nav.contact)] -%}
+<!DOCTYPE html>
+<html lang="{{ t.lang_attr }}" dir="{{ t.dir }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ t.meta.title }}</title>
+{% if site.noindex %}<meta name="robots" content="noindex, nofollow">
+{% endif %}<meta name="description" content="{{ t.meta.description }}">
+<link rel="canonical" href="{{ abs_url }}">
+{% for l in langs %}<link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ l.abs }}">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ site.domain }}/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ t.meta.title }}">
+<meta property="og:description" content="{{ t.meta.description }}">
+<meta property="og:url" content="{{ abs_url }}">
+<meta property="og:locale" content="{{ t.og_locale }}">
+<meta property="og:image" content="{{ site.domain }}/assets/img/og-bollenhutzauber.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17191a">
+<link rel="icon" href="{{ root }}assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="{{ root }}assets/fonts/manrope-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ root }}assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ root }}assets/css/site.css?v={{ ver }}">
+{% if t.dir == 'rtl' %}<link rel="stylesheet" href="{{ root }}assets/css/rtl.css?v={{ ver }}">
+{% endif %}<script>document.documentElement.className = 'js';</script>
+<script type="application/ld+json">{{ jsonld|safe }}</script>
+</head>
+<body class="page-home has-fab">
+<a class="skip-link" href="#main">{{ t.nav.skip }}</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <p class="topbar-item">{{ ic('clock', 'icon icon-xs') }}<span>{{ t.top.hours }}</span></p>
+    <p class="topbar-item topbar-area">{{ ic('pin', 'icon icon-xs') }}<span>{{ site.street }} · {{ site.zip }} {{ site.city }}</span></p>
+    <a class="topbar-item topbar-phone" href="{{ site.booking_url }}" target="_blank" rel="noopener">{{ ic('star', 'icon icon-xs') }}<span>{{ score }}<span class="topbar-phone-label"> {{ t.hero.facts[3][1] }}</span><span class="topbar-short"> · Booking.com</span></span></a>
+  </div>
+</div>
+
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="brand" href="{{ home }}" aria-label="{{ site.name }}">
+      {{ hat() }}
+      <span class="brand-name"><small>{{ t.hero.kind }}</small>Bollenhutzauber</span>
+    </a>
+    <nav class="main-nav" aria-label="{{ t.nav.menu }}">
+      <ul>
+        {% for id, label in nav %}<li><a href="#{{ id }}">{{ label }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <details class="lang">
+        <summary aria-label="{{ t.nav.language }}">{{ ic('globe') }}<span>{{ t.code|upper }}</span></summary>
+        <ul class="lang-menu">
+          {% for l in langs %}<li><a href="{{ l.href }}" lang="{{ l.lang_attr }}" hreflang="{{ l.hreflang }}"{% if l.code == t.code %} aria-current="page"{% endif %}>{{ l.native }}</a></li>
+          {% endfor %}
+        </ul>
+      </details>
+      <a class="btn btn-primary header-cta" href="#kontakt">{{ t.nav.request }}</a>
+      <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" data-menu-toggle data-label-open="{{ t.nav.menu }}" data-label-close="{{ t.nav.close }}">
+        <span class="menu-toggle-box" aria-hidden="true"><span></span><span></span></span>
+        <span class="visually-hidden" data-menu-label>{{ t.nav.menu }}</span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" data-menu hidden>
+    <nav class="container mobile-menu-inner" aria-label="{{ t.nav.menu }}">
+      <ul class="mobile-nav">
+        {% for id, label in nav %}<li><a href="#{{ id }}">{{ label }}{{ ic('arrow-right', 'icon icon-sm') }}</a></li>
+        {% endfor %}
+      </ul>
+      <div class="mobile-menu-actions">
+        <a class="btn btn-primary btn-lg btn-block" href="#kontakt">{{ t.hero.cta }}</a>
+        {% if wa_url %}<a class="btn btn-outline btn-lg btn-block" href="{{ wa_url }}" target="_blank" rel="noopener">{{ ic('whatsapp') }}WhatsApp</a>{% endif %}
+        {% if site.phone_link %}<a class="btn btn-outline btn-lg btn-block" href="tel:{{ site.phone_link }}">{{ ic('phone', 'icon icon-sm') }}{{ site.phone_display }}</a>{% endif %}
+        <a class="btn btn-outline btn-lg btn-block" href="{{ site.booking_url }}" target="_blank" rel="noopener">{{ t.req.booking }}</a>
+      </div>
+      <div class="mobile-langs">
+        {% for l in langs %}<a href="{{ l.href }}" lang="{{ l.lang_attr }}" hreflang="{{ l.hreflang }}"{% if l.code == t.code %} aria-current="page"{% endif %}>{{ l.native }}</a>
+        {% endfor %}
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="hero" id="start" aria-labelledby="hero-title">
+    <div class="hero-media" data-hero-slides>
+      {% for stem, pos in hero_slides %}<div class="hero-slide{% if loop.first %} is-active{% endif %}"{% if not loop.first %} aria-hidden="true"{% endif %}>{{ pic(stem, t.hero.alt if loop.first else '', '100vw', lazy=false, pos=pos, defer=not loop.first) }}</div>
+      {% endfor %}
+    </div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <p class="eyebrow eyebrow-light hero-eyebrow">{{ t.hero.eyebrow }}</p>
+      <h1 id="hero-title"><span class="line">{{ t.hero.h1a }}</span> <span class="line">{{ t.hero.h1b }}</span> <span class="accent" lang="de" dir="ltr">Bollenhutzauber.</span></h1>
+      <p class="hero-text">{{ t.hero.sub }}</p>
+      <div class="hero-actions">
+        {% if wa_url %}<a class="btn btn-primary btn-lg" href="{{ wa_url }}" target="_blank" rel="noopener">{{ ic('whatsapp') }}WhatsApp</a>
+        <a class="btn btn-light btn-lg" href="#kontakt">{{ ic('calendar') }}{{ t.hero.cta }}</a>
+        {% else %}<a class="btn btn-primary btn-lg" href="#kontakt">{{ ic('calendar') }}{{ t.hero.cta }}</a>
+        {% endif %}<a class="btn btn-glass btn-lg" href="#galerie">{{ ic('zoom') }}{{ t.hero.photos }}</a>
+        <a class="btn btn-glass btn-lg" href="#lage">{{ ic('pin') }}{{ t.hero.see_loc }}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust" aria-label="{{ site.name }}">
+    <div class="container">
+      <ul class="trust-list">
+        {% for item in t.trust %}<li><span class="trust-icon">{{ ic(trust_icons[loop.index0]) }}</span><span>{{ item }}</span></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-light" id="wohnung" aria-labelledby="wohnung-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">{{ t.nav.apartment }}</p>
+        <h2 id="wohnung-title">{{ t.apt.title }}</h2>
+        {% for p in t.apt.p %}<p class="lead">{{ p }}</p>
+        {% endfor %}
+      </div>
+      <dl class="spec-grid" data-reveal>
+        {% for k, v in t.apt.facts %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>
+        {% endfor %}
+      </dl>
+      <div class="service-list">
+        {% for room in t.rooms['items'] %}{% set side = 'right' if loop.index0 is even else 'left' %}{% set other = 'left' if side == 'right' else 'right' %}
+        <article class="service-card service-media-{{ side }}">
+          <div class="service-media" data-reveal="{{ side }}">
+            {{ pic(room_cover[loop.index0][0], cover_alt[loop.index0], '(min-width: 900px) 600px, 92vw', pos=room_cover[loop.index0][1]) }}
+          </div>
+          <div class="service-body" data-reveal="{{ other }}">
+            <span class="service-icon">{{ ic(room_icons[loop.index0]) }}</span>
+            <h3>{{ room.name }}</h3>
+            <ul class="service-tags">{% for tag in room.tags %}<li>{{ tag }}</li>{% endfor %}</ul>
+            <p>{{ room.text }}</p>
+            <a class="text-link" href="#galerie" data-room="{{ cats[loop.index0] }}">{{ t.hero.photos }}<span class="visually-hidden">: {{ room.name }}</span>{{ ic('arrow-right', 'icon icon-sm') }}</a>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="galerie" aria-labelledby="galerie-title" data-lightbox-group>
+    <div class="container">
+      <div class="section-head section-head-light" data-reveal>
+        <p class="eyebrow">{{ t.nav.gallery }}</p>
+        <h2 id="galerie-title">{{ t.rooms.title }}</h2>
+        <p class="lead">{{ t.rooms.lead }}</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="{{ t.nav.gallery }}" data-reveal>
+        <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">{{ t.rooms.all }}<span class="chip-count">{{ gallery|length }}</span></button>
+        {% for room in t.rooms['items'] %}<button class="chip" type="button" data-filter="{{ cats[loop.index0] }}" aria-pressed="false">{{ room.name }}<span class="chip-count">{{ cat_counts[loop.index0] }}</span></button>
+        {% endfor %}
+      </div>
+      <div class="carousel" data-carousel>
+        <ul class="carousel-track gallery-track" id="galerie-grid" data-carousel-track data-gallery-grid>
+          {% for g in gallery %}<li class="gallery-item" data-category="{{ g.cat }}">
+            <a class="gallery-link" href="{{ root }}assets/img/{{ g.stem }}.webp" data-lightbox="{{ root }}assets/img/{{ g.stem }}.webp" data-caption="{{ g.alt }}">
+              {{ pic(g.stem, g.alt, '(min-width: 1024px) 400px, (min-width: 640px) 46vw, 82vw') }}
+              <span class="gallery-caption"><span class="gallery-category">{{ t.rooms['items'][g.room].name }}</span>{% if g.caption %}<span class="gallery-text">{{ g.caption }}</span>{% endif %}</span>
+              <span class="gallery-zoom" aria-hidden="true">{{ ic('zoom') }}</span>
+              <span class="visually-hidden">{{ t.rooms.open }}</span>
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+        <div class="carousel-controls">
+          <button class="carousel-btn" type="button" data-carousel-prev aria-controls="galerie-grid" aria-label="{{ t.rooms.prev }}" disabled>{{ ic('arrow-left') }}</button>
+          <button class="carousel-btn" type="button" data-carousel-next aria-controls="galerie-grid" aria-label="{{ t.rooms.next }}">{{ ic('arrow-right') }}</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-light" id="ausstattung" aria-labelledby="ausstattung-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">{{ t.nav.amenities }}</p>
+        <h2 id="ausstattung-title">{{ t.amen.title }}</h2>
+      </div>
+      <div class="amen-grid">
+        {% for group in t.amen.groups %}<article class="amen-card" data-reveal>
+          <span class="amen-icon">{{ ic(amen_icons[loop.index0]) }}</span>
+          <h3>{{ group.name }}</h3>
+          <ul>{% for item in group['items'] %}<li>{{ ic('tick') }}<span>{{ item }}</span></li>{% endfor %}</ul>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="section delivery" id="gutach" aria-labelledby="gutach-title">
+    <div class="container delivery-grid">
+      <div class="delivery-body" data-reveal>
+        <p class="eyebrow eyebrow-light">{{ t.nav.gutach }} · Schwarzwald</p>
+        <h2 id="gutach-title">{{ t.gutach.title }}</h2>
+        <p class="delivery-lead">{{ t.gutach.p[0] }}</p>
+        <div class="delivery-text"><p>{{ t.gutach.p[1] }}</p></div>
+        <div class="valley" role="img" aria-label="{{ t.gutach.illu_alt }}">{{ illu|safe }}</div>
+        <p class="trips">{{ t.gutach.trips }}</p>
+      </div>
+      <ul class="sights" data-reveal>
+        {% for s in t.gutach['items'] %}<li class="sight">
+          <h3>{{ s.name }}</h3>
+          <p class="sight-where">{{ ic('pin') }}{{ s.where }}</p>
+          <p>{{ s.text }}</p>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-light" id="bewertungen" aria-labelledby="bewertungen-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Booking.com</p>
+        <h2 id="bewertungen-title">{{ t.rev.title }}</h2>
+      </div>
+      <div class="score-card" data-reveal>
+        <div>
+          <p class="score-num">{{ score }}</p>
+          <p class="score-of">{{ t.rev.of }}</p>
+          <h3 class="score-label">{{ t.rev.score_label }}</h3>
+          <p class="score-source">{{ t.rev.source }}</p>
+          <a class="btn btn-primary btn-lg" href="{{ site.booking_url }}#tab-reviews" target="_blank" rel="noopener">{{ t.rev.link }}{{ ic('external', 'icon icon-sm') }}</a>
+        </div>
+        <dl class="bars">
+          {% for cat in t.rev.cats %}{% set v = site.rating.sub[loop.index0] %}<div><dt>{{ cat }}</dt><dd><span class="bar"><span style="width: {{ (v * 10)|round|int }}%"></span></span></dd><dd class="bar-value">{{ fmt(v) }}</dd></div>
+          {% endfor %}
+        </dl>
+      </div>
+      <div class="praise" data-reveal>
+        <h3>{{ t.rev.praise_title }}</h3>
+        <ul>{% for p in t.rev.praise %}<li>{{ ic('check') }}<span>{{ p }}</span></li>{% endfor %}</ul>
+        <p class="praise-note">{{ t.rev.praise_note }}</p>
+      </div>
+      {% if site.google_reviews %}<div class="greviews">
+        {% for r in site.google_reviews %}<blockquote class="greview"><div class="stars-row" aria-label="{{ r.stars }} / 5">{% for i in range(r.stars) %}{{ ic('star') }}{% endfor %}</div><p>{{ r.text }}</p><cite>{{ r.name }} · Google</cite></blockquote>
+        {% endfor %}
+      </div>{% endif %}
+    </div>
+  </section>
+
+  <section class="section section-light" id="lage" aria-labelledby="lage-title">
+    <div class="container loc-grid">
+      <div data-reveal>
+        <div class="section-head">
+          <p class="eyebrow">{{ t.nav.location }}</p>
+          <h2 id="lage-title">{{ t.loc.title }}</h2>
+          <p class="lead">{{ t.loc.p }}</p>
+        </div>
+        <address class="loc-address">{{ site.name }}<br>{{ site.street }}<br>{{ site.zip }} {{ site.city }}</address>
+        <p class="certificate"><span class="certificate-icon">{{ ic('pin') }}</span><span>{{ t.loc.note }}</span></p>
+        <div class="near">
+          <h3>{{ t.loc.near_title }}</h3>
+          <dl>
+            {% for name, dist in t.loc.near %}<div><dt>{{ name }}</dt><dd>{{ dist }}</dd></div>
+            {% endfor %}
+          </dl>
+        </div>
+      </div>
+      <div class="map-block" data-reveal>
+        <div class="map-card" data-map data-map-src="https://maps.google.com/maps?q={{ map_q }}&amp;hl={{ t.lang_attr }}&amp;z=15&amp;output=embed" data-map-title="Google Maps: {{ site.name }}, {{ site.street }}, {{ site.zip }} {{ site.city }}">
+          <div class="map-placeholder">
+            <span class="map-pin" aria-hidden="true">{{ ic('pin') }}</span>
+            <p class="map-address"><strong>{{ site.name }}</strong><br>{{ site.street }}<br>{{ site.zip }} {{ site.city }}</p>
+            <button class="btn btn-outline" type="button" data-map-load>{{ t.loc.show }}</button>
+            <p class="map-notice">{{ t.loc.notice }} <a href="{{ root }}datenschutz.html">{{ t.foot.privacy }}</a>.</p>
+          </div>
+        </div>
+        <a class="btn btn-primary btn-lg map-route" href="{{ route_url }}" target="_blank" rel="noopener">{{ ic('pin') }}{{ t.loc.route }}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark section-process" id="ablauf" aria-labelledby="ablauf-title">
+    <div class="container">
+      <div class="section-head section-head-light" data-reveal>
+        <p class="eyebrow">{{ t.steps.eyebrow }}</p>
+        <h2 id="ablauf-title">{{ t.steps.title }}</h2>
+      </div>
+      <ol class="steps steps-3" data-steps>
+        {% for s in t.steps['items'] %}<li class="step" data-reveal="step" style="--step: {{ loop.index0 }}">
+          <div class="step-top"><span class="step-number" aria-hidden="true">{{ loop.index }}</span><span class="step-icon">{{ ic(step_icons[loop.index0]) }}</span></div>
+          <div class="step-body"><h3>{{ s.name }}</h3><p>{{ s.text }}</p></div>
+        </li>
+        {% endfor %}
+      </ol>
+      <div class="process-actions" data-reveal>
+        <a class="btn btn-primary btn-lg" href="#kontakt">{{ t.hero.cta }}{{ ic('arrow-right', 'icon icon-sm') }}</a>
+        {% if wa_url %}<a class="btn btn-outline-light btn-lg" href="{{ wa_url }}" target="_blank" rel="noopener">{{ ic('whatsapp') }}WhatsApp</a>
+        {% else %}<a class="btn btn-outline-light btn-lg" href="{{ site.booking_url }}" target="_blank" rel="noopener">{{ t.req.booking }}</a>{% endif %}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-light" id="kontakt" aria-labelledby="kontakt-title">
+    <div class="container contact-grid">
+      <div class="contact-info" data-reveal>
+        <p class="eyebrow">{{ t.nav.contact }}</p>
+        <h2 id="kontakt-title">{{ t.req.title }}</h2>
+        <p class="lead">{{ t.req.p }}</p>
+        <ul class="channels">
+          {% if wa_url %}<li><a class="channel channel-whatsapp" href="{{ wa_url }}" target="_blank" rel="noopener"><span class="channel-icon">{{ ic('whatsapp') }}</span><span class="channel-text"><span class="channel-label">WhatsApp</span><span class="channel-value" dir="ltr">{{ site.phone_display or ('+' ~ site.whatsapp) }}</span></span>{{ ic('arrow-right', 'icon icon-sm channel-arrow') }}</a></li>
+          {% endif %}{% if site.phone_link %}<li><a class="channel" href="tel:{{ site.phone_link }}"><span class="channel-icon">{{ ic('phone') }}</span><span class="channel-text"><span class="channel-label">{{ t.req.call }}</span><span class="channel-value" dir="ltr">{{ site.phone_display }}</span></span>{{ ic('arrow-right', 'icon icon-sm channel-arrow') }}</a></li>
+          {% endif %}{% if site.email %}<li><a class="channel" href="mailto:{{ site.email }}"><span class="channel-icon">{{ ic('mail') }}</span><span class="channel-text"><span class="channel-label">{{ t.req.mail_label }}</span><span class="channel-value">{{ site.email }}</span></span>{{ ic('arrow-right', 'icon icon-sm channel-arrow') }}</a></li>
+          {% endif %}<li><a class="channel" href="{{ site.booking_url }}" target="_blank" rel="noopener"><span class="channel-icon">{{ ic('calendar') }}</span><span class="channel-text"><span class="channel-label">{{ t.req.book }}</span><span class="channel-value">Booking.com</span></span>{{ ic('arrow-right', 'icon icon-sm channel-arrow') }}</a></li>
+          <li><div class="channel channel-static"><span class="channel-icon">{{ ic('pin') }}</span><span class="channel-text"><span class="channel-label">{{ t.loc.addr }}</span><span class="channel-value channel-address">{{ site.name }}<br>{{ site.street }}<br>{{ site.zip }} {{ site.city }}</span><a class="text-link route-link" href="{{ route_url }}" target="_blank" rel="noopener">{{ t.loc.map }}{{ ic('external', 'icon icon-sm') }}</a></span></div></li>
+        </ul>
+      </div>
+      <div class="form-card" data-reveal>
+        <h3 class="form-title">{{ t.req.form_title }}</h3>
+        <form class="contact-form" action="#kontakt" method="get" novalidate data-enquiry-form
+              data-wa="{{ site.whatsapp }}" data-mail="{{ site.email }}" data-msg="{{ t.req.msg }}" data-subject="{{ t.req.title }} – Bollenhutzauber"
+              data-l-arrival="{{ t.req.arrival }}" data-l-departure="{{ t.req.departure }}" data-l-adults="{{ t.req.adults }}" data-l-children="{{ t.req.children }}" data-l-name="{{ t.req.name }}"
+              data-err-dates="{{ t.req.err_dates }}" data-err-order="{{ t.req.err_order }}" data-err-name="{{ t.req.err_name }}"
+              data-open-wa="{{ t.req.open }}" data-open-mail="{{ t.req.mail }}">
+          <div class="field-row">
+            <div class="field"><label for="f-arrival">{{ t.req.arrival }} <span class="req" aria-hidden="true">*</span></label><input id="f-arrival" name="arrival" type="date" required></div>
+            <div class="field"><label for="f-departure">{{ t.req.departure }} <span class="req" aria-hidden="true">*</span></label><input id="f-departure" name="departure" type="date" required></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="f-adults">{{ t.req.adults }}</label><input id="f-adults" name="adults" type="number" inputmode="numeric" min="1" max="7" value="2"></div>
+            <div class="field"><label for="f-children">{{ t.req.children }}</label><input id="f-children" name="children" type="number" inputmode="numeric" min="0" max="6" value="0"></div>
+          </div>
+          <div class="field"><label for="f-name">{{ t.req.name }} <span class="req" aria-hidden="true">*</span></label><input id="f-name" name="name" type="text" maxlength="150" autocomplete="name" required></div>
+          <div class="field"><label for="f-message">{{ t.req.message }}</label><textarea id="f-message" name="message" rows="4" maxlength="2000"></textarea></div>
+          <p class="form-error" data-form-error hidden role="alert"></p>
+          <div class="form-actions">
+            {% if site.whatsapp or not site.email %}<button class="btn btn-primary btn-lg btn-block" type="submit" data-via="wa">{{ ic('whatsapp') }}{{ t.req.wa }}</button>
+            {% endif %}{% if site.email %}<button class="btn {{ 'btn-outline' if site.whatsapp else 'btn-primary' }} btn-lg btn-block" type="submit" data-via="mail">{{ ic('mail') }}{{ t.req.mail }}</button>{% endif %}
+          </div>
+          <div class="form-ok" data-form-ok hidden role="status"><span>{{ t.req.ready }}</span><br><a href="#kontakt" rel="noopener">{{ t.req.open }}</a></div>
+          <p class="form-legal"><span>{{ t.req.privacy }}</span><span>{{ t.req.or }} <a href="{{ site.booking_url }}" target="_blank" rel="noopener">{{ t.req.booking }}</a></span></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-light" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">{{ t.nav.faq }}</p>
+        <h2 id="faq-title">{{ t.faq.title }}</h2>
+      </div>
+      <div class="faq-list">
+        {% for q, a in t.faq['items'] %}<details class="faq-item"><summary>{{ q }}</summary><p>{{ a }}</p></details>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img src="{{ root }}assets/img/logo.webp" alt="{{ site.name }}" width="480" height="480" loading="lazy">
+      <p>{{ t.hero.sub }}</p>
+      <p class="footer-claim">{{ t.trust[0] }} · {{ t.trust[1] }} · {{ t.trust[2] }}</p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-title">{{ t.foot.contact }}</p>
+      <address>{{ site.name }}<br>{{ site.street }}<br>{{ site.zip }} {{ site.city }}</address>
+      <div class="footer-hours">
+        <p class="footer-subtitle">{{ ic('clock', 'icon icon-sm') }}{{ t.foot.times }}</p>
+        <p>{{ t.top.hours }}</p>
+      </div>
+      <ul class="footer-links">
+        {% if site.phone_link %}<li><a href="tel:{{ site.phone_link }}">{{ ic('phone', 'icon icon-sm') }}<span dir="ltr">{{ site.phone_display }}</span></a></li>
+        {% endif %}{% if wa_url %}<li><a href="{{ wa_url }}" target="_blank" rel="noopener">{{ ic('whatsapp', 'icon icon-sm') }}WhatsApp</a></li>
+        {% endif %}{% if site.email %}<li><a href="mailto:{{ site.email }}">{{ ic('mail', 'icon icon-sm') }}{{ site.email }}</a></li>
+        {% endif %}<li><a href="{{ route_url }}" target="_blank" rel="noopener">{{ ic('pin', 'icon icon-sm') }}{{ t.loc.route }}</a></li>
+        <li><a href="{{ site.booking_url }}" target="_blank" rel="noopener">{{ ic('star', 'icon icon-sm') }}Booking.com</a></li>
+      </ul>
+    </div>
+    <nav class="footer-col" aria-label="{{ t.foot.legal }}">
+      <p class="footer-title">Bollenhutzauber</p>
+      <ul class="footer-links">
+        {% for id, label in nav %}<li><a href="#{{ id }}">{{ label }}</a></li>
+        {% endfor %}<li><a href="#faq">{{ t.nav.faq }}</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container">
+    <ul class="footer-langs">
+      {% for l in langs %}<li><a href="{{ l.href }}" lang="{{ l.lang_attr }}" hreflang="{{ l.hreflang }}"{% if l.code == t.code %} aria-current="page"{% endif %}>{{ l.native }}</a></li>
+      {% endfor %}
+    </ul>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2027 {{ site.name }}</p>
+    <ul class="footer-legal">
+      <li><a href="{{ root }}impressum.html">{{ t.foot.imprint }}</a></li>
+      <li><a href="{{ root }}datenschutz.html">{{ t.foot.privacy }}</a></li>
+    </ul>
+  </div>
+</footer>
+
+<a class="whatsapp-float" href="{{ wa_url or '#kontakt' }}"{% if wa_url %} target="_blank" rel="noopener"{% endif %} aria-label="{{ t.hero.cta }}">
+  {{ ic('whatsapp' if wa_url else 'message') }}
+  <span class="whatsapp-float-label" aria-hidden="true">{{ t.hero.cta }}</span>
+</a>
+<nav class="fab-stack" aria-label="{{ t.nav.contact }}">
+  {% if site.phone_link %}<a class="fab fab-call" href="tel:{{ site.phone_link }}" aria-label="{{ t.req.call }}">{{ ic('phone') }}</a>
+  {% endif %}<a class="fab fab-whatsapp" href="{{ wa_url or '#kontakt' }}"{% if wa_url %} target="_blank" rel="noopener"{% endif %} aria-label="{{ t.hero.cta }}">{{ ic('whatsapp' if wa_url else 'message') }}</a>
+</nav>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="{{ t.nav.gallery }}" data-lightbox-root hidden>
+  <button class="lightbox-btn lightbox-close" type="button" data-lightbox-close aria-label="{{ t.nav.close }}">{{ ic('close') }}</button>
+  <button class="lightbox-btn lightbox-prev" type="button" data-lightbox-prev aria-label="{{ t.rooms.prev }}">{{ ic('arrow-left') }}</button>
+  <figure class="lightbox-figure">
+    <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" data-lightbox-image>
+    <figcaption><span class="lightbox-counter" data-lightbox-counter></span><span data-lightbox-caption></span></figcaption>
+  </figure>
+  <button class="lightbox-btn lightbox-next" type="button" data-lightbox-next aria-label="{{ t.rooms.next }}">{{ ic('arrow-right') }}</button>
+</div>
+
+<script src="{{ root }}assets/js/site.js?v={{ ver }}" defer></script>
+</body>
+</html>

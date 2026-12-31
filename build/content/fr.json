@@ -1,0 +1,424 @@
+{
+ "code": "fr",
+ "lang_attr": "fr",
+ "dir": "ltr",
+ "native": "Français",
+ "hreflang": "fr",
+ "og_locale": "fr_FR",
+ "dec": ",",
+ "meta": {
+  "title": "Appartement de vacances à Gutach, Forêt-Noire | Bollenhutzauber",
+  "description": "Appartement entièrement rénové à Gutach, en Forêt-Noire : 50 m², 2 chambres, jusqu'à 7 personnes, cuisine équipée, Wi-Fi et parking gratuit devant la porte."
+ },
+ "nav": {
+  "skip": "Aller au contenu",
+  "menu": "Menu",
+  "apartment": "Appartement",
+  "amenities": "Équipements",
+  "gutach": "Gutach",
+  "location": "Situation",
+  "reviews": "Avis",
+  "faq": "Questions",
+  "language": "Choisir la langue",
+  "request": "Demander",
+  "close": "Fermer",
+  "gallery": "Galerie",
+  "contact": "Contact"
+ },
+ "hero": {
+  "kind": "Appartement de vacances",
+  "sub": "Un logement moderne au pays du Bollenhut : 50 m² au cœur de Gutach, en Forêt-Noire, avec entrée indépendante et parking devant la porte.",
+  "cta": "Demander les disponibilités",
+  "cta2": "Voir l'appartement",
+  "alt": "Salon de l'appartement Bollenhutzauber avec canapé en velours bleu et tableau du Bollenhut",
+  "facts": [
+   [
+    "50 m²",
+    "de surface"
+   ],
+   [
+    "2",
+    "chambres"
+   ],
+   [
+    "7",
+    "personnes au maximum"
+   ],
+   [
+    "8,4",
+    "sur 10 sur Booking.com"
+   ]
+  ],
+  "eyebrow": "50 m² · 2 chambres · jusqu'à 7 personnes · parking devant la porte",
+  "h1a": "Appartement à Gutach.",
+  "h1b": "En pleine Forêt-Noire.",
+  "photos": "Voir les photos",
+  "see_loc": "Voir la situation"
+ },
+ "apt": {
+  "title": "Arriver, ouvrir la porte, commencer les vacances",
+  "p": [
+   "L'appartement se trouve au rez-de-chaussée d'une maison qui a une histoire : c'était autrefois le salon de coiffure du village, et les inscriptions « Herrensalon » et « Damensalon » figurent toujours sur la façade. À l'intérieur, tout est rénové, lumineux et moderne.",
+   "Deux chambres, un séjour avec cuisine et coin repas et une salle de douche moderne accueillent une famille, deux couples ou un petit groupe. La boulangerie, la boucherie et le restaurant sont à deux pas, et la voiture se gare gratuitement devant la maison."
+  ],
+  "facts": [
+   [
+    "Surface",
+    "50 m²"
+   ],
+   [
+    "Situation",
+    "Rez-de-chaussée, entrée indépendante"
+   ],
+   [
+    "Chambres",
+    "2"
+   ],
+   [
+    "Lits",
+    "3 lits doubles, 1 canapé-lit"
+   ],
+   [
+    "Salle de bain",
+    "Douche à effet pluie"
+   ],
+   [
+    "Capacité",
+    "jusqu'à 7 personnes"
+   ],
+   [
+    "Arrivée",
+    "de 15 h à 18 h"
+   ],
+   [
+    "Départ",
+    "de 8 h à 10 h"
+   ]
+  ]
+ },
+ "rooms": {
+  "title": "Visite de l'appartement",
+  "prev": "Photo précédente",
+  "next": "Photo suivante",
+  "open": "Agrandir la photo",
+  "items": [
+   {
+    "name": "Séjour, cuisine et coin repas",
+    "text": "Canapé en velours bleu, grande Smart TV et une cuisine où rien ne manque : four, lave-vaisselle, micro-ondes, friteuse à air et machine à café automatique. La table se déplie depuis l'étagère murale.",
+    "tags": [
+     "Smart TV",
+     "Canapé-lit",
+     "Cuisine équipée"
+    ]
+   },
+   {
+    "name": "Chambre 1",
+    "text": "Un lit double, une armoire et une fenêtre sur la verdure.",
+    "tags": [
+     "Lit double",
+     "Armoire",
+     "Vue sur la verdure"
+    ]
+   },
+   {
+    "name": "Chambre 2",
+    "text": "Deux lits qui se transforment chacun en lit double : parfait pour les enfants, des amis ou les grands-parents. Un lit bébé est installé gratuitement sur demande.",
+    "tags": [
+     "2 lits gigognes",
+     "Jusqu'à 4 couchages",
+     "Lit bébé sur demande"
+    ]
+   },
+   {
+    "name": "Salle de bain",
+    "text": "Douche à effet pluie, sèche-serviettes et lave-linge. Des serviettes propres vous attendent.",
+    "tags": [
+     "Douche à effet pluie",
+     "Lave-linge",
+     "Serviettes fournies"
+    ]
+   },
+   {
+    "name": "Maison et entrée",
+    "text": "Entrée indépendante directement depuis la rue et arrivée avec un code. Le stationnement devant la maison est gratuit.",
+    "tags": [
+     "Entrée indépendante",
+     "Code d'accès",
+     "Parking gratuit"
+    ]
+   }
+  ],
+  "all": "Toutes",
+  "lead": "De vraies photos de l'appartement. Touchez une photo pour l'agrandir."
+ },
+ "amen": {
+  "title": "Tout ce qu'il faut pour les vacances",
+  "groups": [
+   {
+    "name": "Cuisine",
+    "items": [
+     "Four et plaques de cuisson",
+     "Lave-vaisselle",
+     "Réfrigérateur",
+     "Micro-ondes",
+     "Machine à café automatique et bouilloire",
+     "Friteuse à air",
+     "Vaisselle, casseroles et couverts"
+    ]
+   },
+   {
+    "name": "Séjour et technique",
+    "items": [
+     "Wi-Fi gratuit",
+     "Smart TV avec streaming",
+     "Canapé-lit",
+     "Espace de travail",
+     "Ventilateur",
+     "Insonorisation"
+    ]
+   },
+   {
+    "name": "Couchage",
+    "items": [
+     "Lit double dans la chambre 1",
+     "Deux lits doubles gigognes dans la chambre 2",
+     "Armoires",
+     "Rideaux et volets roulants"
+    ]
+   },
+   {
+    "name": "Salle de bain",
+    "items": [
+     "Douche à effet pluie",
+     "Serviettes et peignoirs",
+     "Gel douche et produits de toilette",
+     "Lave-linge et étendoir",
+     "Sèche-serviettes"
+    ]
+   },
+   {
+    "name": "Famille",
+    "items": [
+     "Enfants de tous âges bienvenus",
+     "Lit bébé gratuit sur demande",
+     "Jusqu'à 7 personnes",
+     "Animaux sur demande"
+    ]
+   },
+   {
+    "name": "Arrivée et maison",
+    "items": [
+     "Parking gratuit devant la maison",
+     "Entrée indépendante au rez-de-chaussée",
+     "Arrivée avec un code",
+     "Appartement non-fumeurs"
+    ]
+   }
+  ]
+ },
+ "gutach": {
+  "illu_alt": "Dessin de la vallée de la Gutach avec une ferme de la Forêt-Noire, des sapins, un viaduc ferroviaire et des pompons rouges",
+  "title": "Gutach : le berceau du Bollenhut",
+  "p": [
+   "Quatorze pompons de laine rouge sur un chapeau de paille blanc : le Bollenhut est le symbole le plus connu de la Forêt-Noire. Et il est né ici. La tradition veut qu'il ne se porte qu'à Gutach et dans les villages voisins de Kirnbach et Reichenbach : rouge pour les femmes célibataires, noir pour les femmes mariées.",
+   "Autour du village, la Forêt-Noire des cartes postales : prairies, versants boisés, fermes anciennes et, au milieu, le chemin de fer de la Forêt-Noire."
+  ],
+  "items": [
+   {
+    "name": "Écomusée du Vogtsbauernhof",
+    "where": "à environ 3 km",
+    "text": "Des fermes séculaires de la Forêt-Noire, des démonstrations d'artisanat et des jardins paysans : la vie d'ici, jusqu'à 600 ans en arrière."
+   },
+   {
+    "name": "Luge d'été de Gutach",
+    "where": "dans le village",
+    "text": "Dévalez la pente en Schwarzwaldbob, entre forêt et prairies. Les enfants adorent, les adultes aussi."
+   },
+   {
+    "name": "Park mit allen Sinnen (sentier pieds nus)",
+    "where": "sur la Hauptstraße",
+    "text": "Plus de deux kilomètres de sentier pieds nus, avec pavillons des senteurs et stations tactiles, et la vue sur la vallée de la Gutach."
+   },
+   {
+    "name": "Chemin de fer de la Forêt-Noire et viaduc de Hornberg",
+    "where": "à environ 5 km",
+    "text": "La ligne grimpe la montagne à coups de lacets et de tunnels. À Hornberg, un viaduc de sept arches la fait passer au-dessus de la ville."
+   },
+   {
+    "name": "Cascades de Triberg",
+    "where": "en remontant la vallée",
+    "text": "La Gutach, la rivière qui traverse aussi notre village, tombe à Triberg de 163 mètres en sept paliers : les plus hautes cascades d'Allemagne."
+   },
+   {
+    "name": "Randonnées au départ de Gutach",
+    "where": "depuis le centre du village",
+    "text": "Par exemple la boucle du Farrenkopf avec la cabane Hasemann : une bonne dizaine de kilomètres et une large vue sur la vallée."
+   }
+  ],
+  "trips": "Pour une excursion à la journée : Fribourg est à environ 47 km, le Musée allemand de l'horlogerie de Furtwangen à environ 29 km. Strasbourg et Europa-Park, à Rust, sont également faciles d'accès."
+ },
+ "loc": {
+  "title": "Au cœur du village, proche de tout",
+  "p": "L'appartement se trouve en plein centre, sur la Hauptstraße. Un restaurant et la boulangerie sont à quelques pas, et la route B33 vous emmène dans toutes les directions.",
+  "note": "Important pour le GPS : Gutach (Schwarzwaldbahn), code postal 77793, et non Gutach im Breisgau.",
+  "map": "Ouvrir dans Google Maps",
+  "near": [
+   [
+    "Gasthof Krone (restaurant)",
+    "50 m"
+   ],
+   [
+    "Enzo's le Bistro",
+    "50 m"
+   ],
+   [
+    "Boulangerie Dorfbeck",
+    "200 m"
+   ],
+   [
+    "Halte ferroviaire Gutach Freilichtmuseum",
+    "2,9 km"
+   ],
+   [
+    "Gare de Hornberg",
+    "4,7 km"
+   ],
+   [
+    "Piscine extérieure chauffée de Hornberg",
+    "6 km"
+   ],
+   [
+    "Aéroport de Strasbourg",
+    "65 km"
+   ],
+   [
+    "Aéroport de Karlsruhe/Baden-Baden",
+    "87 km"
+   ]
+  ],
+  "route": "Itinéraire",
+  "show": "Afficher la carte",
+  "notice": "La carte n'est chargée depuis Google Maps qu'après votre clic. Des données comme votre adresse IP sont alors transmises à Google.",
+  "near_title": "À proximité",
+  "addr": "Adresse"
+ },
+ "rev": {
+  "title": "Ce que disent les voyageurs",
+  "of": "sur 10",
+  "score_label": "Très bien",
+  "source": "D'après 60 avis de voyageurs sur Booking.com, au 12/2026.",
+  "cats": [
+   "Hôte",
+   "Wi-Fi",
+   "Rapport qualité-prix",
+   "Équipements",
+   "Propreté",
+   "Confort",
+   "Situation"
+  ],
+  "praise_title": "Ce que les voyageurs soulignent le plus",
+  "praise": [
+   "Très propre et rénové récemment",
+   "Cuisine et salle de bain équipées jusque dans les détails",
+   "Lits confortables",
+   "Parking gratuit juste devant la porte",
+   "Emplacement central : boulangerie, boucherie et restaurant au coin de la rue",
+   "Remise des clés simple et un hôte qui aide rapidement"
+  ],
+  "praise_note": "Synthèse d'avis publiés sur Booking.com.",
+  "link": "Lire tous les avis sur Booking.com"
+ },
+ "req": {
+  "title": "Demander les disponibilités",
+  "p": "Indiquez-nous vos dates. Vous recevrez une réponse personnelle, directement de l'hôte.",
+  "or": "Vous préférez réserver via la plateforme ?",
+  "booking": "Voir l'appartement sur Booking.com",
+  "msg": "Bonjour, je suis intéressé(e) par l'appartement de vacances Bollenhutzauber à Gutach.",
+  "arrival": "Arrivée",
+  "departure": "Départ",
+  "adults": "Adultes",
+  "children": "Enfants",
+  "name": "Votre nom",
+  "message": "Message (facultatif)",
+  "err_dates": "Veuillez choisir vos dates d'arrivée et de départ.",
+  "err_order": "Le départ doit être postérieur à l'arrivée.",
+  "err_name": "Veuillez indiquer votre nom.",
+  "wa": "Demander par WhatsApp",
+  "mail": "Demander par e-mail",
+  "ready": "Votre demande est prête. Envoyez-la maintenant dans WhatsApp.",
+  "open": "Ouvrir WhatsApp",
+  "privacy": "Le formulaire n'enregistre rien sur ce site. Il prépare seulement votre message.",
+  "form_title": "Envoyer une demande",
+  "call": "Appeler",
+  "mail_label": "E-mail",
+  "book": "Réserver en ligne"
+ },
+ "faq": {
+  "title": "Bon à savoir",
+  "items": [
+   [
+    "Quelles sont les heures d'arrivée et de départ ?",
+    "L'arrivée se fait de 15 h à 18 h, le départ de 8 h à 10 h. Merci de nous indiquer votre heure d'arrivée à l'avance."
+   ],
+   [
+    "Combien de personnes peuvent loger ?",
+    "Jusqu'à 7 personnes : un lit double dans la première chambre, deux lits doubles dans la seconde et un canapé-lit dans le séjour."
+   ],
+   [
+    "Où puis-je me garer ?",
+    "Gratuitement, juste devant la maison."
+   ],
+   [
+    "Les animaux sont-ils acceptés ?",
+    "Sur demande, éventuellement avec un supplément. Écrivez-nous avant de réserver."
+   ],
+   [
+    "Y a-t-il un lit bébé ?",
+    "Oui. Pour les enfants jusqu'à 3 ans, nous installons gratuitement un lit bébé sur demande, selon disponibilité."
+   ],
+   [
+    "L'appartement est-il accessible ?",
+    "Il est au rez-de-chaussée, mais il y a quelques marches à l'entrée et à l'intérieur. Il n'est donc pas accessible aux fauteuils roulants."
+   ],
+   [
+    "Peut-on fumer ou faire la fête ?",
+    "Non. L'appartement est non-fumeurs, et les fêtes n'y sont pas autorisées."
+   ]
+  ]
+ },
+ "foot": {
+  "legal": "Informations légales",
+  "imprint": "Mentions légales",
+  "privacy": "Confidentialité",
+  "contact": "Contact",
+  "times": "Arrivée et départ"
+ },
+ "top": {
+  "hours": "Arrivée 15 h–18 h · Départ 8 h–10 h"
+ },
+ "trust": [
+  "50 m² de surface",
+  "2 chambres",
+  "Jusqu'à 7 personnes",
+  "Parking devant la porte",
+  "Wi-Fi gratuit"
+ ],
+ "steps": {
+  "eyebrow": "Comment réserver",
+  "title": "Trois étapes jusqu'aux vacances",
+  "items": [
+   {
+    "name": "Envoyez votre demande",
+    "text": "Indiquez-nous vos dates et le nombre de personnes avec le formulaire de cette page."
+   },
+   {
+    "name": "Réponse de l'hôte",
+    "text": "Vous apprenez personnellement si l'appartement est libre et recevez toutes les informations pour réserver."
+   },
+   {
+    "name": "Arrivez et installez-vous",
+    "text": "Arrivée de 15 h à 18 h avec un code d'accès. La voiture se gare gratuitement devant la maison."
+   }
+  ]
+ }
+}
