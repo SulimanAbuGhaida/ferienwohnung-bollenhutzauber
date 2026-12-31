@@ -4487,3 +4487,12 @@ body::after {
 }
 
 @media (min-width: 1100px) { .spec-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+
+/* ---------- WhatsApp: immer im eigenen Grün der Marke ---------- */
+.btn[href*="wa.me/"], .btn[data-via="wa"] { border-color: #25d366; background: #25d366; color: #0b141a; box-shadow: 0 10px 24px -12px rgba(18, 140, 126, .65); }
+.btn[href*="wa.me/"]:hover, .btn[data-via="wa"]:hover { border-color: #1fbd5a; background: #1fbd5a; color: #0b141a; }
+.whatsapp-float[href*="wa.me/"], .fab-whatsapp[href*="wa.me/"] { background: #25d366; color: #fff; }
+.whatsapp-float[href*="wa.me/"]:hover { background: #1fbd5a; }
+.whatsapp-float-label { color: #0b141a; }
+.channel-whatsapp .channel-icon { background: #25d366; color: #fff; }
+.topbar a[href*="wa.me/"] .icon, .footer-links a[href*="wa.me/"] .icon { color: #25d366; }
