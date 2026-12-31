@@ -29,5 +29,6 @@
     ]
   },
   "google_reviews": [],
-  "noindex": true
+  "noindex": true,
+  "og_base": "http://ferienwohnung-gutach-schwarzwald.de"
 }

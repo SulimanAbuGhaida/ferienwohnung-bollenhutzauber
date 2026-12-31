@@ -21,6 +21,8 @@ Vor dem Freischalten in `config.json` eintragen: `whatsapp` (nur Ziffern mit Lä
 `phone_display`, `phone_link`, `email`, `owner`, `owner_street`, `owner_city`, `vat_note`.
 Impressum und Datenschutzerklärung sind Entwürfe und vor dem Freischalten zu prüfen.
 
+`og_base` in `config.json` steht vorübergehend auf `http://…`, damit das Vorschaubild in WhatsApp schon vor dem HTTPS-Zertifikat lädt. Sobald HTTPS aktiv ist, den Eintrag löschen und neu bauen.
+
 Solange in `config.json` `"noindex": true` steht, ist die Website für Suchmaschinen gesperrt. Zum Freischalten auf `false` setzen und neu bauen.
 
 Ohne Git-Zugriff lässt sich die Website auch so aktualisieren: die Ordner `build/` und `docs/` als ZIP-Dateien in das
